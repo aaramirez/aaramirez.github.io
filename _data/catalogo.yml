@@ -3,7 +3,7 @@ categorias:
 - id: telco
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
-  disponibles: 4
+  disponibles: 5
   total: 15
 - id: banca
   nombre: Banca y Finanzas
@@ -87,11 +87,11 @@ cursos:
   nombre: 'BNG: la puerta de banda ancha'
   categoria: telco
   grupo: La red de fibra
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 11 capítulos
   descripcion: 'El equipo que reconoce a cada cliente, le abre su sesión y le aplica lo que pagó: sesiones PPPoE e IPoE, AAA con RADIUS, asignación de direcciones IPv4 e IPv6, políticas de velocidad, CGNAT, escala y alta disponibilidad.'
   url: /bng/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: arquitectura-de-sistemas-telco
   nombre: 'Arquitectura de los sistemas de un telco: qué hace cada uno y cómo se hablan'
   categoria: telco
