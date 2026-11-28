@@ -24,7 +24,7 @@ categorias:
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
   disponibles: 0
-  total: 15
+  total: 16
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
@@ -1078,6 +1078,14 @@ cursos:
   tipo: Curso · 11 capítulos
   descripcion: Seguridad de memoria sin recolector de basura, con ownership, préstamos y WebAssembly.
   url: /rust/
+  etiqueta: En preparación
+- slug: sistemas-crm
+  nombre: 'CRM: el sistema que conoce a cada cliente'
+  categoria: software
+  estado: en-preparacion
+  tipo: Curso · 16 capítulos
+  descripcion: 'Qué es un CRM y cómo funciona por dentro en cualquier empresa: el modelo de datos, el embudo y el pronóstico, la línea de tiempo con cada interacción, el servicio al cliente, las campañas de venta cruzada, de mejora y de recuperación por todos los canales, la medición con UTM, píxeles y atribución, los puntajes que predicen qué hará cada cliente, la integración, los permisos, cómo se implanta y cómo se construye uno pequeño en Python.'
+  url: /sistemas-crm/
   etiqueta: En preparación
 - slug: sistemas-erp
   nombre: 'ERP: el sistema que lleva la empresa'
