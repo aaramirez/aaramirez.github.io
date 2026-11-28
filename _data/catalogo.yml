@@ -4,7 +4,7 @@ categorias:
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
   disponibles: 3
-  total: 10
+  total: 12
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
@@ -128,6 +128,24 @@ cursos:
   tipo: Curso · 13 capítulos
   descripcion: 'Cómo un operador vigila miles de equipos las 24 horas: descubrimiento y topología, SNMP, syslog y telemetría, alarmas y correlación, notificaciones, rendimiento y capacidad, tickets y la operación de un NOC.'
   url: /nms/
+  etiqueta: En preparación
+- slug: gestores-de-olt
+  nombre: 'Gestores de OLT: el software que administra la red de fibra'
+  categoria: telco
+  grupo: Sistemas del operador
+  estado: en-preparacion
+  tipo: Curso · 16 capítulos
+  descripcion: 'Cómo se diseña y se construye el software que administra muchas OLT de varias marcas: la arquitectura, las formas de hablar con cada equipo (consola, SNMP, NETCONF/YANG y APIs), los traductores por marca, el modelo de datos, el autodescubrimiento de ONT, las plantillas de planes, las tareas idempotentes, la reconciliación, la API hacia los demás sistemas, la seguridad, la escala y las pruebas, con Python.'
+  url: /gestores-de-olt/
+  etiqueta: En preparación
+- slug: automatizacion-del-bng
+  nombre: 'Automatizar el BNG: RADIUS, políticas y configuración como código'
+  categoria: telco
+  grupo: Sistemas del operador
+  estado: en-preparacion
+  tipo: Curso · 16 capítulos
+  descripcion: 'Cómo se construye el software que gestiona los BNG de un operador: el servidor RADIUS y su base de suscriptores, los atributos de cada fabricante, el servicio que convierte las órdenes del negocio en RADIUS y CoA, la contabilidad, la configuración del BNG como código con plantillas, NETCONF y gNMI, y la escala, la seguridad, las pruebas y la operación de todo eso.'
+  url: /automatizacion-del-bng/
   etiqueta: En preparación
 - slug: call-center
   nombre: Cómo funciona un call center
