@@ -4,7 +4,7 @@ categorias:
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
   disponibles: 4
-  total: 14
+  total: 15
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
@@ -91,6 +91,15 @@ cursos:
   tipo: Curso · 11 capítulos
   descripcion: 'El equipo que reconoce a cada cliente, le abre su sesión y le aplica lo que pagó: sesiones PPPoE e IPoE, AAA con RADIUS, asignación de direcciones IPv4 e IPv6, políticas de velocidad, CGNAT, escala y alta disponibilidad.'
   url: /bng/
+  etiqueta: En preparación
+- slug: arquitectura-de-sistemas-telco
+  nombre: 'Arquitectura de los sistemas de un telco: qué hace cada uno y cómo se hablan'
+  categoria: telco
+  grupo: Sistemas del operador
+  estado: en-preparacion
+  tipo: Curso · 18 capítulos
+  descripcion: 'El curso puerta de los sistemas de un operador: canales, negocio, operación, integración, datos y lo que lo cruza todo, con la función de cada sistema, los datos de los que es dueño, cómo se habla con los demás y los flujos de punta a punta, del prospecto al cobro y de la falla a la solución.'
+  url: /arquitectura-de-sistemas-telco/
   etiqueta: En preparación
 - slug: gestion-remota-de-equipos
   nombre: Gestión remota de equipos (ACS)
