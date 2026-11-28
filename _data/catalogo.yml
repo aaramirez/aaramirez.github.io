@@ -97,8 +97,8 @@ cursos:
   categoria: telco
   grupo: Sistemas del operador
   estado: en-preparacion
-  tipo: Curso · 18 capítulos
-  descripcion: 'El curso puerta de los sistemas de un operador: canales, negocio, operación, integración, datos y lo que lo cruza todo, con la función de cada sistema, los datos de los que es dueño, cómo se habla con los demás y los flujos de punta a punta, del prospecto al cobro y de la falla a la solución.'
+  tipo: Curso · 20 capítulos
+  descripcion: 'El curso puerta de los sistemas de un operador: canales, negocio, operación, integración, datos y lo que lo cruza todo, con la función de cada sistema, los datos de los que es dueño, cómo se habla con los demás y los flujos de punta a punta, del prospecto al cobro y de la falla a la solución, con los marcos que la ordenan: TM Forum, TOGAF y ArchiMate, ITIL 4, COBIT y las normas ISO.'
   url: /arquitectura-de-sistemas-telco/
   etiqueta: En preparación
 - slug: gestion-remota-de-equipos
