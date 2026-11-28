@@ -4,7 +4,7 @@ categorias:
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
   disponibles: 4
-  total: 13
+  total: 14
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
@@ -146,6 +146,15 @@ cursos:
   tipo: Curso · 16 capítulos
   descripcion: 'Cómo se construye el software que gestiona los BNG de un operador: el servidor RADIUS y su base de suscriptores, los atributos de cada fabricante, el servicio que convierte las órdenes del negocio en RADIUS y CoA, la contabilidad, la configuración del BNG como código con plantillas, NETCONF y gNMI, y la escala, la seguridad, las pruebas y la operación de todo eso.'
   url: /automatizacion-del-bng/
+  etiqueta: En preparación
+- slug: gestion-de-servicio-en-campo
+  nombre: 'Gestión de servicio en campo: órdenes, técnicos y calidad'
+  categoria: telco
+  grupo: Sistemas del operador
+  estado: en-preparacion
+  tipo: Curso · 18 capítulos
+  descripcion: 'Cómo funciona y cómo se construye un sistema de gestión de servicio en campo (FSM): los tipos de orden de trabajo y su ciclo de vida, la agenda y la capacidad, el despacho y las rutas, la app del técnico sin conexión, el inventario de la camioneta, el cierre y la auditoría de calidad, las garantías, las reincidencias, los indicadores y las integraciones con CRM, OSS, NMS y ERP, con laboratorios en la página y prácticas en Python.'
+  url: /gestion-de-servicio-en-campo/
   etiqueta: En preparación
 - slug: radius-y-aaa
   nombre: 'RADIUS y AAA: autenticar, autorizar y contar'
@@ -1083,8 +1092,8 @@ cursos:
   nombre: 'CRM: el sistema que conoce a cada cliente'
   categoria: software
   estado: en-preparacion
-  tipo: Curso · 16 capítulos
-  descripcion: 'Qué es un CRM y cómo funciona por dentro en cualquier empresa: el modelo de datos, el embudo y el pronóstico, la línea de tiempo con cada interacción, el servicio al cliente, las campañas de venta cruzada, de mejora y de recuperación por todos los canales, la medición con UTM, píxeles y atribución, los puntajes que predicen qué hará cada cliente, la integración, los permisos, cómo se implanta y cómo se construye uno pequeño en Python.'
+  tipo: Curso · 21 capítulos
+  descripcion: 'Qué es un CRM y cómo funciona por dentro: el modelo de datos y la integración, los prospectos con su puntaje y su nutrición, la factibilidad de vender en una dirección, la demanda sin cobertura, el embudo y el pronóstico, el seguimiento de la venta hasta la activación, la línea de tiempo con cada interacción, el servicio, la segmentación, las campañas de venta cruzada, de mejora y de recuperación por todos los canales, la medición con UTM, píxeles y atribución, los puntajes que predicen qué hará cada cliente, los permisos, la implantación y cómo se construye uno pequeño en Python.'
   url: /sistemas-crm/
   etiqueta: En preparación
 - slug: sistemas-erp
