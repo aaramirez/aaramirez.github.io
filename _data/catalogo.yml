@@ -4,7 +4,7 @@ categorias:
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
   disponibles: 4
-  total: 12
+  total: 13
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
@@ -24,7 +24,7 @@ categorias:
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
   disponibles: 0
-  total: 14
+  total: 15
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
@@ -146,6 +146,15 @@ cursos:
   tipo: Curso · 16 capítulos
   descripcion: 'Cómo se construye el software que gestiona los BNG de un operador: el servidor RADIUS y su base de suscriptores, los atributos de cada fabricante, el servicio que convierte las órdenes del negocio en RADIUS y CoA, la contabilidad, la configuración del BNG como código con plantillas, NETCONF y gNMI, y la escala, la seguridad, las pruebas y la operación de todo eso.'
   url: /automatizacion-del-bng/
+  etiqueta: En preparación
+- slug: radius-y-aaa
+  nombre: 'RADIUS y AAA: autenticar, autorizar y contar'
+  categoria: telco
+  grupo: Sistemas del operador
+  estado: en-preparacion
+  tipo: Curso · 16 capítulos
+  descripcion: 'Cómo una red decide quién entra, qué puede hacer y cuánto usó: RADIUS a fondo (paquetes, atributos, secreto compartido, contabilidad, CoA, proxies, RadSec y Blast-RADIUS), EAP y 802.1X en Wi-Fi y en switches, eduroam y OpenRoaming, TACACS+ para administrar equipos, Diameter en la red móvil, VPN, MFA y directorios, y cómo se monta y se opera todo con FreeRADIUS, hostapd y tac_plus.'
+  url: /radius-y-aaa/
   etiqueta: En preparación
 - slug: call-center
   nombre: Cómo funciona un call center
@@ -1069,6 +1078,14 @@ cursos:
   tipo: Curso · 11 capítulos
   descripcion: Seguridad de memoria sin recolector de basura, con ownership, préstamos y WebAssembly.
   url: /rust/
+  etiqueta: En preparación
+- slug: sistemas-erp
+  nombre: 'ERP: el sistema que lleva la empresa'
+  categoria: software
+  estado: en-preparacion
+  tipo: Curso · 16 capítulos
+  descripcion: 'Qué es un ERP y cómo funciona por dentro: los datos maestros, los procesos de la venta al cobro, de la compra al pago, el inventario, la manufactura y la nómina, la contabilidad que nace sola de cada operación, la arquitectura de módulos, ORM y permisos, las integraciones, cómo se construye un módulo y cómo se elige, se implanta y se migra un ERP sin que fracase.'
+  url: /sistemas-erp/
   etiqueta: En preparación
 - slug: programacion-r
   nombre: R y aplicaciones interactivas
