@@ -3,7 +3,7 @@ categorias:
 - id: telco
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
-  disponibles: 5
+  disponibles: 6
   total: 15
 - id: banca
   nombre: Banca y Finanzas
@@ -78,11 +78,11 @@ cursos:
   nombre: 'ONT: el equipo en casa del cliente'
   categoria: telco
   grupo: La red de fibra
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
   descripcion: 'La cajita de la casa donde termina la fibra: tipos de ONT, cómo se activa y se autentica (número de serie y LOID), cómo la configura la OLT por OMCI, los servicios que entrega, el Wi-Fi y la red de la casa, y cómo se diagnostica una falla desde la casa del cliente.'
   url: /ont/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: bng
   nombre: 'BNG: la puerta de banda ancha'
   categoria: telco
