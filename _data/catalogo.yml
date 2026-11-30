@@ -3,7 +3,7 @@ categorias:
 - id: telco
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
-  disponibles: 6
+  disponibles: 7
   total: 15
 - id: banca
   nombre: Banca y Finanzas
@@ -124,11 +124,11 @@ cursos:
   nombre: 'OSS: los sistemas que operan la red'
   categoria: telco
   grupo: Sistemas del operador
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
   descripcion: 'Cómo un operador convierte una venta en un servicio funcionando y lo mantiene vivo: producto, servicio y recurso, inventario físico y lógico, factibilidad y asignación de recursos, la orden de servicio, la orquestación, la activación, la fuerza de campo, la gestión de servicio y el camino hacia la red autónoma.'
   url: /oss/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: nms
   nombre: 'NMS: la gestión de red'
   categoria: telco
