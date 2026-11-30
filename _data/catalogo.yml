@@ -3,7 +3,7 @@ categorias:
 - id: telco
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
-  disponibles: 8
+  disponibles: 9
   total: 15
 - id: banca
   nombre: Banca y Finanzas
@@ -178,11 +178,11 @@ cursos:
   nombre: Cómo funciona un call center
   categoria: telco
   grupo: Atención al cliente
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 13 capítulos
   descripcion: 'Un centro de contacto por dentro, para operadores y para bancos: la llamada de punta a punta, la central y las troncales SIP, el IVR, la distribución de llamadas, la ficha del cliente, la grabación y la calidad, la gestión de la fuerza de trabajo, los marcadores, la omnicanalidad, las métricas y el contact center en la nube.'
   url: /call-center/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: banca
   nombre: Cómo funciona un banco
   categoria: banca
