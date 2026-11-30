@@ -3,7 +3,7 @@ categorias:
 - id: telco
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
-  disponibles: 7
+  disponibles: 8
   total: 15
 - id: banca
   nombre: Banca y Finanzas
@@ -142,11 +142,11 @@ cursos:
   nombre: 'Gestores de OLT: el software que administra la red de fibra'
   categoria: telco
   grupo: Sistemas del operador
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 16 capítulos
   descripcion: 'Cómo se diseña y se construye el software que administra muchas OLT de varias marcas: la arquitectura, las formas de hablar con cada equipo (consola, SNMP, NETCONF/YANG y APIs), los traductores por marca, el modelo de datos, el autodescubrimiento de ONT, las plantillas de planes, las tareas idempotentes, la reconciliación, la API hacia los demás sistemas, la seguridad, la escala y las pruebas, con Python.'
   url: /gestores-de-olt/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: automatizacion-del-bng
   nombre: 'Automatizar el BNG: RADIUS, políticas y configuración como código'
   categoria: telco
