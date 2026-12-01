@@ -3,7 +3,7 @@ categorias:
 - id: telco
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
-  disponibles: 10
+  disponibles: 11
   total: 15
 - id: banca
   nombre: Banca y Finanzas
@@ -96,11 +96,11 @@ cursos:
   nombre: 'Arquitectura de los sistemas de un telco: qué hace cada uno y cómo se hablan'
   categoria: telco
   grupo: Sistemas del operador
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 20 capítulos
   descripcion: 'El curso puerta de los sistemas de un operador: canales, negocio, operación, integración, datos y lo que lo cruza todo, con la función de cada sistema, los datos de los que es dueño, cómo se habla con los demás y los flujos de punta a punta, del prospecto al cobro y de la falla a la solución, con los marcos que la ordenan: TM Forum, TOGAF y ArchiMate, ITIL 4, COBIT y las normas ISO.'
   url: /arquitectura-de-sistemas-telco/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: gestion-remota-de-equipos
   nombre: Gestión remota de equipos (ACS)
   categoria: telco
