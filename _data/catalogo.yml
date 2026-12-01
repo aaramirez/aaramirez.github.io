@@ -3,7 +3,7 @@ categorias:
 - id: telco
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
-  disponibles: 9
+  disponibles: 10
   total: 15
 - id: banca
   nombre: Banca y Finanzas
@@ -151,11 +151,11 @@ cursos:
   nombre: 'Automatizar el BNG: RADIUS, políticas y configuración como código'
   categoria: telco
   grupo: Sistemas del operador
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 16 capítulos
   descripcion: 'Cómo se construye el software que gestiona los BNG de un operador: el servidor RADIUS y su base de suscriptores, los atributos de cada fabricante, el servicio que convierte las órdenes del negocio en RADIUS y CoA, la contabilidad, la configuración del BNG como código con plantillas, NETCONF y gNMI, y la escala, la seguridad, las pruebas y la operación de todo eso.'
   url: /automatizacion-del-bng/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: gestion-de-servicio-en-campo
   nombre: 'Gestión de servicio en campo: órdenes, técnicos y calidad'
   categoria: telco
