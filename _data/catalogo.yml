@@ -23,7 +23,7 @@ categorias:
 - id: software
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
-  disponibles: 0
+  disponibles: 1
   total: 16
 - id: computacion
   nombre: Computación
@@ -1028,11 +1028,11 @@ cursos:
 - slug: aplicaciones-web
   nombre: 'Aplicaciones web: de CGI a las SPA'
   categoria: software
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 16 capítulos
   descripcion: La historia de la web como aplicación, de CGI a React, contada por los patrones que nacieron en cada época y hoy viven en los frameworks.
   url: /aplicaciones-web/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: aplicaciones-moviles
   nombre: Aplicaciones móviles
   categoria: software
