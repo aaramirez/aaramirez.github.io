@@ -23,7 +23,7 @@ categorias:
 - id: software
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
-  disponibles: 1
+  disponibles: 2
   total: 16
 - id: computacion
   nombre: Computación
@@ -1076,11 +1076,11 @@ cursos:
 - slug: typescript
   nombre: TypeScript
   categoria: software
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
   descripcion: Por qué JavaScript necesitó tipos y cómo TypeScript ganó en el frontend y en el backend.
   url: /typescript/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: go
   nombre: Go
   categoria: software
