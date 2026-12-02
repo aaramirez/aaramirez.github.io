@@ -1157,7 +1157,7 @@ cursos:
   nombre: Aprendizaje automático
   categoria: ia
   estado: disponible
-  tipo: Curso · 16 capítulos (12 escritos)
+  tipo: Curso · 16 capítulos
   descripcion: Regresión, clasificación, árboles y validación, los métodos clásicos del Machine Learning.
   url: /aprendizaje-estadistico/
   etiqueta: Disponible
