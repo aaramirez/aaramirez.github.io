@@ -3,7 +3,7 @@ categorias:
 - id: telco
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
-  disponibles: 12
+  disponibles: 13
   total: 15
 - id: banca
   nombre: Banca y Finanzas
@@ -169,11 +169,11 @@ cursos:
   nombre: 'RADIUS y AAA: autenticar, autorizar y contar'
   categoria: telco
   grupo: Sistemas del operador
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 16 capítulos
   descripcion: 'Cómo una red decide quién entra, qué puede hacer y cuánto usó: RADIUS a fondo (paquetes, atributos, secreto compartido, contabilidad, CoA, proxies, RadSec y Blast-RADIUS), EAP y 802.1X en Wi-Fi y en switches, eduroam y OpenRoaming, TACACS+ para administrar equipos, Diameter en la red móvil, VPN, MFA y directorios, y cómo se monta y se opera todo con FreeRADIUS, hostapd y tac_plus.'
   url: /radius-y-aaa/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: call-center
   nombre: Cómo funciona un call center
   categoria: telco
