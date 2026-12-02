@@ -23,7 +23,7 @@ categorias:
 - id: software
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
-  disponibles: 2
+  disponibles: 3
   total: 16
 - id: computacion
   nombre: Computación
@@ -988,11 +988,11 @@ cursos:
 - slug: desarrollo-de-aplicaciones
   nombre: Ingeniería de software
   categoria: software
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 11 capítulos
   descripcion: El oficio de construir software en equipo, con requisitos, código limpio, patrones de diseño, pruebas y arquitectura.
   url: /desarrollo-de-aplicaciones/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: paginas-web
   nombre: Páginas web
   categoria: software
