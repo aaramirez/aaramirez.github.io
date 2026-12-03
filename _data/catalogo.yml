@@ -23,7 +23,7 @@ categorias:
 - id: software
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
-  disponibles: 3
+  disponibles: 4
   total: 16
 - id: computacion
   nombre: Computación
@@ -1020,11 +1020,11 @@ cursos:
 - slug: backend
   nombre: Backend y APIs
   categoria: software
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 25 capítulos
   descripcion: Servidores, arquitecturas, frameworks, APIs REST e integración entre sistemas, lo que pasa detrás de cada clic.
   url: /backend/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: aplicaciones-web
   nombre: 'Aplicaciones web: de CGI a las SPA'
   categoria: software
