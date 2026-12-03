@@ -3,7 +3,7 @@ categorias:
 - id: telco
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
-  disponibles: 13
+  disponibles: 14
   total: 15
 - id: banca
   nombre: Banca y Finanzas
@@ -133,11 +133,11 @@ cursos:
   nombre: 'NMS: la gestión de red'
   categoria: telco
   grupo: Sistemas del operador
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 13 capítulos
   descripcion: 'Cómo un operador vigila miles de equipos las 24 horas: descubrimiento y topología, SNMP, syslog y telemetría, alarmas y correlación, notificaciones, rendimiento y capacidad, tickets y la operación de un NOC.'
   url: /nms/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: gestores-de-olt
   nombre: 'Gestores de OLT: el software que administra la red de fibra'
   categoria: telco
