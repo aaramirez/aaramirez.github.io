@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 0
+  disponibles: 1
   total: 26
 - id: matematica
   nombre: Matemática
@@ -820,11 +820,11 @@ cursos:
 - slug: matematicas-discretas
   nombre: Matemáticas discretas
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: 'La matemática de lo que se cuenta y se conecta: inducción, combinatoria, recurrencias y funciones generadoras, relaciones y órdenes, teoría de grafos, teoría de números y probabilidad discreta, sobre la red de una ciudad.'
   url: /matematicas-discretas/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: logica-simbolica
   nombre: Lógica simbólica
   categoria: computacion
