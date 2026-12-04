@@ -23,7 +23,7 @@ categorias:
 - id: software
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
-  disponibles: 5
+  disponibles: 6
   total: 16
 - id: computacion
   nombre: Computación
@@ -996,11 +996,11 @@ cursos:
 - slug: paginas-web
   nombre: Páginas web
   categoria: software
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 11 capítulos
   descripcion: HTML, CSS, las herramientas del desarrollador y sitios estáticos publicados gratis, que Google encuentra y se ven bien al compartir.
   url: /paginas-web/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: jekyll
   nombre: Sitios con Jekyll y GitHub Pages
   categoria: software
