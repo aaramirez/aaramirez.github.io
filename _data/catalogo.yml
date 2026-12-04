@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 1
+  disponibles: 2
   total: 26
 - id: matematica
   nombre: Matemática
@@ -828,11 +828,11 @@ cursos:
 - slug: logica-simbolica
   nombre: Lógica simbólica
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 13 capítulos
   descripcion: 'La lógica como sistema formal y como herramienta de cómputo: sintaxis y semántica, deducción natural, lógica de predicados, corrección y completitud, resolución y Prolog, SAT y SMT, lógica modal y temporal, verificación de modelos y asistentes de demostración.'
   url: /logica-simbolica/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: teoria-de-la-computacion
   nombre: Teoría de la computación
   categoria: computacion
