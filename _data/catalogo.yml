@@ -3,7 +3,7 @@ categorias:
 - id: telco
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
-  disponibles: 14
+  disponibles: 15
   total: 15
 - id: banca
   nombre: Banca y Finanzas
@@ -115,11 +115,11 @@ cursos:
   nombre: 'BSS: los sistemas del negocio del operador'
   categoria: telco
   grupo: Sistemas del operador
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 13 capítulos
   descripcion: 'Cómo un operador de telecomunicaciones convierte una red en un negocio: el CRM, el catálogo de productos, el pedido, la mediación, la facturación, el prepago y el postpago, los pagos, la cobranza y el aseguramiento de ingresos, ordenados con los marcos de TM Forum (eTOM, SID y Open APIs).'
   url: /bss/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: oss
   nombre: 'OSS: los sistemas que operan la red'
   categoria: telco
