@@ -23,7 +23,7 @@ categorias:
 - id: software
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
-  disponibles: 6
+  disponibles: 7
   total: 16
 - id: computacion
   nombre: Computación
@@ -1036,11 +1036,11 @@ cursos:
 - slug: aplicaciones-moviles
   nombre: Aplicaciones móviles
   categoria: software
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 11 capítulos
   descripcion: Aplicaciones nativas, híbridas y web progresivas, y cómo llegan a las tiendas.
   url: /aplicaciones-moviles/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: devops
   nombre: DevOps
   categoria: software
