@@ -23,7 +23,7 @@ categorias:
 - id: software
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
-  disponibles: 7
+  disponibles: 8
   total: 16
 - id: computacion
   nombre: Computación
@@ -1044,11 +1044,11 @@ cursos:
 - slug: devops
   nombre: DevOps
   categoria: software
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
   descripcion: Control de versiones, integración y entrega continua, contenedores y monitoreo.
   url: /devops/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: fundamentos-programacion
   nombre: Fundamentos de programación
   categoria: software
