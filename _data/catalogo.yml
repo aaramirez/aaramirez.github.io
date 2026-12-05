@@ -33,7 +33,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 3
+  disponibles: 4
   total: 42
 - id: competencias
   nombre: Competencias
@@ -403,11 +403,11 @@ cursos:
   nombre: Lógica y conjuntos
   categoria: matematica
   grupo: Fundamentos
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
   descripcion: 'Lógica, métodos de demostración y teoría de conjuntos: relaciones, funciones como relaciones, cardinalidad y el lema de Zorn.'
   url: /mate-logica-y-conjuntos/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: numeros
   nombre: Sistemas numéricos
   categoria: matematica
