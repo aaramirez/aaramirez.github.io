@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 7
+  disponibles: 8
   total: 26
 - id: matematica
   nombre: Matemática
@@ -836,11 +836,11 @@ cursos:
 - slug: lenguajes-de-programacion
   nombre: Lenguajes de programación
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: 'Cómo se diseña y se define un lenguaje: sintaxis, alcance, cálculo lambda, semántica operacional y denotacional, sistemas de tipos con inferencia de Hindley-Milner, continuaciones, efectos, objetos y macros, construyendo con un intérprete un lenguaje pequeño propio, Ceiba.'
   url: /lenguajes-de-programacion/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: compiladores
   nombre: Compiladores
   categoria: computacion
