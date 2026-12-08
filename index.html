@@ -39,11 +39,8 @@ description: Cursos interactivos, artículos y el CV de Alexander A. Ramírez M.
   <p class="cat-desc">{{ k.descripcion }}{% if k.id == "matematica" %} <a href="{{ '/matematica/grafo/' | relative_url }}">Ver el grafo de temas →</a>{% elsif k.id == "computacion" or k.id == "software" or k.id == "ia" %} <a href="{{ '/computacion/grafo/' | relative_url }}">Ver el grafo de temas →</a>{% endif %}</p>
   {%- for g in grupos %}
   {%- if g.name and g.name != "" %}<h3 class="grupo">{{ g.name }}</h3>{% endif %}
-  {%- assign listos = g.items | where: "estado", "disponible" %}
-  {%- assign resto = g.items | where_exp: "c", "c.estado != 'disponible'" %}
   <div class="mods">
-    {%- for c in listos %}{% include tarjeta-curso.html c=c %}{% endfor %}
-    {%- for c in resto %}{% include tarjeta-curso.html c=c %}{% endfor %}
+    {%- for c in g.items %}{% include tarjeta-curso.html c=c %}{% endfor %}
   </div>
   {%- endfor %}
 </details>

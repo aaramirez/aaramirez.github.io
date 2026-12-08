@@ -92,6 +92,15 @@ cursos:
   descripcion: 'El equipo que reconoce a cada cliente, le abre su sesión y le aplica lo que pagó: sesiones PPPoE e IPoE, AAA con RADIUS, asignación de direcciones IPv4 e IPv6, políticas de velocidad, CGNAT, escala y alta disponibilidad.'
   url: /bng/
   etiqueta: Disponible
+- slug: radius-y-aaa
+  nombre: 'RADIUS y AAA: autenticar, autorizar y contar'
+  categoria: telco
+  grupo: Sistemas del operador
+  estado: disponible
+  tipo: Curso · 16 capítulos
+  descripcion: 'Cómo una red decide quién entra, qué puede hacer y cuánto usó: RADIUS a fondo (paquetes, atributos, secreto compartido, contabilidad, CoA, proxies, RadSec y Blast-RADIUS), EAP y 802.1X en Wi-Fi y en switches, eduroam y OpenRoaming, TACACS+ para administrar equipos, Diameter en la red móvil, VPN, MFA y directorios, y cómo se monta y se opera todo con FreeRADIUS, hostapd y tac_plus.'
+  url: /radius-y-aaa/
+  etiqueta: Disponible
 - slug: arquitectura-de-sistemas-telco
   nombre: 'Arquitectura de los sistemas de un telco: qué hace cada uno y cómo se hablan'
   categoria: telco
@@ -100,16 +109,6 @@ cursos:
   tipo: Curso · 20 capítulos
   descripcion: 'El curso puerta de los sistemas de un operador: canales, negocio, operación, integración, datos y lo que lo cruza todo, con la función de cada sistema, los datos de los que es dueño, cómo se habla con los demás y los flujos de punta a punta, del prospecto al cobro y de la falla a la solución, con los marcos que la ordenan: TM Forum, TOGAF y ArchiMate, ITIL 4, COBIT y las normas ISO.'
   url: /arquitectura-de-sistemas-telco/
-  etiqueta: Disponible
-- slug: gestion-remota-de-equipos
-  nombre: Gestión remota de equipos (ACS)
-  categoria: telco
-  grupo: Sistemas del operador
-  estado: disponible
-  tipo: Curso · 16 capítulos
-  descripcion: Cómo un operador configura y diagnostica a distancia los equipos de sus clientes con TR-069 y TR-369.
-  url: /gestion-remota-de-equipos/
-  destacado: 5
   etiqueta: Disponible
 - slug: bss
   nombre: 'BSS: los sistemas del negocio del operador'
@@ -138,6 +137,16 @@ cursos:
   descripcion: 'Cómo un operador vigila miles de equipos las 24 horas: descubrimiento y topología, SNMP, syslog y telemetría, alarmas y correlación, notificaciones, rendimiento y capacidad, tickets y la operación de un NOC.'
   url: /nms/
   etiqueta: Disponible
+- slug: gestion-remota-de-equipos
+  nombre: Gestión remota de equipos (ACS)
+  categoria: telco
+  grupo: Sistemas del operador
+  estado: disponible
+  tipo: Curso · 16 capítulos
+  descripcion: Cómo un operador configura y diagnostica a distancia los equipos de sus clientes con TR-069 y TR-369.
+  url: /gestion-remota-de-equipos/
+  destacado: 5
+  etiqueta: Disponible
 - slug: gestores-de-olt
   nombre: 'Gestores de OLT: el software que administra la red de fibra'
   categoria: telco
@@ -164,15 +173,6 @@ cursos:
   tipo: Curso · 18 capítulos
   descripcion: 'Cómo funciona y cómo se construye un sistema de gestión de servicio en campo (FSM): los tipos de orden de trabajo y su ciclo de vida, la agenda y la capacidad, el despacho y las rutas, la app del técnico sin conexión, el inventario de la camioneta, el cierre y la auditoría de calidad, las garantías, las reincidencias, los indicadores y las integraciones con CRM, OSS, NMS y ERP, con laboratorios en la página y prácticas en Python.'
   url: /gestion-de-servicio-en-campo/
-  etiqueta: Disponible
-- slug: radius-y-aaa
-  nombre: 'RADIUS y AAA: autenticar, autorizar y contar'
-  categoria: telco
-  grupo: Sistemas del operador
-  estado: disponible
-  tipo: Curso · 16 capítulos
-  descripcion: 'Cómo una red decide quién entra, qué puede hacer y cuánto usó: RADIUS a fondo (paquetes, atributos, secreto compartido, contabilidad, CoA, proxies, RadSec y Blast-RADIUS), EAP y 802.1X en Wi-Fi y en switches, eduroam y OpenRoaming, TACACS+ para administrar equipos, Diameter en la red móvil, VPN, MFA y directorios, y cómo se monta y se opera todo con FreeRADIUS, hostapd y tac_plus.'
-  url: /radius-y-aaa/
   etiqueta: Disponible
 - slug: call-center
   nombre: Cómo funciona un call center
@@ -201,15 +201,6 @@ cursos:
   descripcion: 'El sistema que lleva el saldo de cada cuenta y de cada crédito, contado para cualquier área: el libro mayor, las cuentas y los depósitos, los préstamos, la fábrica de productos, el cierre de cada noche, el tiempo real frente a los lotes, y cómo se moderniza o se migra un core sin perder un centavo.'
   url: /core-bancario/
   etiqueta: En preparación
-- slug: switch-transaccional
-  nombre: Switch transaccional y pagos inmediatos
-  categoria: banca
-  grupo: Banca
-  estado: en-preparacion
-  tipo: Curso · 12 capítulos
-  descripcion: 'Por dónde viaja el dinero entre bancos, contado para cualquier área: el switch que enruta cada transacción, la conexión a las redes nacionales, las cámaras de compensación, la liquidación bruta en tiempo real del banco central, los pagos inmediatos y los pagos móviles entre personas, el estándar ISO 20022 y la alta disponibilidad de una plataforma que no puede caerse.'
-  url: /switch-transaccional/
-  etiqueta: En preparación
 - slug: banca-digital
   nombre: Banca digital y omnicanal
   categoria: banca
@@ -218,6 +209,15 @@ cursos:
   tipo: Curso · 13 capítulos
   descripcion: 'Cómo está hecha la banca que se usa desde el celular y la web, contada para cualquier área: la app y la banca en línea, la apertura digital, la autenticación fuerte, el bus de integración y las APIs que conectan todo, el open banking, la banca para empresas y la omnicanalidad que da la misma historia del cliente en cada canal.'
   url: /banca-digital/
+  etiqueta: En preparación
+- slug: switch-transaccional
+  nombre: Switch transaccional y pagos inmediatos
+  categoria: banca
+  grupo: Banca
+  estado: en-preparacion
+  tipo: Curso · 12 capítulos
+  descripcion: 'Por dónde viaja el dinero entre bancos, contado para cualquier área: el switch que enruta cada transacción, la conexión a las redes nacionales, las cámaras de compensación, la liquidación bruta en tiempo real del banco central, los pagos inmediatos y los pagos móviles entre personas, el estándar ISO 20022 y la alta disponibilidad de una plataforma que no puede caerse.'
+  url: /switch-transaccional/
   etiqueta: En preparación
 - slug: procesadores-de-tarjetas
   nombre: Procesadores de tarjetas
@@ -255,24 +255,6 @@ cursos:
   descripcion: 'El pago en línea de punta a punta, contado para cualquier área: pasarelas, PSP y agregadores, el *checkout* y la API de pagos, los pagos recurrentes, los otros medios de pago, la tokenización, 3-D Secure, la conciliación del comercio, los *marketplaces* y la orquestación entre varios adquirentes.'
   url: /pasarelas-de-pago/
   etiqueta: En preparación
-- slug: riesgos-en-banca-y-seguros
-  nombre: 'Riesgos en banca y seguros: el mapa completo'
-  categoria: banca
-  grupo: Riesgo y cumplimiento
-  estado: en-preparacion
-  tipo: Curso · 16 capítulos
-  descripcion: 'Todos los riesgos que maneja un banco y una aseguradora en un solo mapa, contado para cualquier área y sin fórmulas: qué es un riesgo, el apetito y los límites, las tres líneas de defensa, los riesgos financieros, los propios del seguro, los no financieros (operacional, ciber, terceros, modelo, cumplimiento, conducta, reputación, clima) y cómo se gestionan todos juntos.'
-  url: /riesgos-en-banca-y-seguros/
-  etiqueta: En preparación
-- slug: gestion-de-riesgos
-  nombre: Gestión de riesgos
-  categoria: banca
-  grupo: Riesgo y cumplimiento
-  estado: en-preparacion
-  tipo: Curso · 19 capítulos
-  descripcion: Riesgo de mercado, crédito, liquidez, cambio y operacional, medidos y simulados.
-  url: /gestion-de-riesgos/
-  etiqueta: En preparación
 - slug: antifraude
   nombre: Motores antifraude
   categoria: banca
@@ -291,14 +273,23 @@ cursos:
   descripcion: 'Cómo intenta el dinero sucio pasar por un banco y con qué sistemas y personas se lo detiene: las etapas del lavado, el GAFI y la regulación, conocer al cliente y la debida diligencia, el perfil de riesgo, el monitoreo transaccional, las listas de sanciones y de personas expuestas políticamente, el filtrado de pagos, los reportes de operaciones sospechosas y el oficial de cumplimiento.'
   url: /prevencion-de-lavado/
   etiqueta: En preparación
-- slug: corretaje
-  nombre: Sociedades de corretaje
+- slug: gestion-de-riesgos
+  nombre: Gestión de riesgos
   categoria: banca
-  grupo: Mercados e inversiones
+  grupo: Riesgo y cumplimiento
   estado: en-preparacion
-  tipo: Curso · 20 capítulos
-  descripcion: Cómo funciona una casa de bolsa, órdenes, custodia, liquidación y la plataforma que lo une.
-  url: /corretaje/
+  tipo: Curso · 19 capítulos
+  descripcion: Riesgo de mercado, crédito, liquidez, cambio y operacional, medidos y simulados.
+  url: /gestion-de-riesgos/
+  etiqueta: En preparación
+- slug: riesgos-en-banca-y-seguros
+  nombre: 'Riesgos en banca y seguros: el mapa completo'
+  categoria: banca
+  grupo: Riesgo y cumplimiento
+  estado: en-preparacion
+  tipo: Curso · 16 capítulos
+  descripcion: 'Todos los riesgos que maneja un banco y una aseguradora en un solo mapa, contado para cualquier área y sin fórmulas: qué es un riesgo, el apetito y los límites, las tres líneas de defensa, los riesgos financieros, los propios del seguro, los no financieros (operacional, ciber, terceros, modelo, cumplimiento, conducta, reputación, clima) y cómo se gestionan todos juntos.'
+  url: /riesgos-en-banca-y-seguros/
   etiqueta: En preparación
 - slug: finanzas
   nombre: Finanzas
@@ -318,14 +309,14 @@ cursos:
   descripcion: Renta fija, renta variable, derivados y divisas, con calculadoras para cada instrumento.
   url: /inversiones/
   etiqueta: En preparación
-- slug: finanzas-cuantitativas
-  nombre: Finanzas cuantitativas
+- slug: corretaje
+  nombre: Sociedades de corretaje
   categoria: banca
   grupo: Mercados e inversiones
   estado: en-preparacion
-  tipo: Curso · 18 capítulos
-  descripcion: Modelos matemáticos y datos financieros, del portafolio óptimo a la valoración de opciones.
-  url: /finanzas-cuantitativas/
+  tipo: Curso · 20 capítulos
+  descripcion: Cómo funciona una casa de bolsa, órdenes, custodia, liquidación y la plataforma que lo une.
+  url: /corretaje/
   etiqueta: En preparación
 - slug: trading
   nombre: Análisis técnico y trading algorítmico
@@ -344,6 +335,15 @@ cursos:
   tipo: Curso · 13 capítulos
   descripcion: 'La tecnología que lleva una orden desde la pantalla del cliente hasta el motor de la bolsa: el sistema de gestión de órdenes (OMS) y el de ejecución (EMS), los controles previos, el protocolo FIX en su capa de sesión y de aplicación, los *gateways* de la bolsa, el acceso directo al mercado, la latencia y las pruebas de certificación.'
   url: /oms-y-fix/
+  etiqueta: En preparación
+- slug: finanzas-cuantitativas
+  nombre: Finanzas cuantitativas
+  categoria: banca
+  grupo: Mercados e inversiones
+  estado: en-preparacion
+  tipo: Curso · 18 capítulos
+  descripcion: Modelos matemáticos y datos financieros, del portafolio óptimo a la valoración de opciones.
+  url: /finanzas-cuantitativas/
   etiqueta: En preparación
 - slug: seguros
   nombre: Cómo funciona una aseguradora
@@ -426,6 +426,15 @@ cursos:
   descripcion: 'Funciones, gráficas, funciones básicas y composición: el lenguaje que usan el cálculo, el álgebra y la probabilidad.'
   url: /mate-funciones/
   etiqueta: En preparación
+- slug: logica-matematica-avanzada
+  nombre: Lógica matemática avanzada
+  categoria: matematica
+  grupo: Fundamentos
+  estado: en-preparacion
+  tipo: Curso · 14 capítulos
+  descripcion: Ordinales y cardinales, ZFC a fondo, el universo construible, forcing e independencia de la hipótesis del continuo, teoría de modelos (ultraproductos, tipos, eliminación de cuantificadores), aritmética de Peano y teoría de la demostración, con las demostraciones completas de los teoremas centrales.
+  url: /mate-logica-matematica-avanzada/
+  etiqueta: En preparación
 - slug: geometria
   nombre: Geometría
   categoria: matematica
@@ -444,14 +453,14 @@ cursos:
   descripcion: Vectores, matrices, transformaciones y valores propios, vistos como movimientos del plano y del espacio.
   url: /mate-algebra-lineal/
   etiqueta: En preparación
-- slug: algebra-lineal-avanzada
-  nombre: Álgebra lineal avanzada
+- slug: calculo
+  nombre: Cálculo en una variable
   categoria: matematica
-  grupo: Álgebra
+  grupo: Análisis
   estado: en-preparacion
-  tipo: Curso · 14 capítulos
-  descripcion: Espacio dual, determinantes, valores propios, formas bilineales y cuadráticas, producto interno y pseudoinversas.
-  url: /mate-algebra-lineal-avanzada/
+  tipo: Curso · 12 capítulos
+  descripcion: Límites, continuidad, derivadas e integrales en una variable, con sus aplicaciones y el teorema de Taylor.
+  url: /mate-calculo/
   etiqueta: En preparación
 - slug: algebra
   nombre: Álgebra abstracta
@@ -462,32 +471,14 @@ cursos:
   descripcion: Grupos, anillos y cuerpos, las estructuras que comparten los números, las simetrías y los polinomios.
   url: /mate-algebra/
   etiqueta: En preparación
-- slug: calculo
-  nombre: Cálculo en una variable
+- slug: algebra-lineal-avanzada
+  nombre: Álgebra lineal avanzada
   categoria: matematica
-  grupo: Análisis
+  grupo: Álgebra
   estado: en-preparacion
-  tipo: Curso · 12 capítulos
-  descripcion: Límites, continuidad, derivadas e integrales en una variable, con sus aplicaciones y el teorema de Taylor.
-  url: /mate-calculo/
-  etiqueta: En preparación
-- slug: sucesiones-y-series
-  nombre: Sucesiones y series
-  categoria: matematica
-  grupo: Análisis
-  estado: en-preparacion
-  tipo: Curso · 10 capítulos
-  descripcion: Sucesiones y series numéricas, series de funciones, convergencia uniforme y series de potencias.
-  url: /mate-sucesiones-y-series/
-  etiqueta: En preparación
-- slug: analisis-real
-  nombre: Análisis real
-  categoria: matematica
-  grupo: Análisis
-  estado: en-preparacion
-  tipo: Curso · 10 capítulos
-  descripcion: Los números reales, el supremo, la topología de la recta, continuidad, derivada e integral de Riemann con todo el rigor.
-  url: /mate-analisis-real/
+  tipo: Curso · 14 capítulos
+  descripcion: Espacio dual, determinantes, valores propios, formas bilineales y cuadráticas, producto interno y pseudoinversas.
+  url: /mate-algebra-lineal-avanzada/
   etiqueta: En preparación
 - slug: calculo-varias-variables
   nombre: Cálculo en varias variables
@@ -498,59 +489,14 @@ cursos:
   descripcion: Funciones de varias variables, gradiente, integrales múltiples, de línea y de superficie, y los teoremas de Green, Gauss y Stokes.
   url: /mate-calculo-varias-variables/
   etiqueta: En preparación
-- slug: topologia
-  nombre: Topología
+- slug: sucesiones-y-series
+  nombre: Sucesiones y series
   categoria: matematica
-  grupo: Geometría y topología
+  grupo: Análisis
   estado: en-preparacion
   tipo: Curso · 10 capítulos
-  descripcion: Espacios, abiertos, compacidad y conexidad, la geometría de lo que no cambia al deformar.
-  url: /mate-topologia/
-  etiqueta: En preparación
-- slug: medida
-  nombre: Teoría de la medida
-  categoria: matematica
-  grupo: Maestría en Modelos Aleatorios
-  estado: disponible
-  tipo: Libro interactivo
-  descripcion: Medir conjuntos, la integral de Lebesgue, los teoremas de convergencia, Lp, Radon–Nikodym y Fubini, con 39 laboratorios.
-  url: https://aaramirez.github.io/medida/
-  etiqueta: Disponible
-- slug: analisis-funcional
-  nombre: Análisis funcional
-  categoria: matematica
-  grupo: Análisis
-  estado: en-preparacion
-  tipo: Curso · 11 capítulos
-  descripcion: Espacios de Banach y de Hilbert, operadores, dualidad, Hahn-Banach, Baire y topologías débiles.
-  url: /mate-analisis-funcional/
-  etiqueta: En preparación
-- slug: variable-compleja
-  nombre: Variable compleja
-  categoria: matematica
-  grupo: Análisis
-  estado: en-preparacion
-  tipo: Curso · 14 capítulos
-  descripcion: Funciones de variable compleja, integración y residuos, con mapas de color del plano complejo.
-  url: /mate-variable-compleja/
-  etiqueta: En preparación
-- slug: ecuaciones-diferenciales
-  nombre: Ecuaciones diferenciales ordinarias
-  categoria: matematica
-  grupo: Análisis
-  estado: en-preparacion
-  tipo: Curso · 12 capítulos
-  descripcion: Ecuaciones de primer orden y lineales, transformada de Laplace, soluciones por series, sistemas lineales y estabilidad.
-  url: /mate-ecuaciones-diferenciales/
-  etiqueta: En preparación
-- slug: ecuaciones-en-derivadas-parciales
-  nombre: Ecuaciones en derivadas parciales
-  categoria: matematica
-  grupo: Análisis
-  estado: en-preparacion
-  tipo: Curso · 13 capítulos
-  descripcion: Calor, ondas y Laplace, separación de variables, series de Fourier, funciones armónicas y método de características.
-  url: /mate-ecuaciones-en-derivadas-parciales/
+  descripcion: Sucesiones y series numéricas, series de funciones, convergencia uniforme y series de potencias.
+  url: /mate-sucesiones-y-series/
   etiqueta: En preparación
 - slug: analisis-numerico
   nombre: Análisis numérico
@@ -561,14 +507,32 @@ cursos:
   descripcion: Cómo calcula de verdad una computadora, errores de redondeo, raíces, interpolación e integración numérica.
   url: /mate-analisis-numerico/
   etiqueta: En preparación
-- slug: geometria-diferencial
-  nombre: Geometría diferencial
+- slug: combinatoria-algebraica
+  nombre: Combinatoria algebraica
   categoria: matematica
-  grupo: Geometría y topología
+  grupo: Álgebra
+  estado: en-preparacion
+  tipo: Curso · 12 capítulos
+  descripcion: 'Contar con álgebra: el anillo de series formales, el método simbólico, particiones y q-análogos, la enumeración de Pólya, funciones simétricas y de Schur, tablas de Young, RSK y la fórmula del gancho, la función de Möbius de un orden parcial, matroides y polinomios de grafos, con las demostraciones completas.'
+  url: /mate-combinatoria-algebraica/
+  etiqueta: En preparación
+- slug: analisis-real
+  nombre: Análisis real
+  categoria: matematica
+  grupo: Análisis
   estado: en-preparacion
   tipo: Curso · 10 capítulos
-  descripcion: Curvas y superficies, curvatura, triedro de Frenet, formas fundamentales e introducción a la geometría riemanniana.
-  url: /mate-geometria-diferencial/
+  descripcion: Los números reales, el supremo, la topología de la recta, continuidad, derivada e integral de Riemann con todo el rigor.
+  url: /mate-analisis-real/
+  etiqueta: En preparación
+- slug: ecuaciones-diferenciales
+  nombre: Ecuaciones diferenciales ordinarias
+  categoria: matematica
+  grupo: Análisis
+  estado: en-preparacion
+  tipo: Curso · 12 capítulos
+  descripcion: Ecuaciones de primer orden y lineales, transformada de Laplace, soluciones por series, sistemas lineales y estabilidad.
+  url: /mate-ecuaciones-diferenciales/
   etiqueta: En preparación
 - slug: probabilidad
   nombre: Probabilidad
@@ -579,14 +543,50 @@ cursos:
   descripcion: Espacios de probabilidad, probabilidad condicional, variables y vectores aleatorios, modelos discretos y continuos y la normal multivariante.
   url: /mate-probabilidad/
   etiqueta: En preparación
-- slug: probabilidades-avanzadas
-  nombre: Probabilidades avanzadas
+- slug: matematica-financiera
+  nombre: Matemática financiera
   categoria: matematica
-  grupo: Probabilidad
+  grupo: Actuarial y finanzas
   estado: en-preparacion
-  tipo: Curso · 9 capítulos
-  descripcion: 'Probabilidad con teoría de la medida: convergencia de variables aleatorias, leyes de los grandes números y teorema central del límite.'
-  url: /mate-probabilidades-avanzadas/
+  tipo: Curso · 14 capítulos
+  descripcion: Interés simple, compuesto y continuo, descuento, rentas ciertas, amortización, empréstitos y depreciación.
+  url: /mate-matematica-financiera/
+  etiqueta: En preparación
+- slug: geometria-diferencial
+  nombre: Geometría diferencial
+  categoria: matematica
+  grupo: Geometría y topología
+  estado: en-preparacion
+  tipo: Curso · 10 capítulos
+  descripcion: Curvas y superficies, curvatura, triedro de Frenet, formas fundamentales e introducción a la geometría riemanniana.
+  url: /mate-geometria-diferencial/
+  etiqueta: En preparación
+- slug: topologia
+  nombre: Topología
+  categoria: matematica
+  grupo: Geometría y topología
+  estado: en-preparacion
+  tipo: Curso · 10 capítulos
+  descripcion: Espacios, abiertos, compacidad y conexidad, la geometría de lo que no cambia al deformar.
+  url: /mate-topologia/
+  etiqueta: En preparación
+- slug: ecuaciones-en-derivadas-parciales
+  nombre: Ecuaciones en derivadas parciales
+  categoria: matematica
+  grupo: Análisis
+  estado: en-preparacion
+  tipo: Curso · 13 capítulos
+  descripcion: Calor, ondas y Laplace, separación de variables, series de Fourier, funciones armónicas y método de características.
+  url: /mate-ecuaciones-en-derivadas-parciales/
+  etiqueta: En preparación
+- slug: variable-compleja
+  nombre: Variable compleja
+  categoria: matematica
+  grupo: Análisis
+  estado: en-preparacion
+  tipo: Curso · 14 capítulos
+  descripcion: Funciones de variable compleja, integración y residuos, con mapas de color del plano complejo.
+  url: /mate-variable-compleja/
   etiqueta: En preparación
 - slug: procesos-estocasticos
   nombre: Procesos estocásticos
@@ -597,15 +597,6 @@ cursos:
   descripcion: Cadenas de Markov, procesos de Poisson y movimiento browniano, simulados paso a paso.
   url: /mate-procesos-estocasticos/
   etiqueta: En preparación
-- slug: simulacion
-  nombre: Simulación
-  categoria: matematica
-  grupo: Procesos
-  estado: en-preparacion
-  tipo: Curso · 11 capítulos
-  descripcion: Números pseudoaleatorios, Monte Carlo y simulación de sistemas.
-  url: /mate-simulacion/
-  etiqueta: En preparación
 - slug: inferencia
   nombre: Inferencia estadística
   categoria: matematica
@@ -614,78 +605,6 @@ cursos:
   tipo: Curso · 12 capítulos
   descripcion: Estimadores, intervalos de confianza y pruebas de hipótesis, con remuestreo interactivo.
   url: /mate-inferencia/
-  etiqueta: En preparación
-- slug: modelos-lineales
-  nombre: Modelos lineales
-  categoria: matematica
-  grupo: Estadística
-  estado: en-preparacion
-  tipo: Curso · 14 capítulos
-  descripcion: Regresión lineal, logística y de Poisson bajo un mismo marco.
-  url: /mate-modelos-lineales/
-  etiqueta: En preparación
-- slug: diseno-de-experimentos
-  nombre: Diseño de experimentos
-  categoria: matematica
-  grupo: Estadística
-  estado: en-preparacion
-  tipo: Curso · 12 capítulos
-  descripcion: Diseños completamente aleatorizados, en bloques, cuadrados latinos, factoriales, confundidos y fraccionales.
-  url: /mate-diseno-de-experimentos/
-  etiqueta: En preparación
-- slug: muestreo
-  nombre: Muestreo y control de calidad
-  categoria: matematica
-  grupo: Estadística
-  estado: en-preparacion
-  tipo: Curso · 14 capítulos
-  descripcion: Muestreo aleatorio simple, estratificado, por conglomerados y en etapas, estimadores indirectos y control estadístico de calidad.
-  url: /mate-muestreo/
-  etiqueta: En preparación
-- slug: multivariante
-  nombre: Análisis multivariante
-  categoria: matematica
-  grupo: Estadística
-  estado: en-preparacion
-  tipo: Curso · 11 capítulos
-  descripcion: Componentes principales, análisis de conglomerados y discriminante, con datos que se pueden rotar.
-  url: /mate-multivariante/
-  etiqueta: En preparación
-- slug: series-de-tiempo
-  nombre: Series de tiempo
-  categoria: matematica
-  grupo: Estadística
-  estado: en-preparacion
-  tipo: Curso · 11 capítulos
-  descripcion: Tendencia, estacionalidad, modelos ARIMA y pronósticos con datos reales.
-  url: /mate-series-de-tiempo/
-  etiqueta: En preparación
-- slug: estadistica-bayesiana
-  nombre: Estadística bayesiana
-  categoria: matematica
-  grupo: Estadística
-  estado: en-preparacion
-  tipo: Curso · 13 capítulos
-  descripcion: Inferencia bayesiana, modelos lineales con a priori, MCMC con Metropolis-Hastings y Gibbs, y filtros de Kalman.
-  url: /mate-estadistica-bayesiana/
-  etiqueta: En preparación
-- slug: econometria
-  nombre: Econometría
-  categoria: matematica
-  grupo: Estadística
-  estado: en-preparacion
-  tipo: Curso · 12 capítulos
-  descripcion: El modelo lineal en economía, mínimos cuadrados generalizados, modelos dinámicos, ecuaciones simultáneas y cointegración.
-  url: /mate-econometria/
-  etiqueta: En preparación
-- slug: matematica-financiera
-  nombre: Matemática financiera
-  categoria: matematica
-  grupo: Actuarial y finanzas
-  estado: en-preparacion
-  tipo: Curso · 14 capítulos
-  descripcion: Interés simple, compuesto y continuo, descuento, rentas ciertas, amortización, empréstitos y depreciación.
-  url: /mate-matematica-financiera/
   etiqueta: En preparación
 - slug: matematica-actuarial
   nombre: Matemática actuarial
@@ -696,24 +615,6 @@ cursos:
   descripcion: Demografía, mortalidad y su graduación y proyección (Lee-Carter), seguros y rentas de vida, reservas, varias vidas, modelos multiestado e invalidez, pensiones, NIIF 17 y escenarios económicos.
   url: /mate-matematica-actuarial/
   etiqueta: En preparación
-- slug: teoria-del-riesgo
-  nombre: Teoría del riesgo
-  categoria: matematica
-  grupo: Actuarial y finanzas
-  estado: en-preparacion
-  tipo: Curso · 20 capítulos
-  descripcion: Teoría individual y colectiva del riesgo, tarificación con GLM, credibilidad, reservas estocásticas, reaseguro, ruina, valores extremos y catástrofes, VaR, medidas coherentes y agregación del capital de solvencia.
-  url: /mate-teoria-del-riesgo/
-  etiqueta: En preparación
-- slug: riesgo-financiero
-  nombre: Matemática del riesgo financiero
-  categoria: matematica
-  grupo: Actuarial y finanzas
-  estado: en-preparacion
-  tipo: Curso · 21 capítulos
-  descripcion: Riesgo de mercado (VaR, expected shortfall y backtesting), dependencia y cópulas, riesgo de crédito del deudor y de la cartera (Merton, Vasicek e IRB, CreditMetrics), contraparte, operacional, liquidez, agregación de capital y pruebas de estrés, volatilidad realizada e implícita, sobreajuste en el backtesting y optimización de precios.
-  url: /mate-riesgo-financiero/
-  etiqueta: En preparación
 - slug: teoria-de-categorias
   nombre: Teoría de categorías
   categoria: matematica
@@ -723,6 +624,15 @@ cursos:
   descripcion: Categorías, funtores y transformaciones naturales, límites y colímites, el lema de Yoneda, adjunciones, categorías cartesianas cerradas, mónadas, álgebras iniciales y la topología algebraica vista con flechas, con las demostraciones completas de los teoremas centrales.
   url: /mate-teoria-de-categorias/
   etiqueta: En preparación
+- slug: medida
+  nombre: Teoría de la medida
+  categoria: matematica
+  grupo: Maestría en Modelos Aleatorios
+  estado: disponible
+  tipo: Libro interactivo
+  descripcion: Medir conjuntos, la integral de Lebesgue, los teoremas de convergencia, Lp, Radon–Nikodym y Fubini, con 39 laboratorios.
+  url: https://aaramirez.github.io/medida/
+  etiqueta: Disponible
 - slug: teoria-de-numeros-analitica
   nombre: Teoría de números analítica
   categoria: matematica
@@ -732,23 +642,113 @@ cursos:
   descripcion: 'Los primos estudiados con análisis: funciones aritméticas y convolución de Dirichlet, órdenes medios, Chebyshev y Mertens, series de Dirichlet, la función zeta de Riemann, el teorema de los números primos, caracteres, el teorema de Dirichlet, sumas de Gauss, cribas y el método del círculo, con las demostraciones completas.'
   url: /mate-teoria-de-numeros-analitica/
   etiqueta: En preparación
-- slug: combinatoria-algebraica
-  nombre: Combinatoria algebraica
+- slug: simulacion
+  nombre: Simulación
   categoria: matematica
-  grupo: Álgebra
+  grupo: Procesos
   estado: en-preparacion
-  tipo: Curso · 12 capítulos
-  descripcion: 'Contar con álgebra: el anillo de series formales, el método simbólico, particiones y q-análogos, la enumeración de Pólya, funciones simétricas y de Schur, tablas de Young, RSK y la fórmula del gancho, la función de Möbius de un orden parcial, matroides y polinomios de grafos, con las demostraciones completas.'
-  url: /mate-combinatoria-algebraica/
+  tipo: Curso · 11 capítulos
+  descripcion: Números pseudoaleatorios, Monte Carlo y simulación de sistemas.
+  url: /mate-simulacion/
   etiqueta: En preparación
-- slug: logica-matematica-avanzada
-  nombre: Lógica matemática avanzada
+- slug: modelos-lineales
+  nombre: Modelos lineales
   categoria: matematica
-  grupo: Fundamentos
+  grupo: Estadística
   estado: en-preparacion
   tipo: Curso · 14 capítulos
-  descripcion: Ordinales y cardinales, ZFC a fondo, el universo construible, forcing e independencia de la hipótesis del continuo, teoría de modelos (ultraproductos, tipos, eliminación de cuantificadores), aritmética de Peano y teoría de la demostración, con las demostraciones completas de los teoremas centrales.
-  url: /mate-logica-matematica-avanzada/
+  descripcion: Regresión lineal, logística y de Poisson bajo un mismo marco.
+  url: /mate-modelos-lineales/
+  etiqueta: En preparación
+- slug: muestreo
+  nombre: Muestreo y control de calidad
+  categoria: matematica
+  grupo: Estadística
+  estado: en-preparacion
+  tipo: Curso · 14 capítulos
+  descripcion: Muestreo aleatorio simple, estratificado, por conglomerados y en etapas, estimadores indirectos y control estadístico de calidad.
+  url: /mate-muestreo/
+  etiqueta: En preparación
+- slug: series-de-tiempo
+  nombre: Series de tiempo
+  categoria: matematica
+  grupo: Estadística
+  estado: en-preparacion
+  tipo: Curso · 11 capítulos
+  descripcion: Tendencia, estacionalidad, modelos ARIMA y pronósticos con datos reales.
+  url: /mate-series-de-tiempo/
+  etiqueta: En preparación
+- slug: teoria-del-riesgo
+  nombre: Teoría del riesgo
+  categoria: matematica
+  grupo: Actuarial y finanzas
+  estado: en-preparacion
+  tipo: Curso · 20 capítulos
+  descripcion: Teoría individual y colectiva del riesgo, tarificación con GLM, credibilidad, reservas estocásticas, reaseguro, ruina, valores extremos y catástrofes, VaR, medidas coherentes y agregación del capital de solvencia.
+  url: /mate-teoria-del-riesgo/
+  etiqueta: En preparación
+- slug: analisis-funcional
+  nombre: Análisis funcional
+  categoria: matematica
+  grupo: Análisis
+  estado: en-preparacion
+  tipo: Curso · 11 capítulos
+  descripcion: Espacios de Banach y de Hilbert, operadores, dualidad, Hahn-Banach, Baire y topologías débiles.
+  url: /mate-analisis-funcional/
+  etiqueta: En preparación
+- slug: probabilidades-avanzadas
+  nombre: Probabilidades avanzadas
+  categoria: matematica
+  grupo: Probabilidad
+  estado: en-preparacion
+  tipo: Curso · 9 capítulos
+  descripcion: 'Probabilidad con teoría de la medida: convergencia de variables aleatorias, leyes de los grandes números y teorema central del límite.'
+  url: /mate-probabilidades-avanzadas/
+  etiqueta: En preparación
+- slug: multivariante
+  nombre: Análisis multivariante
+  categoria: matematica
+  grupo: Estadística
+  estado: en-preparacion
+  tipo: Curso · 11 capítulos
+  descripcion: Componentes principales, análisis de conglomerados y discriminante, con datos que se pueden rotar.
+  url: /mate-multivariante/
+  etiqueta: En preparación
+- slug: diseno-de-experimentos
+  nombre: Diseño de experimentos
+  categoria: matematica
+  grupo: Estadística
+  estado: en-preparacion
+  tipo: Curso · 12 capítulos
+  descripcion: Diseños completamente aleatorizados, en bloques, cuadrados latinos, factoriales, confundidos y fraccionales.
+  url: /mate-diseno-de-experimentos/
+  etiqueta: En preparación
+- slug: econometria
+  nombre: Econometría
+  categoria: matematica
+  grupo: Estadística
+  estado: en-preparacion
+  tipo: Curso · 12 capítulos
+  descripcion: El modelo lineal en economía, mínimos cuadrados generalizados, modelos dinámicos, ecuaciones simultáneas y cointegración.
+  url: /mate-econometria/
+  etiqueta: En preparación
+- slug: estadistica-bayesiana
+  nombre: Estadística bayesiana
+  categoria: matematica
+  grupo: Estadística
+  estado: en-preparacion
+  tipo: Curso · 13 capítulos
+  descripcion: Inferencia bayesiana, modelos lineales con a priori, MCMC con Metropolis-Hastings y Gibbs, y filtros de Kalman.
+  url: /mate-estadistica-bayesiana/
+  etiqueta: En preparación
+- slug: riesgo-financiero
+  nombre: Matemática del riesgo financiero
+  categoria: matematica
+  grupo: Actuarial y finanzas
+  estado: en-preparacion
+  tipo: Curso · 21 capítulos
+  descripcion: Riesgo de mercado (VaR, expected shortfall y backtesting), dependencia y cópulas, riesgo de crédito del deudor y de la cartera (Merton, Vasicek e IRB, CreditMetrics), contraparte, operacional, liquidez, agregación de capital y pruebas de estrés, volatilidad realizada e implícita, sobreajuste en el backtesting y optimización de precios.
+  url: /mate-riesgo-financiero/
   etiqueta: En preparación
 - slug: ejercicios
   nombre: Tres seis cinco
@@ -777,13 +777,13 @@ cursos:
   descripcion: Trabajo de grado de la Maestría en Modelos Aleatorios de la Universidad Central de Venezuela, con el documento completo y sus fuentes.
   url: /trabajo-de-grado-modelos-aleatorios/
   etiqueta: Disponible
-- slug: arquitectura-del-computador
-  nombre: Arquitectura del computador
+- slug: matematicas-discretas
+  nombre: Matemáticas discretas
   categoria: computacion
   estado: disponible
   tipo: Curso · 14 capítulos
-  descripcion: De la compuerta lógica al procesador, la memoria y el conjunto de instrucciones, hasta donde empieza el sistema operativo.
-  url: /arquitectura-del-computador/
+  descripcion: 'La matemática de lo que se cuenta y se conecta: inducción, combinatoria, recurrencias y funciones generadoras, relaciones y órdenes, teoría de grafos, teoría de números y probabilidad discreta, sobre la red de una ciudad.'
+  url: /matematicas-discretas/
   etiqueta: Disponible
 - slug: linea-de-comandos
   nombre: Línea de comandos y PowerShell
@@ -793,6 +793,22 @@ cursos:
   descripcion: La terminal en Windows, macOS y Linux, de los primeros comandos a los scripts que automatizan el trabajo.
   url: /linea-de-comandos/
   etiqueta: En preparación
+- slug: etica-de-la-computacion
+  nombre: Ética y sociedad de la computación
+  categoria: computacion
+  estado: en-preparacion
+  tipo: Curso · 12 capítulos
+  descripcion: Marcos éticos aplicados, ética profesional, propiedad intelectual y licencias de software, privacidad y vigilancia, poder de las plataformas, trabajo y automatización, accesibilidad, divulgación de vulnerabilidades y sostenibilidad, con casos reales.
+  url: /etica-de-la-computacion/
+  etiqueta: En preparación
+- slug: arquitectura-del-computador
+  nombre: Arquitectura del computador
+  categoria: computacion
+  estado: disponible
+  tipo: Curso · 14 capítulos
+  descripcion: De la compuerta lógica al procesador, la memoria y el conjunto de instrucciones, hasta donde empieza el sistema operativo.
+  url: /arquitectura-del-computador/
+  etiqueta: Disponible
 - slug: algoritmos
   nombre: Algoritmos y estructuras de datos
   categoria: computacion
@@ -800,30 +816,6 @@ cursos:
   tipo: Curso · 14 capítulos
   descripcion: Ordenar, buscar, grafos y complejidad, con animaciones que se ejecutan paso a paso.
   url: /algoritmos/
-  etiqueta: Disponible
-- slug: bases-de-datos
-  nombre: Bases de datos
-  categoria: computacion
-  estado: en-preparacion
-  tipo: Curso · 14 capítulos
-  descripcion: Modelo relacional, SQL que se ejecuta en el navegador, índices, transacciones y bases NoSQL.
-  url: /bases-de-datos/
-  etiqueta: En preparación
-- slug: proteccion-de-datos
-  nombre: Protección de datos
-  categoria: computacion
-  estado: en-preparacion
-  tipo: Curso · 14 capítulos
-  descripcion: Cifrado, contraseñas, privacidad y las leyes de protección de datos, explicadas para todos.
-  url: /proteccion-de-datos/
-  etiqueta: En preparación
-- slug: matematicas-discretas
-  nombre: Matemáticas discretas
-  categoria: computacion
-  estado: disponible
-  tipo: Curso · 14 capítulos
-  descripcion: 'La matemática de lo que se cuenta y se conecta: inducción, combinatoria, recurrencias y funciones generadoras, relaciones y órdenes, teoría de grafos, teoría de números y probabilidad discreta, sobre la red de una ciudad.'
-  url: /matematicas-discretas/
   etiqueta: Disponible
 - slug: logica-simbolica
   nombre: Lógica simbólica
@@ -833,6 +825,54 @@ cursos:
   descripcion: 'La lógica como sistema formal y como herramienta de cómputo: sintaxis y semántica, deducción natural, lógica de predicados, corrección y completitud, resolución y Prolog, SAT y SMT, lógica modal y temporal, verificación de modelos y asistentes de demostración.'
   url: /logica-simbolica/
   etiqueta: Disponible
+- slug: teoria-de-la-informacion
+  nombre: Teoría de la información
+  categoria: computacion
+  estado: en-preparacion
+  tipo: Curso optativo · 12 capítulos
+  descripcion: 'La medida de Shannon y lo que permite: entropía, información mutua, compresión con Huffman, codificación aritmética y LZ, compresión con pérdida, capacidad de canal y códigos correctores de Hamming a LDPC, con un compresor que se construye en el curso.'
+  url: /teoria-de-la-informacion/
+  etiqueta: En preparación
+- slug: interaccion-humano-computador
+  nombre: Interacción humano-computador
+  categoria: computacion
+  estado: en-preparacion
+  tipo: Curso · 13 capítulos
+  descripcion: 'Cómo perciben, piensan y se equivocan las personas frente a una interfaz, y cómo se investiga, prototipa, evalúa y mide un diseño: de la ley de Fitts y las heurísticas de Nielsen a los experimentos controlados y las interfaces con IA.'
+  url: /interaccion-humano-computador/
+  etiqueta: En preparación
+- slug: sistemas-operativos
+  nombre: Sistemas operativos
+  categoria: computacion
+  estado: en-preparacion
+  tipo: Curso · 14 capítulos
+  descripcion: 'Qué hace el núcleo entre tus programas y el hardware: procesos e hilos, planificación, sincronización, interbloqueos, memoria virtual, sistemas de archivos, entrada y salida, virtualización y contenedores, con un sistema operativo de juguete que crece en la página.'
+  url: /sistemas-operativos/
+  etiqueta: En preparación
+- slug: algoritmos-avanzados
+  nombre: Algoritmos avanzados
+  categoria: computacion
+  estado: en-preparacion
+  tipo: Curso optativo · 11 capítulos
+  descripcion: 'Las técnicas que siguen después de un primer curso de algoritmos: análisis amortizado, algoritmos aleatorizados, hashing avanzado, estructuras de datos avanzadas, arreglos de sufijos, flujo en redes, programación lineal como herramienta, aproximación, algoritmos en línea, bosquejos para datos masivos y complejidad parametrizada.'
+  url: /algoritmos-avanzados/
+  etiqueta: En preparación
+- slug: bases-de-datos
+  nombre: Bases de datos
+  categoria: computacion
+  estado: en-preparacion
+  tipo: Curso · 14 capítulos
+  descripcion: Modelo relacional, SQL que se ejecuta en el navegador, índices, transacciones y bases NoSQL.
+  url: /bases-de-datos/
+  etiqueta: En preparación
+- slug: criptografia
+  nombre: Criptografía
+  categoria: computacion
+  estado: en-preparacion
+  tipo: Curso optativo · 12 capítulos
+  descripcion: 'Las primitivas criptográficas, su matemática y sus protocolos: seguridad demostrable, AES y sus modos, funciones hash y MAC, Diffie-Hellman, RSA, curvas elípticas, firmas, TLS 1.3, pruebas de conocimiento cero y criptografía poscuántica.'
+  url: /criptografia/
+  etiqueta: En preparación
 - slug: teoria-de-la-computacion
   nombre: Teoría de la computación
   categoria: computacion
@@ -849,37 +889,21 @@ cursos:
   descripcion: 'Cómo se diseña y se define un lenguaje: sintaxis, alcance, cálculo lambda, semántica operacional y denotacional, sistemas de tipos con inferencia de Hindley-Milner, continuaciones, efectos, objetos y macros, construyendo con un intérprete un lenguaje pequeño propio, Ceiba.'
   url: /lenguajes-de-programacion/
   etiqueta: En preparación
-- slug: compiladores
-  nombre: Compiladores
+- slug: computacion-grafica
+  nombre: Computación gráfica
   categoria: computacion
   estado: en-preparacion
-  tipo: Curso · 14 capítulos
-  descripcion: 'Cómo se traduce un lenguaje a código que ejecuta la máquina: análisis léxico y sintáctico LL y LR, análisis semántico, representación intermedia y SSA, optimizaciones, asignación de registros, WebAssembly, recolección de basura, JIT y LLVM, compilando Ceiba, el lenguaje diseñado en Lenguajes de programación.'
-  url: /compiladores/
+  tipo: Curso · 13 capítulos
+  descripcion: 'Cómo una computadora convierte triángulos en imágenes: transformaciones, cámaras, rasterizado, color, sombreado, texturas, shaders en WebGL y WebGPU, trazado de rayos, curvas y animación, con un renderizador que se escribe desde cero en la página.'
+  url: /computacion-grafica/
   etiqueta: En preparación
-- slug: sistemas-operativos
-  nombre: Sistemas operativos
+- slug: computacion-cuantica
+  nombre: Computación cuántica
   categoria: computacion
   estado: en-preparacion
-  tipo: Curso · 14 capítulos
-  descripcion: 'Qué hace el núcleo entre tus programas y el hardware: procesos e hilos, planificación, sincronización, interbloqueos, memoria virtual, sistemas de archivos, entrada y salida, virtualización y contenedores, con un sistema operativo de juguete que crece en la página.'
-  url: /sistemas-operativos/
-  etiqueta: En preparación
-- slug: redes-de-computadoras
-  nombre: Redes de computadoras
-  categoria: computacion
-  estado: en-preparacion
-  tipo: Curso · 14 capítulos
-  descripcion: 'Internet por dentro, a nivel universitario: *sockets*, Ethernet, IP, enrutamiento con Dijkstra, Bellman-Ford y BGP, TCP y el control de congestión, QUIC, DNS, NAT y redes definidas por software, con simuladores de paquetes y prácticas con herramientas públicas.'
-  url: /redes-de-computadoras/
-  etiqueta: En preparación
-- slug: sistemas-distribuidos
-  nombre: Sistemas distribuidos
-  categoria: computacion
-  estado: en-preparacion
-  tipo: Curso · 14 capítulos
-  descripcion: 'Muchas máquinas que se comportan como una sola: fallas, relojes de Lamport y vectoriales, replicación, consistencia, CAP, consenso con Paxos y Raft, transacciones distribuidas y CRDT, con un almacén clave-valor replicado que se ve funcionar.'
-  url: /sistemas-distribuidos/
+  tipo: Curso optativo · 12 capítulos
+  descripcion: Qubits, compuertas y circuitos, entrelazamiento y medición, los algoritmos de Deutsch-Jozsa, Grover y Shor, la transformada cuántica de Fourier, el ruido y la corrección de errores, con un simulador de circuitos en el navegador.
+  url: /computacion-cuantica/
   etiqueta: En preparación
 - slug: computacion-paralela
   nombre: Computación paralela y GPU
@@ -889,6 +913,46 @@ cursos:
   descripcion: 'Cómo se reparte un cálculo entre muchos núcleos, vectores y miles de hilos de una GPU: las leyes de Amdahl y Gustafson, la localidad, los modelos de memoria, OpenMP, SIMD, CUDA y WebGPU, MPI y el paralelismo con que se entrenan los modelos de IA.'
   url: /computacion-paralela/
   etiqueta: En preparación
+- slug: redes-de-computadoras
+  nombre: Redes de computadoras
+  categoria: computacion
+  estado: en-preparacion
+  tipo: Curso · 14 capítulos
+  descripcion: 'Internet por dentro, a nivel universitario: *sockets*, Ethernet, IP, enrutamiento con Dijkstra, Bellman-Ford y BGP, TCP y el control de congestión, QUIC, DNS, NAT y redes definidas por software, con simuladores de paquetes y prácticas con herramientas públicas.'
+  url: /redes-de-computadoras/
+  etiqueta: En preparación
+- slug: proteccion-de-datos
+  nombre: Protección de datos
+  categoria: computacion
+  estado: en-preparacion
+  tipo: Curso · 14 capítulos
+  descripcion: Cifrado, contraseñas, privacidad y las leyes de protección de datos, explicadas para todos.
+  url: /proteccion-de-datos/
+  etiqueta: En preparación
+- slug: compiladores
+  nombre: Compiladores
+  categoria: computacion
+  estado: en-preparacion
+  tipo: Curso · 14 capítulos
+  descripcion: 'Cómo se traduce un lenguaje a código que ejecuta la máquina: análisis léxico y sintáctico LL y LR, análisis semántico, representación intermedia y SSA, optimizaciones, asignación de registros, WebAssembly, recolección de basura, JIT y LLVM, compilando Ceiba, el lenguaje diseñado en Lenguajes de programación.'
+  url: /compiladores/
+  etiqueta: En preparación
+- slug: sistemas-distribuidos
+  nombre: Sistemas distribuidos
+  categoria: computacion
+  estado: en-preparacion
+  tipo: Curso · 14 capítulos
+  descripcion: 'Muchas máquinas que se comportan como una sola: fallas, relojes de Lamport y vectoriales, replicación, consistencia, CAP, consenso con Paxos y Raft, transacciones distribuidas y CRDT, con un almacén clave-valor replicado que se ve funcionar.'
+  url: /sistemas-distribuidos/
+  etiqueta: En preparación
+- slug: sistemas-embebidos
+  nombre: Sistemas embebidos e IoT
+  categoria: computacion
+  estado: en-preparacion
+  tipo: Curso optativo · 11 capítulos
+  descripcion: 'Computadores pequeños que miden y actúan sobre el mundo: microcontroladores, entradas y salidas, interrupciones, tiempo real, sensores, energía, los buses I2C y SPI, MQTT y LoRa, seguridad y actualizaciones remotas, de la placa a la nube.'
+  url: /sistemas-embebidos/
+  etiqueta: En preparación
 - slug: seguridad-informatica
   nombre: Seguridad informática
   categoria: computacion
@@ -896,54 +960,6 @@ cursos:
   tipo: Curso · 14 capítulos
   descripcion: 'Vulnerabilidades, ataques y defensas en el software, la web, las redes y los sistemas: modelo de amenazas, errores de memoria y su explotación, inyección, autenticación, privilegios, cadena de suministro, *fuzzing* y respuesta a incidentes.'
   url: /seguridad-informatica/
-  etiqueta: En preparación
-- slug: investigacion-de-operaciones
-  nombre: Investigación de operaciones
-  categoria: computacion
-  estado: en-preparacion
-  tipo: Curso · 14 capítulos
-  descripcion: 'Cómo se convierten las decisiones de una empresa en modelos que se resuelven: programación lineal y el símplex, dualidad, programación entera, redes, programación dinámica, colas, inventarios, decisiones bajo incertidumbre, metaheurísticas y solucionadores.'
-  url: /investigacion-de-operaciones/
-  etiqueta: En preparación
-- slug: computacion-grafica
-  nombre: Computación gráfica
-  categoria: computacion
-  estado: en-preparacion
-  tipo: Curso · 13 capítulos
-  descripcion: 'Cómo una computadora convierte triángulos en imágenes: transformaciones, cámaras, rasterizado, color, sombreado, texturas, shaders en WebGL y WebGPU, trazado de rayos, curvas y animación, con un renderizador que se escribe desde cero en la página.'
-  url: /computacion-grafica/
-  etiqueta: En preparación
-- slug: interaccion-humano-computador
-  nombre: Interacción humano-computador
-  categoria: computacion
-  estado: en-preparacion
-  tipo: Curso · 13 capítulos
-  descripcion: 'Cómo perciben, piensan y se equivocan las personas frente a una interfaz, y cómo se investiga, prototipa, evalúa y mide un diseño: de la ley de Fitts y las heurísticas de Nielsen a los experimentos controlados y las interfaces con IA.'
-  url: /interaccion-humano-computador/
-  etiqueta: En preparación
-- slug: etica-de-la-computacion
-  nombre: Ética y sociedad de la computación
-  categoria: computacion
-  estado: en-preparacion
-  tipo: Curso · 12 capítulos
-  descripcion: Marcos éticos aplicados, ética profesional, propiedad intelectual y licencias de software, privacidad y vigilancia, poder de las plataformas, trabajo y automatización, accesibilidad, divulgación de vulnerabilidades y sostenibilidad, con casos reales.
-  url: /etica-de-la-computacion/
-  etiqueta: En preparación
-- slug: criptografia
-  nombre: Criptografía
-  categoria: computacion
-  estado: en-preparacion
-  tipo: Curso optativo · 12 capítulos
-  descripcion: 'Las primitivas criptográficas, su matemática y sus protocolos: seguridad demostrable, AES y sus modos, funciones hash y MAC, Diffie-Hellman, RSA, curvas elípticas, firmas, TLS 1.3, pruebas de conocimiento cero y criptografía poscuántica.'
-  url: /criptografia/
-  etiqueta: En preparación
-- slug: computacion-cuantica
-  nombre: Computación cuántica
-  categoria: computacion
-  estado: en-preparacion
-  tipo: Curso optativo · 12 capítulos
-  descripcion: Qubits, compuertas y circuitos, entrelazamiento y medición, los algoritmos de Deutsch-Jozsa, Grover y Shor, la transformada cuántica de Fourier, el ruido y la corrección de errores, con un simulador de circuitos en el navegador.
-  url: /computacion-cuantica/
   etiqueta: En preparación
 - slug: vision-por-computador
   nombre: Visión por computador
@@ -961,38 +977,14 @@ cursos:
   descripcion: 'Cómo un robot sabe dónde está y decide cómo moverse: posiciones y giros, cinemática directa e inversa, dinámica, control PID, filtros de Kalman y de partículas, SLAM, planificación de movimiento y ROS.'
   url: /robotica/
   etiqueta: En preparación
-- slug: sistemas-embebidos
-  nombre: Sistemas embebidos e IoT
+- slug: investigacion-de-operaciones
+  nombre: Investigación de operaciones
   categoria: computacion
   estado: en-preparacion
-  tipo: Curso optativo · 11 capítulos
-  descripcion: 'Computadores pequeños que miden y actúan sobre el mundo: microcontroladores, entradas y salidas, interrupciones, tiempo real, sensores, energía, los buses I2C y SPI, MQTT y LoRa, seguridad y actualizaciones remotas, de la placa a la nube.'
-  url: /sistemas-embebidos/
+  tipo: Curso · 14 capítulos
+  descripcion: 'Cómo se convierten las decisiones de una empresa en modelos que se resuelven: programación lineal y el símplex, dualidad, programación entera, redes, programación dinámica, colas, inventarios, decisiones bajo incertidumbre, metaheurísticas y solucionadores.'
+  url: /investigacion-de-operaciones/
   etiqueta: En preparación
-- slug: teoria-de-la-informacion
-  nombre: Teoría de la información
-  categoria: computacion
-  estado: en-preparacion
-  tipo: Curso optativo · 12 capítulos
-  descripcion: 'La medida de Shannon y lo que permite: entropía, información mutua, compresión con Huffman, codificación aritmética y LZ, compresión con pérdida, capacidad de canal y códigos correctores de Hamming a LDPC, con un compresor que se construye en el curso.'
-  url: /teoria-de-la-informacion/
-  etiqueta: En preparación
-- slug: algoritmos-avanzados
-  nombre: Algoritmos avanzados
-  categoria: computacion
-  estado: en-preparacion
-  tipo: Curso optativo · 11 capítulos
-  descripcion: 'Las técnicas que siguen después de un primer curso de algoritmos: análisis amortizado, algoritmos aleatorizados, hashing avanzado, estructuras de datos avanzadas, arreglos de sufijos, flujo en redes, programación lineal como herramienta, aproximación, algoritmos en línea, bosquejos para datos masivos y complejidad parametrizada.'
-  url: /algoritmos-avanzados/
-  etiqueta: En preparación
-- slug: desarrollo-de-aplicaciones
-  nombre: Ingeniería de software
-  categoria: software
-  estado: disponible
-  tipo: Curso · 11 capítulos
-  descripcion: El oficio de construir software en equipo, con requisitos, código limpio, patrones de diseño, pruebas y arquitectura.
-  url: /desarrollo-de-aplicaciones/
-  etiqueta: Disponible
 - slug: paginas-web
   nombre: Páginas web
   categoria: software
@@ -1000,6 +992,14 @@ cursos:
   tipo: Curso · 11 capítulos
   descripcion: HTML, CSS, las herramientas del desarrollador y sitios estáticos publicados gratis, que Google encuentra y se ven bien al compartir.
   url: /paginas-web/
+  etiqueta: Disponible
+- slug: fundamentos-programacion
+  nombre: Fundamentos de programación
+  categoria: software
+  estado: disponible
+  tipo: Curso · 14 capítulos
+  descripcion: 'El primer curso de programación, común a todos los lenguajes: decidir, repetir, dividir el problema, leer errores y probar, con código que corre en la página.'
+  url: /fundamentos-programacion/
   etiqueta: Disponible
 - slug: jekyll
   nombre: Sitios con Jekyll y GitHub Pages
@@ -1009,6 +1009,54 @@ cursos:
   descripcion: Un sitio estático con plantillas, datos y Markdown, publicado en GitHub Pages, y los prompts para que un asistente de IA lo amplíe sin desordenarlo.
   url: /jekyll/
   etiqueta: En preparación
+- slug: go
+  nombre: Go
+  categoria: software
+  estado: en-preparacion
+  tipo: Curso · 10 capítulos
+  descripcion: Un lenguaje simple para servicios de red e infraestructura, con goroutines y canales.
+  url: /go/
+  etiqueta: En preparación
+- slug: javascript
+  nombre: JavaScript
+  categoria: software
+  estado: en-preparacion
+  tipo: Curso · 10 capítulos
+  descripcion: El lenguaje de la web por dentro, con closures, prototipos, el event loop, promesas y módulos.
+  url: /javascript/
+  etiqueta: En preparación
+- slug: programacion-python
+  nombre: Programación en Python
+  categoria: software
+  estado: en-preparacion
+  tipo: Curso · 11 capítulos
+  descripcion: Python desde cero, con código que se ejecuta en el navegador.
+  url: /programacion-python/
+  etiqueta: En preparación
+- slug: rust
+  nombre: Rust
+  categoria: software
+  estado: en-preparacion
+  tipo: Curso · 11 capítulos
+  descripcion: Seguridad de memoria sin recolector de basura, con ownership, préstamos y WebAssembly.
+  url: /rust/
+  etiqueta: En preparación
+- slug: desarrollo-de-aplicaciones
+  nombre: Ingeniería de software
+  categoria: software
+  estado: disponible
+  tipo: Curso · 11 capítulos
+  descripcion: El oficio de construir software en equipo, con requisitos, código limpio, patrones de diseño, pruebas y arquitectura.
+  url: /desarrollo-de-aplicaciones/
+  etiqueta: Disponible
+- slug: aplicaciones-moviles
+  nombre: Aplicaciones móviles
+  categoria: software
+  estado: disponible
+  tipo: Curso · 11 capítulos
+  descripcion: Aplicaciones nativas, híbridas y web progresivas, y cómo llegan a las tiendas.
+  url: /aplicaciones-moviles/
+  etiqueta: Disponible
 - slug: frontend
   nombre: Frontend
   categoria: software
@@ -1016,6 +1064,22 @@ cursos:
   tipo: Curso · 13 capítulos
   descripcion: Componentes, estado, estilos, rendimiento y accesibilidad con los frameworks de hoy, la parte de la aplicación que ve el usuario.
   url: /frontend/
+  etiqueta: Disponible
+- slug: typescript
+  nombre: TypeScript
+  categoria: software
+  estado: disponible
+  tipo: Curso · 12 capítulos
+  descripcion: Por qué JavaScript necesitó tipos y cómo TypeScript ganó en el frontend y en el backend.
+  url: /typescript/
+  etiqueta: Disponible
+- slug: devops
+  nombre: DevOps
+  categoria: software
+  estado: disponible
+  tipo: Curso · 12 capítulos
+  descripcion: Control de versiones, integración y entrega continua, contenedores y monitoreo.
+  url: /devops/
   etiqueta: Disponible
 - slug: backend
   nombre: Backend y APIs
@@ -1033,70 +1097,6 @@ cursos:
   descripcion: La historia de la web como aplicación, de CGI a React, contada por los patrones que nacieron en cada época y hoy viven en los frameworks.
   url: /aplicaciones-web/
   etiqueta: Disponible
-- slug: aplicaciones-moviles
-  nombre: Aplicaciones móviles
-  categoria: software
-  estado: disponible
-  tipo: Curso · 11 capítulos
-  descripcion: Aplicaciones nativas, híbridas y web progresivas, y cómo llegan a las tiendas.
-  url: /aplicaciones-moviles/
-  etiqueta: Disponible
-- slug: devops
-  nombre: DevOps
-  categoria: software
-  estado: disponible
-  tipo: Curso · 12 capítulos
-  descripcion: Control de versiones, integración y entrega continua, contenedores y monitoreo.
-  url: /devops/
-  etiqueta: Disponible
-- slug: fundamentos-programacion
-  nombre: Fundamentos de programación
-  categoria: software
-  estado: disponible
-  tipo: Curso · 14 capítulos
-  descripcion: 'El primer curso de programación, común a todos los lenguajes: decidir, repetir, dividir el problema, leer errores y probar, con código que corre en la página.'
-  url: /fundamentos-programacion/
-  etiqueta: Disponible
-- slug: programacion-python
-  nombre: Programación en Python
-  categoria: software
-  estado: en-preparacion
-  tipo: Curso · 11 capítulos
-  descripcion: Python desde cero, con código que se ejecuta en el navegador.
-  url: /programacion-python/
-  etiqueta: En preparación
-- slug: javascript
-  nombre: JavaScript
-  categoria: software
-  estado: en-preparacion
-  tipo: Curso · 10 capítulos
-  descripcion: El lenguaje de la web por dentro, con closures, prototipos, el event loop, promesas y módulos.
-  url: /javascript/
-  etiqueta: En preparación
-- slug: typescript
-  nombre: TypeScript
-  categoria: software
-  estado: disponible
-  tipo: Curso · 12 capítulos
-  descripcion: Por qué JavaScript necesitó tipos y cómo TypeScript ganó en el frontend y en el backend.
-  url: /typescript/
-  etiqueta: Disponible
-- slug: go
-  nombre: Go
-  categoria: software
-  estado: en-preparacion
-  tipo: Curso · 10 capítulos
-  descripcion: Un lenguaje simple para servicios de red e infraestructura, con goroutines y canales.
-  url: /go/
-  etiqueta: En preparación
-- slug: rust
-  nombre: Rust
-  categoria: software
-  estado: en-preparacion
-  tipo: Curso · 11 capítulos
-  descripcion: Seguridad de memoria sin recolector de basura, con ownership, préstamos y WebAssembly.
-  url: /rust/
-  etiqueta: En preparación
 - slug: sistemas-crm
   nombre: 'CRM: el sistema que conoce a cada cliente'
   categoria: software
@@ -1113,6 +1113,15 @@ cursos:
   descripcion: 'Qué es un ERP y cómo funciona por dentro: los datos maestros, los procesos de la venta al cobro, de la compra al pago, el inventario, la manufactura y la nómina, la contabilidad que nace sola de cada operación, la arquitectura de módulos, ORM y permisos, las integraciones, cómo se construye un módulo y cómo se elige, se implanta y se migra un ERP sin que fracase.'
   url: /sistemas-erp/
   etiqueta: En preparación
+- slug: adopcion-de-ia
+  nombre: IA en la empresa
+  categoria: ia
+  estado: disponible
+  tipo: Curso · 14 capítulos
+  descripcion: Los pasos que da una empresa para adoptar la IA, del diagnóstico y los primeros casos al modelo operativo, los pilotos que escalan y los KPI.
+  url: /adopcion-de-ia/
+  destacado: 4
+  etiqueta: Disponible
 - slug: programacion-r
   nombre: R y aplicaciones interactivas
   categoria: ia
@@ -1120,6 +1129,14 @@ cursos:
   tipo: Curso · 14 capítulos
   descripcion: Programación en R, gráficos dinámicos y aplicaciones Shiny para el análisis de datos.
   url: /programacion-r/
+  etiqueta: Disponible
+- slug: ciencia-de-datos
+  nombre: Ciencia de datos
+  categoria: ia
+  estado: disponible
+  tipo: Curso · 10 capítulos
+  descripcion: Del dato crudo a la decisión, con limpieza, visualización, minería de datos y de texto.
+  url: /ciencia-de-datos/
   etiqueta: Disponible
 - slug: inteligencia-artificial
   nombre: Inteligencia artificial clásica
@@ -1137,22 +1154,6 @@ cursos:
   descripcion: Pipelines, data warehouse, lakehouse, streaming y orquestación, el camino de un dato desde la fuente hasta el tablero.
   url: /ingenieria-de-datos/
   etiqueta: Disponible
-- slug: aplicaciones-con-ia
-  nombre: Aplicaciones con IA
-  categoria: ia
-  estado: disponible
-  tipo: Curso · 20 capítulos
-  descripcion: Modelos dentro de un producto, nivel por nivel, de la generación con contexto a los agentes, con RAG, herramientas, MCP y evaluación.
-  url: /aplicaciones-con-ia/
-  etiqueta: Disponible
-- slug: ciencia-de-datos
-  nombre: Ciencia de datos
-  categoria: ia
-  estado: disponible
-  tipo: Curso · 10 capítulos
-  descripcion: Del dato crudo a la decisión, con limpieza, visualización, minería de datos y de texto.
-  url: /ciencia-de-datos/
-  etiqueta: Disponible
 - slug: aprendizaje-estadistico
   nombre: Aprendizaje automático
   categoria: ia
@@ -1168,6 +1169,14 @@ cursos:
   tipo: Curso · 10 capítulos
   descripcion: Redes neuronales que se entrenan en el navegador, de la neurona a las redes convolucionales.
   url: /aprendizaje-profundo/
+  etiqueta: Disponible
+- slug: ia-responsable
+  nombre: IA responsable
+  categoria: ia
+  estado: disponible
+  tipo: Curso · 8 capítulos
+  descripcion: Sesgo, equidad, transparencia, derechos de autor, regulación y gobierno de la IA en una organización.
+  url: /ia-responsable/
   etiqueta: Disponible
 - slug: aprendizaje-por-refuerzo
   nombre: Aprendizaje por refuerzo
@@ -1185,6 +1194,14 @@ cursos:
   descripcion: Cómo funciona un modelo de lenguaje por dentro, tokens, embeddings, entrenamiento y evaluación.
   url: /modelos-de-ia/
   etiqueta: Disponible
+- slug: mlops
+  nombre: IA en producción (MLOps)
+  categoria: ia
+  estado: disponible
+  tipo: Curso · 11 capítulos
+  descripcion: Versionar, desplegar y vigilar modelos, con la deriva que los degrada y el reentrenamiento que los recupera.
+  url: /mlops/
+  etiqueta: Disponible
 - slug: ia-generativa
   nombre: IA generativa
   categoria: ia
@@ -1193,22 +1210,13 @@ cursos:
   descripcion: Texto, imagen y código generados por IA, cómo pedirlos bien y cómo usarlos en el trabajo.
   url: /ia-generativa/
   etiqueta: Disponible
-- slug: adopcion-de-ia
-  nombre: IA en la empresa
+- slug: aplicaciones-con-ia
+  nombre: Aplicaciones con IA
   categoria: ia
   estado: disponible
-  tipo: Curso · 14 capítulos
-  descripcion: Los pasos que da una empresa para adoptar la IA, del diagnóstico y los primeros casos al modelo operativo, los pilotos que escalan y los KPI.
-  url: /adopcion-de-ia/
-  destacado: 4
-  etiqueta: Disponible
-- slug: chatbots-empresariales
-  nombre: Cómo construir chatbots empresariales
-  categoria: ia
-  estado: disponible
-  tipo: Curso · 17 capítulos
-  descripcion: Diseñar, construir y operar el chatbot de una empresa, con canales como WhatsApp, traspaso a humanos, pagos, métricas y el proyecto de implementación.
-  url: /chatbots-empresariales/
+  tipo: Curso · 20 capítulos
+  descripcion: Modelos dentro de un producto, nivel por nivel, de la generación con contexto a los agentes, con RAG, herramientas, MCP y evaluación.
+  url: /aplicaciones-con-ia/
   etiqueta: Disponible
 - slug: agentes-personales
   nombre: Agentes personales
@@ -1218,6 +1226,14 @@ cursos:
   descripcion: Agentes de IA que trabajan para ti, con herramientas, memoria, permisos y aprobación humana.
   url: /agentes-personales/
   etiqueta: Disponible
+- slug: chatbots-empresariales
+  nombre: Cómo construir chatbots empresariales
+  categoria: ia
+  estado: disponible
+  tipo: Curso · 17 capítulos
+  descripcion: Diseñar, construir y operar el chatbot de una empresa, con canales como WhatsApp, traspaso a humanos, pagos, métricas y el proyecto de implementación.
+  url: /chatbots-empresariales/
+  etiqueta: Disponible
 - slug: arneses
   nombre: Cómo construir un arnés
   categoria: ia
@@ -1226,22 +1242,6 @@ cursos:
   descripcion: El arnés que gobierna a un agente de IA, con reglas, validadores y registros, construido paso a paso.
   url: /arneses/
   destacado: 3
-  etiqueta: Disponible
-- slug: mlops
-  nombre: IA en producción (MLOps)
-  categoria: ia
-  estado: disponible
-  tipo: Curso · 11 capítulos
-  descripcion: Versionar, desplegar y vigilar modelos, con la deriva que los degrada y el reentrenamiento que los recupera.
-  url: /mlops/
-  etiqueta: Disponible
-- slug: ia-responsable
-  nombre: IA responsable
-  categoria: ia
-  estado: disponible
-  tipo: Curso · 8 capítulos
-  descripcion: Sesgo, equidad, transparencia, derechos de autor, regulación y gobierno de la IA en una organización.
-  url: /ia-responsable/
   etiqueta: Disponible
 - slug: modelos-mentales
   nombre: Modelos mentales
