@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 5
+  disponibles: 6
   total: 26
 - id: matematica
   nombre: Matemática
@@ -820,11 +820,11 @@ cursos:
 - slug: redes-de-computadoras
   nombre: Redes de computadoras
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: 'Internet por dentro, a nivel universitario: *sockets*, Ethernet, IP, enrutamiento con Dijkstra, Bellman-Ford y BGP, TCP y el control de congestión, QUIC, DNS, NAT y redes definidas por software, con simuladores de paquetes y prácticas con herramientas públicas.'
   url: /redes-de-computadoras/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: teoria-de-la-computacion
   nombre: Teoría de la computación
   categoria: computacion
