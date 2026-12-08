@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 6
+  disponibles: 7
   total: 26
 - id: matematica
   nombre: Matemática
@@ -828,11 +828,11 @@ cursos:
 - slug: teoria-de-la-computacion
   nombre: Teoría de la computación
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 13 capítulos
   descripcion: 'Qué puede calcular una máquina y a qué costo: autómatas finitos y expresiones regulares, gramáticas y autómatas de pila, máquinas de Turing, indecidibilidad, P, NP, el teorema de Cook-Levin y la complejidad en espacio.'
   url: /teoria-de-la-computacion/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: lenguajes-de-programacion
   nombre: Lenguajes de programación
   categoria: computacion
