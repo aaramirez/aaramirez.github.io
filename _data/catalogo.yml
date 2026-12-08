@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 2
+  disponibles: 3
   total: 26
 - id: matematica
   nombre: Matemática
@@ -796,11 +796,11 @@ cursos:
 - slug: algoritmos
   nombre: Algoritmos y estructuras de datos
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: Ordenar, buscar, grafos y complejidad, con animaciones que se ejecutan paso a paso.
   url: /algoritmos/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: bases-de-datos
   nombre: Bases de datos
   categoria: computacion
