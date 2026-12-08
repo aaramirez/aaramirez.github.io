@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 4
+  disponibles: 5
   total: 26
 - id: matematica
   nombre: Matemática
@@ -812,11 +812,11 @@ cursos:
 - slug: sistemas-operativos
   nombre: Sistemas operativos
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: 'Qué hace el núcleo entre tus programas y el hardware: procesos e hilos, planificación, sincronización, interbloqueos, memoria virtual, sistemas de archivos, entrada y salida, virtualización y contenedores, con un sistema operativo de juguete que crece en la página.'
   url: /sistemas-operativos/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: redes-de-computadoras
   nombre: Redes de computadoras
   categoria: computacion
