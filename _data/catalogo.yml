@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 3
+  disponibles: 4
   total: 26
 - id: matematica
   nombre: Matemática
@@ -780,11 +780,11 @@ cursos:
 - slug: arquitectura-del-computador
   nombre: Arquitectura del computador
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: De la compuerta lógica al procesador, la memoria y el conjunto de instrucciones, hasta donde empieza el sistema operativo.
   url: /arquitectura-del-computador/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: linea-de-comandos
   nombre: Línea de comandos y PowerShell
   categoria: computacion
