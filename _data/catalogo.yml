@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 10
+  disponibles: 11
   total: 26
 - id: matematica
   nombre: Matemática
@@ -860,11 +860,11 @@ cursos:
 - slug: sistemas-distribuidos
   nombre: Sistemas distribuidos
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: 'Muchas máquinas que se comportan como una sola: fallas, relojes de Lamport y vectoriales, replicación, consistencia, CAP, consenso con Paxos y Raft, transacciones distribuidas y CRDT, con un almacén clave-valor replicado que se ve funcionar.'
   url: /sistemas-distribuidos/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: seguridad-informatica
   nombre: Seguridad informática
   categoria: computacion
