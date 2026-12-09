@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 12
+  disponibles: 13
   total: 26
 - id: matematica
   nombre: Matemática
@@ -876,11 +876,11 @@ cursos:
 - slug: linea-de-comandos
   nombre: Línea de comandos y PowerShell
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: La terminal en Windows, macOS y Linux, de los primeros comandos a los scripts que automatizan el trabajo.
   url: /linea-de-comandos/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: etica-de-la-computacion
   nombre: Ética y sociedad de la computación
   categoria: computacion
