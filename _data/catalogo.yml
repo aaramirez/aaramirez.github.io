@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 11
+  disponibles: 12
   total: 26
 - id: matematica
   nombre: Matemática
@@ -868,11 +868,11 @@ cursos:
 - slug: seguridad-informatica
   nombre: Seguridad informática
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: 'Vulnerabilidades, ataques y defensas en el software, la web, las redes y los sistemas: modelo de amenazas, errores de memoria y su explotación, inyección, autenticación, privilegios, cadena de suministro, *fuzzing* y respuesta a incidentes.'
   url: /seguridad-informatica/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: linea-de-comandos
   nombre: Línea de comandos y PowerShell
   categoria: computacion
