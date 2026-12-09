@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 8
+  disponibles: 9
   total: 26
 - id: matematica
   nombre: Matemática
@@ -844,11 +844,11 @@ cursos:
 - slug: compiladores
   nombre: Compiladores
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: 'Cómo se traduce un lenguaje a código que ejecuta la máquina: análisis léxico y sintáctico LL y LR, análisis semántico, representación intermedia y SSA, optimizaciones, asignación de registros, WebAssembly, recolección de basura, JIT y LLVM, compilando Ceiba, el lenguaje diseñado en Lenguajes de programación.'
   url: /compiladores/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: bases-de-datos
   nombre: Bases de datos
   categoria: computacion
