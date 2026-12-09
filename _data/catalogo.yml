@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 15
+  disponibles: 16
   total: 26
 - id: matematica
   nombre: Matemática
@@ -980,11 +980,11 @@ cursos:
 - slug: investigacion-de-operaciones
   nombre: Investigación de operaciones
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: 'Cómo se convierten las decisiones de una empresa en modelos que se resuelven: programación lineal y el símplex, dualidad, programación entera, redes, programación dinámica, colas, inventarios, decisiones bajo incertidumbre, metaheurísticas y solucionadores.'
   url: /investigacion-de-operaciones/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: paginas-web
   nombre: Páginas web
   categoria: software
