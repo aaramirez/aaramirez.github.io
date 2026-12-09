@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 13
+  disponibles: 14
   total: 26
 - id: matematica
   nombre: Matemática
@@ -948,11 +948,11 @@ cursos:
 - slug: proteccion-de-datos
   nombre: Protección de datos
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: Cifrado, contraseñas, privacidad y las leyes de protección de datos, explicadas para todos.
   url: /proteccion-de-datos/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: sistemas-embebidos
   nombre: Sistemas embebidos e IoT
   categoria: computacion
