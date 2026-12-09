@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 14
+  disponibles: 15
   total: 26
 - id: matematica
   nombre: Matemática
@@ -940,11 +940,11 @@ cursos:
 - slug: computacion-paralela
   nombre: Computación paralela y GPU
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
   descripcion: 'Cómo se reparte un cálculo entre muchos núcleos, vectores y miles de hilos de una GPU: las leyes de Amdahl y Gustafson, la localidad, los modelos de memoria, OpenMP, SIMD, CUDA y WebGPU, MPI y el paralelismo con que se entrenan los modelos de IA.'
   url: /computacion-paralela/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: proteccion-de-datos
   nombre: Protección de datos
   categoria: computacion
