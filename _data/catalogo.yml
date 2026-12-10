@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 20
+  disponibles: 21
   total: 26
 - id: matematica
   nombre: Matemática
@@ -932,11 +932,11 @@ cursos:
 - slug: computacion-cuantica
   nombre: Computación cuántica
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso optativo · 12 capítulos
   descripcion: Qubits, compuertas y circuitos, entrelazamiento y medición, los algoritmos de Deutsch-Jozsa, Grover y Shor, la transformada cuántica de Fourier, el ruido y la corrección de errores, con un simulador de circuitos en el navegador.
   url: /computacion-cuantica/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: computacion-paralela
   nombre: Computación paralela y GPU
   categoria: computacion
