@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 18
+  disponibles: 19
   total: 26
 - id: matematica
   nombre: Matemática
@@ -884,11 +884,11 @@ cursos:
 - slug: etica-de-la-computacion
   nombre: Ética y sociedad de la computación
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
   descripcion: Marcos éticos aplicados, ética profesional, propiedad intelectual y licencias de software, privacidad y vigilancia, poder de las plataformas, trabajo y automatización, accesibilidad, divulgación de vulnerabilidades y sostenibilidad, con casos reales.
   url: /etica-de-la-computacion/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: teoria-de-la-informacion
   nombre: Teoría de la información
   categoria: computacion
