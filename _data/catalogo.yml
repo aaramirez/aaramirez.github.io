@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 17
+  disponibles: 18
   total: 26
 - id: matematica
   nombre: Matemática
@@ -900,11 +900,11 @@ cursos:
 - slug: interaccion-humano-computador
   nombre: Interacción humano-computador
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 13 capítulos
   descripcion: 'Cómo perciben, piensan y se equivocan las personas frente a una interfaz, y cómo se investiga, prototipa, evalúa y mide un diseño: de la ley de Fitts y las heurísticas de Nielsen a los experimentos controlados y las interfaces con IA.'
   url: /interaccion-humano-computador/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: algoritmos-avanzados
   nombre: Algoritmos avanzados
   categoria: computacion
