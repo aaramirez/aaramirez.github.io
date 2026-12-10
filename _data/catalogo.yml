@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 21
+  disponibles: 22
   total: 26
 - id: matematica
   nombre: Matemática
@@ -964,11 +964,11 @@ cursos:
 - slug: vision-por-computador
   nombre: Visión por computador
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso optativo · 11 capítulos
   descripcion: 'Cómo una computadora interpreta imágenes: filtros y bordes, características y correspondencias, geometría de cámaras y calibración, estéreo y reconstrucción 3D, flujo óptico, seguimiento, segmentación y detección de objetos, con una app que usa la cámara del lector.'
   url: /vision-por-computador/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: robotica
   nombre: Robótica
   categoria: computacion
