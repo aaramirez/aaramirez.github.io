@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 25
+  disponibles: 26
   total: 26
 - id: matematica
   nombre: Matemática
@@ -908,11 +908,11 @@ cursos:
 - slug: algoritmos-avanzados
   nombre: Algoritmos avanzados
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso optativo · 11 capítulos
   descripcion: 'Las técnicas que siguen después de un primer curso de algoritmos: análisis amortizado, algoritmos aleatorizados, hashing avanzado, estructuras de datos avanzadas, arreglos de sufijos, flujo en redes, programación lineal como herramienta, aproximación, algoritmos en línea, bosquejos para datos masivos y complejidad parametrizada.'
   url: /algoritmos-avanzados/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: criptografia
   nombre: Criptografía
   categoria: computacion
