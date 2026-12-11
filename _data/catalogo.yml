@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 23
+  disponibles: 24
   total: 26
 - id: matematica
   nombre: Matemática
@@ -956,11 +956,11 @@ cursos:
 - slug: sistemas-embebidos
   nombre: Sistemas embebidos e IoT
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso optativo · 11 capítulos
   descripcion: 'Computadores pequeños que miden y actúan sobre el mundo: microcontroladores, entradas y salidas, interrupciones, tiempo real, sensores, energía, los buses I2C y SPI, MQTT y LoRa, seguridad y actualizaciones remotas, de la placa a la nube.'
   url: /sistemas-embebidos/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: vision-por-computador
   nombre: Visión por computador
   categoria: computacion
