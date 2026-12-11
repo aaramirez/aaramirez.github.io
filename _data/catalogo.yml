@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 22
+  disponibles: 23
   total: 26
 - id: matematica
   nombre: Matemática
@@ -972,11 +972,11 @@ cursos:
 - slug: robotica
   nombre: Robótica
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso optativo · 12 capítulos
   descripcion: 'Cómo un robot sabe dónde está y decide cómo moverse: posiciones y giros, cinemática directa e inversa, dinámica, control PID, filtros de Kalman y de partículas, SLAM, planificación de movimiento y ROS.'
   url: /robotica/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: investigacion-de-operaciones
   nombre: Investigación de operaciones
   categoria: computacion
