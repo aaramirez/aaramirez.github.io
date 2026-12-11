@@ -23,7 +23,7 @@ categorias:
 - id: software
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
-  disponibles: 11
+  disponibles: 12
   total: 16
 - id: computacion
   nombre: Computación
@@ -1036,11 +1036,11 @@ cursos:
 - slug: rust
   nombre: Rust
   categoria: software
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 11 capítulos
   descripcion: Seguridad de memoria sin recolector de basura, con ownership, préstamos y WebAssembly.
   url: /rust/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: desarrollo-de-aplicaciones
   nombre: Ingeniería de software
   categoria: software
