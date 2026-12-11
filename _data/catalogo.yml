@@ -28,7 +28,7 @@ categorias:
 - id: computacion
   nombre: Computación
   descripcion: 'El núcleo de un pregrado de computación: matemáticas discretas y lógica, teoría, lenguajes y compiladores, sistemas operativos, redes, sistemas distribuidos, seguridad, gráfica y más.'
-  disponibles: 24
+  disponibles: 25
   total: 26
 - id: matematica
   nombre: Matemática
@@ -892,11 +892,11 @@ cursos:
 - slug: teoria-de-la-informacion
   nombre: Teoría de la información
   categoria: computacion
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso optativo · 12 capítulos
   descripcion: 'La medida de Shannon y lo que permite: entropía, información mutua, compresión con Huffman, codificación aritmética y LZ, compresión con pérdida, capacidad de canal y códigos correctores de Hamming a LDPC, con un compresor que se construye en el curso.'
   url: /teoria-de-la-informacion/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: interaccion-humano-computador
   nombre: Interacción humano-computador
   categoria: computacion
