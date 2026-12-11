@@ -23,7 +23,7 @@ categorias:
 - id: software
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
-  disponibles: 10
+  disponibles: 11
   total: 16
 - id: computacion
   nombre: Computación
@@ -1012,11 +1012,11 @@ cursos:
 - slug: go
   nombre: Go
   categoria: software
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 10 capítulos
   descripcion: Un lenguaje simple para servicios de red e infraestructura, con goroutines y canales.
   url: /go/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: javascript
   nombre: JavaScript
   categoria: software
