@@ -310,8 +310,8 @@ cursos:
   categoria: empresas
   grupo: Gestión del desempeño
   estado: en-preparacion
-  tipo: Curso · 21 capítulos
-  descripcion: 'El árbol de inductores de valor (VDT): cómo cada indicador de cada área se conecta con el EBITDA, las fuentes y marcos que lo sostienen, las metodologías para construirlo, la matemática de pesos, sensibilidad y atribución, las herramientas del mercado y la plataforma EVI con su modelo de datos, su motor de cálculo y sus agentes de IA.'
+  tipo: Curso · 23 capítulos
+  descripcion: 'El árbol de inductores de valor (VDT): cómo cada indicador de cada área se conecta con el EBITDA, las fuentes y marcos que lo sostienen, las metodologías para construirlo, la matemática de pesos, sensibilidad y atribución, cómo repartir indicadores compartidos como el churn, las herramientas del mercado y la plataforma EVI con su modelo de datos, su motor de cálculo y sus agentes de IA.'
   url: /arboles-de-valor/
   etiqueta: En preparación
 - slug: inversiones
