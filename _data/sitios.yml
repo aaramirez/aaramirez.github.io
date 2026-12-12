@@ -1,5 +1,5 @@
 # Otros sitios de la página principal. Los cursos están en catalogo.yml,
-# que genera biblioteca-source/scripts/publicar_catalogo.py.
+# que genera un script desde otro repositorio.
 - nombre: Artículos
   url: /indice/
   tipo: Archivo · desde 2002
