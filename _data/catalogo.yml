@@ -9,7 +9,7 @@ categorias:
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
   disponibles: 0
-  total: 18
+  total: 19
 - id: seguros
   nombre: Seguros
   descripcion: 'Cómo funciona una aseguradora: la póliza, la tarifa, los siniestros, los canales de venta y la matemática actuarial.'
@@ -299,6 +299,15 @@ cursos:
   tipo: Curso · 20 capítulos
   descripcion: Valor del dinero en el tiempo, finanzas corporativas y valoración de empresas.
   url: /finanzas/
+  etiqueta: En preparación
+- slug: arboles-de-valor
+  nombre: 'Árboles de valor: del indicador al EBITDA'
+  categoria: banca
+  grupo: Gestión del desempeño
+  estado: en-preparacion
+  tipo: Curso · 21 capítulos
+  descripcion: 'El árbol de inductores de valor (VDT): cómo cada indicador de cada área se conecta con el EBITDA, las fuentes y marcos que lo sostienen, las metodologías para construirlo, la matemática de pesos, sensibilidad y atribución, las herramientas del mercado y la plataforma EVI con su modelo de datos, su motor de cálculo y sus agentes de IA.'
+  url: /arboles-de-valor/
   etiqueta: En preparación
 - slug: inversiones
   nombre: Inversiones
