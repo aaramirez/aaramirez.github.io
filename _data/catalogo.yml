@@ -23,7 +23,7 @@ categorias:
 - id: software
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
-  disponibles: 13
+  disponibles: 14
   total: 16
 - id: computacion
   nombre: Computación
@@ -1108,11 +1108,11 @@ cursos:
 - slug: sistemas-erp
   nombre: 'ERP: el sistema que lleva la empresa'
   categoria: software
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 16 capítulos
   descripcion: 'Qué es un ERP y cómo funciona por dentro: los datos maestros, los procesos de la venta al cobro, de la compra al pago, el inventario, la manufactura y la nómina, la contabilidad que nace sola de cada operación, la arquitectura de módulos, ORM y permisos, las integraciones, cómo se construye un módulo y cómo se elige, se implanta y se migra un ERP sin que fracase.'
   url: /sistemas-erp/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: adopcion-de-ia
   nombre: IA en la empresa
   categoria: ia
