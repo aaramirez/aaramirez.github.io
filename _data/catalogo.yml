@@ -23,7 +23,7 @@ categorias:
 - id: software
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
-  disponibles: 15
+  disponibles: 16
   total: 16
 - id: computacion
   nombre: Computación
@@ -1004,11 +1004,11 @@ cursos:
 - slug: jekyll
   nombre: Sitios con Jekyll y GitHub Pages
   categoria: software
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 16 capítulos
   descripcion: Un sitio estático con plantillas, datos y Markdown, publicado en GitHub Pages, y los prompts para que un asistente de IA lo amplíe sin desordenarlo.
   url: /jekyll/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: go
   nombre: Go
   categoria: software
