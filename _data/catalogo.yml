@@ -18,7 +18,7 @@ categorias:
 - id: ia
   nombre: Datos e inteligencia artificial
   descripcion: Ingeniería y ciencia de datos, aprendizaje automático, IA generativa, aplicaciones con IA y agentes.
-  disponibles: 16
+  disponibles: 17
   total: 18
 - id: software
   nombre: Desarrollo de software
@@ -1254,11 +1254,11 @@ cursos:
 - slug: fabricas-de-software
   nombre: Fábricas de software
   categoria: ia
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 26 capítulos
   descripcion: 'La plataforma que convierte requerimientos en software probado, publicado y mantenido por agentes de IA, de una página estática a una aplicación web y una móvil: dominio, registros, sandboxes, orquestación, puertas de calidad, releases y mantenimiento.'
   url: /fabricas-de-software/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: modelos-mentales
   nombre: Modelos mentales
   categoria: pensamiento
