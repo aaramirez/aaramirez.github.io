@@ -23,7 +23,7 @@ categorias:
 - id: software
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
-  disponibles: 12
+  disponibles: 13
   total: 16
 - id: computacion
   nombre: Computación
@@ -1100,11 +1100,11 @@ cursos:
 - slug: sistemas-crm
   nombre: 'CRM: el sistema que conoce a cada cliente'
   categoria: software
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 21 capítulos
   descripcion: 'Qué es un CRM y cómo funciona por dentro: el modelo de datos y la integración, los prospectos con su puntaje y su nutrición, la factibilidad de vender en una dirección, la demanda sin cobertura, el embudo y el pronóstico, el seguimiento de la venta hasta la activación, la línea de tiempo con cada interacción, el servicio, la segmentación, las campañas de venta cruzada, de mejora y de recuperación por todos los canales, la medición con UTM, píxeles y atribución, los puntajes que predicen qué hará cada cliente, los permisos, la implantación y cómo se construye uno pequeño en Python.'
   url: /sistemas-crm/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: sistemas-erp
   nombre: 'ERP: el sistema que lleva la empresa'
   categoria: software
