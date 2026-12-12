@@ -19,7 +19,7 @@ categorias:
   nombre: Datos e inteligencia artificial
   descripcion: Ingeniería y ciencia de datos, aprendizaje automático, IA generativa, aplicaciones con IA y agentes.
   disponibles: 16
-  total: 16
+  total: 17
 - id: software
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
@@ -1243,6 +1243,14 @@ cursos:
   url: /arneses/
   destacado: 3
   etiqueta: Disponible
+- slug: plataforma-agentica-empresarial
+  nombre: Plataforma agéntica empresarial
+  categoria: ia
+  estado: en-preparacion
+  tipo: Curso · 25 capítulos
+  descripcion: La plataforma interna que lleva la IA a toda la empresa, con identidad, puerta a los modelos, skills y agentes como código, administración con agentes de autonomía gobernada y evaluación continua.
+  url: /plataforma-agentica-empresarial/
+  etiqueta: En preparación
 - slug: modelos-mentales
   nombre: Modelos mentales
   categoria: pensamiento
