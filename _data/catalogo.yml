@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 4
+  disponibles: 5
   total: 42
 - id: competencias
   nombre: Competencias
@@ -426,11 +426,11 @@ cursos:
   nombre: Sistemas numéricos
   categoria: matematica
   grupo: Fundamentos
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 11 capítulos
   descripcion: 'Naturales e inducción, enteros, racionales, reales y complejos: cómo se construyen y qué propiedades tienen.'
   url: /mate-numeros/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: funciones
   nombre: Funciones
   categoria: matematica
