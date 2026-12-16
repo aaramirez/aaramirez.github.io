@@ -24,7 +24,7 @@ categorias:
   nombre: Datos e inteligencia artificial
   descripcion: Ingeniería y ciencia de datos, aprendizaje automático, IA generativa, aplicaciones con IA y agentes.
   disponibles: 18
-  total: 21
+  total: 23
 - id: software
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
@@ -383,6 +383,22 @@ cursos:
   tipo: Curso · 10 capítulos
   descripcion: Del dato crudo a la decisión, con limpieza, visualización, minería de datos y de texto.
   url: /ciencia-de-datos/
+  etiqueta: Disponible
+- slug: inteligencia-artificial
+  nombre: Inteligencia artificial clásica
+  categoria: ia
+  estado: disponible
+  tipo: Curso · 14 capítulos
+  descripcion: Agentes, búsqueda, juegos, restricciones, lógica, incertidumbre y planificación, con un robot de reparto que aprende a decidir.
+  url: /inteligencia-artificial/
+  etiqueta: Disponible
+- slug: ingenieria-de-datos
+  nombre: Ingeniería de datos
+  categoria: ia
+  estado: disponible
+  tipo: Curso · 14 capítulos
+  descripcion: Pipelines, data warehouse, lakehouse, streaming y orquestación, el camino de un dato desde la fuente hasta el tablero.
+  url: /ingenieria-de-datos/
   etiqueta: Disponible
 - slug: inversiones
   nombre: Inversiones
@@ -1197,22 +1213,6 @@ cursos:
   descripcion: 'Qué es un ERP y cómo funciona por dentro: los datos maestros, los procesos de la venta al cobro, de la compra al pago, el inventario, la manufactura y la nómina, la contabilidad que nace sola de cada operación, la arquitectura de módulos, ORM y permisos, las integraciones, cómo se construye un módulo y cómo se elige, se implanta y se migra un ERP sin que fracase.'
   url: /sistemas-erp/
   etiqueta: Disponible
-- slug: inteligencia-artificial
-  nombre: Inteligencia artificial clásica
-  categoria: ia
-  estado: disponible
-  tipo: Curso · 14 capítulos
-  descripcion: Agentes, búsqueda, juegos, restricciones, lógica, incertidumbre y planificación, con un robot de reparto que aprende a decidir.
-  url: /inteligencia-artificial/
-  etiqueta: Disponible
-- slug: ingenieria-de-datos
-  nombre: Ingeniería de datos
-  categoria: ia
-  estado: disponible
-  tipo: Curso · 14 capítulos
-  descripcion: Pipelines, data warehouse, lakehouse, streaming y orquestación, el camino de un dato desde la fuente hasta el tablero.
-  url: /ingenieria-de-datos/
-  etiqueta: Disponible
 - slug: aprendizaje-estadistico
   nombre: Aprendizaje automático
   categoria: ia
@@ -1327,6 +1327,22 @@ cursos:
   tipo: Curso · 14 capítulos
   descripcion: 'Cómo pedir, iterar y compartir artefactos interactivos en Claude, con muchos ejemplos: tableros, árboles de valor navegables, simuladores, laboratorios, formularios y diagramas.'
   url: /artefactos-en-claude/
+  etiqueta: En preparación
+- slug: ciclo-de-vida-del-dato
+  nombre: Ciclo de vida y gobierno del dato
+  categoria: ia
+  estado: en-preparacion
+  tipo: Curso · 16 capítulos
+  descripcion: 'Del dato que nace en un sistema al que se borra: captura, almacenamiento, uso, archivo, retención y eliminación, con el gobierno que lo sostiene (DAMA-DMBOK, roles, políticas), la calidad, los datos maestros, el catálogo y el linaje.'
+  url: /ciclo-de-vida-del-dato/
+  etiqueta: En preparación
+- slug: analitica-de-negocio
+  nombre: Analítica de datos para el negocio
+  categoria: ia
+  estado: en-preparacion
+  tipo: Curso · 16 capítulos
+  descripcion: 'De la pregunta de negocio a la decisión, para cualquier área: los cuatro tipos de analítica, estadística práctica, segmentación, cohortes, embudos, Pareto, RFM, pruebas A/B, historia con datos y la IA como analista.'
+  url: /analitica-de-negocio/
   etiqueta: En preparación
 - slug: plataforma-agentica-empresarial
   nombre: Plataforma agéntica empresarial
