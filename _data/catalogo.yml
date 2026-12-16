@@ -18,7 +18,7 @@ categorias:
 - id: empresas
   nombre: Empresas
   descripcion: 'Cómo se gestiona una empresa con datos: los indicadores de cada área, su conexión con los resultados financieros y las plataformas que lo hacen posible.'
-  disponibles: 0
+  disponibles: 1
   total: 1
 - id: ia
   nombre: Datos e inteligencia artificial
@@ -309,11 +309,11 @@ cursos:
   nombre: 'Árboles de valor: del indicador al EBITDA'
   categoria: empresas
   grupo: Gestión del desempeño
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 23 capítulos
   descripcion: 'El árbol de inductores de valor (VDT): cómo cada indicador de cada área se conecta con el EBITDA, las fuentes y marcos que lo sostienen, las metodologías para construirlo, la matemática de pesos, sensibilidad y atribución, cómo repartir indicadores compartidos como el churn, las herramientas del mercado y la plataforma EVI con su modelo de datos, su motor de cálculo y sus agentes de IA.'
   url: /arboles-de-valor/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: inversiones
   nombre: Inversiones
   categoria: banca
