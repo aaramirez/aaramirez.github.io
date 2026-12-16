@@ -19,12 +19,12 @@ categorias:
   nombre: Empresas
   descripcion: 'Cómo se gestiona una empresa con datos: los indicadores de cada área, su conexión con los resultados financieros y las plataformas que lo hacen posible.'
   disponibles: 1
-  total: 1
+  total: 6
 - id: ia
   nombre: Datos e inteligencia artificial
   descripcion: Ingeniería y ciencia de datos, aprendizaje automático, IA generativa, aplicaciones con IA y agentes.
   disponibles: 18
-  total: 18
+  total: 21
 - id: software
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
@@ -313,6 +313,71 @@ cursos:
   tipo: Curso · 23 capítulos
   descripcion: 'El árbol de inductores de valor (VDT): cómo cada indicador de cada área se conecta con el EBITDA, las fuentes y marcos que lo sostienen, las metodologías para construirlo, la matemática de pesos, sensibilidad y atribución, cómo repartir indicadores compartidos como el churn, las herramientas del mercado y la plataforma EVI con su modelo de datos, su motor de cálculo y sus agentes de IA.'
   url: /arboles-de-valor/
+  etiqueta: Disponible
+- slug: planificacion-estrategica
+  nombre: Planificación estratégica en América Latina
+  categoria: empresas
+  grupo: Estrategia
+  estado: proximamente
+  descripcion: 'Cómo una empresa de un país latinoamericano decide adónde ir y lo convierte en plan, presupuesto y seguimiento: entorno, escenarios y prospectiva, Balanced Scorecard, Hoshin Kanri y OKR, con la inflación, el tipo de cambio y la regulación de la región.'
+  tipo: Próximamente
+  etiqueta: Próximamente
+- slug: definicion-de-objetivos
+  nombre: Definir objetivos
+  categoria: empresas
+  grupo: Gestión del desempeño
+  estado: proximamente
+  descripcion: 'Las metodologías para fijar objetivos que se cumplen y se pueden medir: SMART, OKR, MBO, Hoshin Kanri, Balanced Scorecard y North Star, la teoría de las metas y los errores que convierten una meta en un juego.'
+  tipo: Próximamente
+  etiqueta: Próximamente
+- slug: definicion-de-indicadores
+  nombre: Definir indicadores
+  categoria: empresas
+  grupo: Gestión del desempeño
+  estado: proximamente
+  descripcion: 'Cómo se diseña un buen indicador: la ficha, GQM, KPI, KRI y métricas de salud, adelantados y rezagados, metas y umbrales, calidad del dato y las normas que sirven de modelo.'
+  tipo: Próximamente
+  etiqueta: Próximamente
+- slug: tableros-de-indicadores
+  nombre: 'Tableros de indicadores: ritmo, tendencia y proyección'
+  categoria: empresas
+  grupo: Gestión del desempeño
+  estado: proximamente
+  descripcion: 'Tableros que se entienden de un vistazo: avance contra meta, ritmo necesario, tendencias, estacionalidad y proyecciones con su incertidumbre, con ejemplos interactivos y las herramientas del mercado.'
+  tipo: Próximamente
+  etiqueta: Próximamente
+- slug: voz-del-cliente
+  nombre: La voz del cliente y del usuario
+  categoria: empresas
+  grupo: Clientes
+  estado: proximamente
+  descripcion: 'Escuchar al cliente y al usuario y convertirlo en decisiones: encuestas, entrevistas y reclamos, NPS, CSAT y CES, mapa de viaje, Kano, QFD, jobs to be done y análisis de texto con IA.'
+  tipo: Próximamente
+  etiqueta: Próximamente
+- slug: adopcion-de-ia
+  nombre: IA en la empresa
+  categoria: ia
+  estado: disponible
+  tipo: Curso · 14 capítulos
+  descripcion: Los pasos que da una empresa para adoptar la IA, del diagnóstico y los primeros casos al modelo operativo, los pilotos que escalan y los KPI.
+  url: /adopcion-de-ia/
+  destacado: 4
+  etiqueta: Disponible
+- slug: programacion-r
+  nombre: R y aplicaciones interactivas
+  categoria: ia
+  estado: disponible
+  tipo: Curso · 14 capítulos
+  descripcion: Programación en R, gráficos dinámicos y aplicaciones Shiny para el análisis de datos.
+  url: /programacion-r/
+  etiqueta: Disponible
+- slug: ciencia-de-datos
+  nombre: Ciencia de datos
+  categoria: ia
+  estado: disponible
+  tipo: Curso · 10 capítulos
+  descripcion: Del dato crudo a la decisión, con limpieza, visualización, minería de datos y de texto.
+  url: /ciencia-de-datos/
   etiqueta: Disponible
 - slug: inversiones
   nombre: Inversiones
@@ -1127,31 +1192,6 @@ cursos:
   descripcion: 'Qué es un ERP y cómo funciona por dentro: los datos maestros, los procesos de la venta al cobro, de la compra al pago, el inventario, la manufactura y la nómina, la contabilidad que nace sola de cada operación, la arquitectura de módulos, ORM y permisos, las integraciones, cómo se construye un módulo y cómo se elige, se implanta y se migra un ERP sin que fracase.'
   url: /sistemas-erp/
   etiqueta: Disponible
-- slug: adopcion-de-ia
-  nombre: IA en la empresa
-  categoria: ia
-  estado: disponible
-  tipo: Curso · 14 capítulos
-  descripcion: Los pasos que da una empresa para adoptar la IA, del diagnóstico y los primeros casos al modelo operativo, los pilotos que escalan y los KPI.
-  url: /adopcion-de-ia/
-  destacado: 4
-  etiqueta: Disponible
-- slug: programacion-r
-  nombre: R y aplicaciones interactivas
-  categoria: ia
-  estado: disponible
-  tipo: Curso · 14 capítulos
-  descripcion: Programación en R, gráficos dinámicos y aplicaciones Shiny para el análisis de datos.
-  url: /programacion-r/
-  etiqueta: Disponible
-- slug: ciencia-de-datos
-  nombre: Ciencia de datos
-  categoria: ia
-  estado: disponible
-  tipo: Curso · 10 capítulos
-  descripcion: Del dato crudo a la decisión, con limpieza, visualización, minería de datos y de texto.
-  url: /ciencia-de-datos/
-  etiqueta: Disponible
 - slug: inteligencia-artificial
   nombre: Inteligencia artificial clásica
   categoria: ia
@@ -1257,6 +1297,29 @@ cursos:
   url: /arneses/
   destacado: 3
   etiqueta: Disponible
+- slug: indicadores-fabrica-de-software
+  nombre: Indicadores de una fábrica de software en la era de la IA
+  categoria: ia
+  estado: proximamente
+  descripcion: 'Cómo se mide una fábrica de software cuando la IA escribe parte del código: DORA, SPACE, DevEx y flujo, y las métricas nuevas de calidad, costo, retrabajo y revisión del código generado por agentes.'
+  tipo: Próximamente
+  etiqueta: Próximamente
+- slug: anatomia-de-una-pagina-web
+  nombre: 'Anatomía de una página web: los nombres para pedirle cambios a la IA'
+  categoria: ia
+  grupo: Trabajar con IA
+  estado: proximamente
+  descripcion: Las partes de una interfaz con su nombre (encabezado, tarjetas, modales, pestañas, estados, rejilla) y las buenas prácticas, para que alguien que no es de tecnología sepa pedirle a la IA exactamente el cambio que quiere.
+  tipo: Próximamente
+  etiqueta: Próximamente
+- slug: artefactos-en-claude
+  nombre: Artefactos interactivos en Claude
+  categoria: ia
+  grupo: Trabajar con IA
+  estado: proximamente
+  descripcion: 'Cómo pedir, iterar y compartir artefactos interactivos en Claude, con muchos ejemplos: tableros, árboles de valor navegables, simuladores, laboratorios, formularios y diagramas.'
+  tipo: Próximamente
+  etiqueta: Próximamente
 - slug: plataforma-agentica-empresarial
   nombre: Plataforma agéntica empresarial
   categoria: ia
