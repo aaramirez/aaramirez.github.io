@@ -318,42 +318,47 @@ cursos:
   nombre: Planificación estratégica en América Latina
   categoria: empresas
   grupo: Estrategia
-  estado: proximamente
+  estado: en-preparacion
+  tipo: Curso · 16 capítulos
   descripcion: 'Cómo una empresa de un país latinoamericano decide adónde ir y lo convierte en plan, presupuesto y seguimiento: entorno, escenarios y prospectiva, Balanced Scorecard, Hoshin Kanri y OKR, con la inflación, el tipo de cambio y la regulación de la región.'
-  tipo: Próximamente
-  etiqueta: Próximamente
+  url: /planificacion-estrategica/
+  etiqueta: En preparación
 - slug: definicion-de-objetivos
   nombre: Definir objetivos
   categoria: empresas
   grupo: Gestión del desempeño
-  estado: proximamente
+  estado: en-preparacion
+  tipo: Curso · 14 capítulos
   descripcion: 'Las metodologías para fijar objetivos que se cumplen y se pueden medir: SMART, OKR, MBO, Hoshin Kanri, Balanced Scorecard y North Star, la teoría de las metas y los errores que convierten una meta en un juego.'
-  tipo: Próximamente
-  etiqueta: Próximamente
+  url: /definicion-de-objetivos/
+  etiqueta: En preparación
 - slug: definicion-de-indicadores
   nombre: Definir indicadores
   categoria: empresas
   grupo: Gestión del desempeño
-  estado: proximamente
+  estado: en-preparacion
+  tipo: Curso · 13 capítulos
   descripcion: 'Cómo se diseña un buen indicador: la ficha, GQM, KPI, KRI y métricas de salud, adelantados y rezagados, metas y umbrales, calidad del dato y las normas que sirven de modelo.'
-  tipo: Próximamente
-  etiqueta: Próximamente
+  url: /definicion-de-indicadores/
+  etiqueta: En preparación
 - slug: tableros-de-indicadores
   nombre: 'Tableros de indicadores: ritmo, tendencia y proyección'
   categoria: empresas
   grupo: Gestión del desempeño
-  estado: proximamente
+  estado: en-preparacion
+  tipo: Curso · 16 capítulos
   descripcion: 'Tableros que se entienden de un vistazo: avance contra meta, ritmo necesario, tendencias, estacionalidad y proyecciones con su incertidumbre, con ejemplos interactivos y las herramientas del mercado.'
-  tipo: Próximamente
-  etiqueta: Próximamente
+  url: /tableros-de-indicadores/
+  etiqueta: En preparación
 - slug: voz-del-cliente
   nombre: La voz del cliente y del usuario
   categoria: empresas
   grupo: Clientes
-  estado: proximamente
+  estado: en-preparacion
+  tipo: Curso · 14 capítulos
   descripcion: 'Escuchar al cliente y al usuario y convertirlo en decisiones: encuestas, entrevistas y reclamos, NPS, CSAT y CES, mapa de viaje, Kano, QFD, jobs to be done y análisis de texto con IA.'
-  tipo: Próximamente
-  etiqueta: Próximamente
+  url: /voz-del-cliente/
+  etiqueta: En preparación
 - slug: adopcion-de-ia
   nombre: IA en la empresa
   categoria: ia
@@ -1300,26 +1305,29 @@ cursos:
 - slug: indicadores-fabrica-de-software
   nombre: Indicadores de una fábrica de software en la era de la IA
   categoria: ia
-  estado: proximamente
+  estado: en-preparacion
+  tipo: Curso · 16 capítulos
   descripcion: 'Cómo se mide una fábrica de software cuando la IA escribe parte del código: DORA, SPACE, DevEx y flujo, y las métricas nuevas de calidad, costo, retrabajo y revisión del código generado por agentes.'
-  tipo: Próximamente
-  etiqueta: Próximamente
+  url: /indicadores-fabrica-de-software/
+  etiqueta: En preparación
 - slug: anatomia-de-una-pagina-web
   nombre: 'Anatomía de una página web: los nombres para pedirle cambios a la IA'
   categoria: ia
   grupo: Trabajar con IA
-  estado: proximamente
+  estado: en-preparacion
+  tipo: Curso · 16 capítulos
   descripcion: Las partes de una interfaz con su nombre (encabezado, tarjetas, modales, pestañas, estados, rejilla) y las buenas prácticas, para que alguien que no es de tecnología sepa pedirle a la IA exactamente el cambio que quiere.
-  tipo: Próximamente
-  etiqueta: Próximamente
+  url: /anatomia-de-una-pagina-web/
+  etiqueta: En preparación
 - slug: artefactos-en-claude
   nombre: Artefactos interactivos en Claude
   categoria: ia
   grupo: Trabajar con IA
-  estado: proximamente
+  estado: en-preparacion
+  tipo: Curso · 14 capítulos
   descripcion: 'Cómo pedir, iterar y compartir artefactos interactivos en Claude, con muchos ejemplos: tableros, árboles de valor navegables, simuladores, laboratorios, formularios y diagramas.'
-  tipo: Próximamente
-  etiqueta: Próximamente
+  url: /artefactos-en-claude/
+  etiqueta: En preparación
 - slug: plataforma-agentica-empresarial
   nombre: Plataforma agéntica empresarial
   categoria: ia
