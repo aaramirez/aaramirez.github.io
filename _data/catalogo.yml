@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 6
+  disponibles: 7
   total: 42
 - id: competencias
   nombre: Competencias
@@ -547,11 +547,11 @@ cursos:
   nombre: Geometría
   categoria: matematica
   grupo: Geometría y topología
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 11 capítulos
   descripcion: Geometría plana, analítica y vectorial, cónicas y cuádricas, y transformaciones afines, isometrías y proyectivas.
   url: /mate-geometria/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: algebra-lineal
   nombre: Álgebra lineal
   categoria: matematica
