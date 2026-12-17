@@ -23,7 +23,7 @@ categorias:
 - id: ia
   nombre: Datos e inteligencia artificial
   descripcion: Ingeniería y ciencia de datos, aprendizaje automático, IA generativa, aplicaciones con IA y agentes.
-  disponibles: 21
+  disponibles: 22
   total: 24
 - id: software
   nombre: Desarrollo de software
@@ -1340,11 +1340,11 @@ cursos:
 - slug: ciclo-de-vida-del-dato
   nombre: Ciclo de vida y gobierno del dato
   categoria: ia
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 16 capítulos
   descripcion: 'Del dato que nace en un sistema al que se borra: captura, almacenamiento, uso, archivo, retención y eliminación, con el gobierno que lo sostiene (DAMA-DMBOK, roles, políticas), la calidad, los datos maestros, el catálogo y el linaje.'
   url: /ciclo-de-vida-del-dato/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: analitica-de-negocio
   nombre: Analítica de datos para el negocio
   categoria: ia
