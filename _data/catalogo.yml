@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 5
+  disponibles: 6
   total: 42
 - id: competencias
   nombre: Competencias
@@ -529,11 +529,11 @@ cursos:
   nombre: Funciones
   categoria: matematica
   grupo: Fundamentos
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
   descripcion: 'Funciones, gráficas, funciones básicas y composición: el lenguaje que usan el cálculo, el álgebra y la probabilidad.'
   url: /mate-funciones/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: logica-matematica-avanzada
   nombre: Lógica matemática avanzada
   categoria: matematica
