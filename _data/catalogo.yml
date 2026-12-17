@@ -23,7 +23,7 @@ categorias:
 - id: ia
   nombre: Datos e inteligencia artificial
   descripcion: Ingeniería y ciencia de datos, aprendizaje automático, IA generativa, aplicaciones con IA y agentes.
-  disponibles: 18
+  disponibles: 19
   total: 23
 - id: software
   nombre: Desarrollo de software
@@ -1314,11 +1314,11 @@ cursos:
   nombre: 'Anatomía de una página web: los nombres para pedirle cambios a la IA'
   categoria: ia
   grupo: Trabajar con IA
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 16 capítulos
   descripcion: Las partes de una interfaz con su nombre (encabezado, tarjetas, modales, pestañas, estados, rejilla) y las buenas prácticas, para que alguien que no es de tecnología sepa pedirle a la IA exactamente el cambio que quiere.
   url: /anatomia-de-una-pagina-web/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: artefactos-en-claude
   nombre: Artefactos interactivos en Claude
   categoria: ia
