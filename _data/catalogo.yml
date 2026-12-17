@@ -18,7 +18,7 @@ categorias:
 - id: empresas
   nombre: Empresas
   descripcion: 'Cómo se gestiona una empresa con datos: los indicadores de cada área, su conexión con los resultados financieros y las plataformas que lo hacen posible.'
-  disponibles: 1
+  disponibles: 2
   total: 6
 - id: ia
   nombre: Datos e inteligencia artificial
@@ -318,11 +318,11 @@ cursos:
   nombre: Planificación estratégica en América Latina
   categoria: empresas
   grupo: Estrategia
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 16 capítulos
   descripcion: 'Cómo una empresa de un país latinoamericano decide adónde ir y lo convierte en plan, presupuesto y seguimiento: entorno, escenarios y prospectiva, Balanced Scorecard, Hoshin Kanri y OKR, con la inflación, el tipo de cambio y la regulación de la región.'
   url: /planificacion-estrategica/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: definicion-de-objetivos
   nombre: Definir objetivos
   categoria: empresas
