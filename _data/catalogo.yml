@@ -18,7 +18,7 @@ categorias:
 - id: empresas
   nombre: Empresas
   descripcion: 'Cómo se gestiona una empresa con datos: los indicadores de cada área, su conexión con los resultados financieros y las plataformas que lo hacen posible.'
-  disponibles: 4
+  disponibles: 5
   total: 6
 - id: ia
   nombre: Datos e inteligencia artificial
@@ -336,11 +336,11 @@ cursos:
   nombre: Definir indicadores
   categoria: empresas
   grupo: Gestión del desempeño
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 13 capítulos
   descripcion: 'Cómo se diseña un buen indicador: la ficha, GQM, KPI, KRI y métricas de salud, adelantados y rezagados, metas y umbrales, calidad del dato y las normas que sirven de modelo.'
   url: /definicion-de-indicadores/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: tableros-de-indicadores
   nombre: 'Tableros de indicadores: ritmo, tendencia y proyección'
   categoria: empresas
