@@ -24,7 +24,7 @@ categorias:
   nombre: Datos e inteligencia artificial
   descripcion: Ingeniería y ciencia de datos, aprendizaje automático, IA generativa, aplicaciones con IA y agentes.
   disponibles: 24
-  total: 24
+  total: 25
 - id: software
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
@@ -1369,6 +1369,14 @@ cursos:
   descripcion: 'La plataforma que convierte requerimientos en software probado, publicado y mantenido por agentes de IA, de una página estática a una aplicación web y una móvil: dominio, registros, sandboxes, orquestación, puertas de calidad, releases y mantenimiento.'
   url: /fabricas-de-software/
   etiqueta: Disponible
+- slug: frameworks-de-agentes
+  nombre: Frameworks de agentes
+  categoria: ia
+  estado: en-preparacion
+  tipo: Curso · 14 capítulos
+  descripcion: 'Cómo elegir el framework de los agentes de una empresa sin quedar atado a él: capas, filosofías, patrones multiagente, ocho frameworks del mercado (Strands, LangGraph, Pydantic AI, Mastra, Microsoft, Google ADK, OpenAI Agents SDK y CrewAI), la matriz ponderada, la prueba de concepto y el contrato común.'
+  url: /frameworks-de-agentes/
+  etiqueta: En preparación
 - slug: modelos-mentales
   nombre: Modelos mentales
   categoria: pensamiento
