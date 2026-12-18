@@ -18,7 +18,7 @@ categorias:
 - id: empresas
   nombre: Empresas
   descripcion: 'Cómo se gestiona una empresa con datos: los indicadores de cada área, su conexión con los resultados financieros y las plataformas que lo hacen posible.'
-  disponibles: 5
+  disponibles: 6
   total: 6
 - id: ia
   nombre: Datos e inteligencia artificial
@@ -345,11 +345,11 @@ cursos:
   nombre: 'Tableros de indicadores: ritmo, tendencia y proyección'
   categoria: empresas
   grupo: Gestión del desempeño
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 16 capítulos
   descripcion: 'Tableros que se entienden de un vistazo: avance contra meta, ritmo necesario, tendencias, estacionalidad y proyecciones con su incertidumbre, con ejemplos interactivos y las herramientas del mercado.'
   url: /tableros-de-indicadores/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: voz-del-cliente
   nombre: La voz del cliente y del usuario
   categoria: empresas
