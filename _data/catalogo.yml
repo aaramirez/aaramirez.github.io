@@ -18,7 +18,7 @@ categorias:
 - id: empresas
   nombre: Empresas
   descripcion: 'Cómo se gestiona una empresa con datos: los indicadores de cada área, su conexión con los resultados financieros y las plataformas que lo hacen posible.'
-  disponibles: 2
+  disponibles: 3
   total: 6
 - id: ia
   nombre: Datos e inteligencia artificial
@@ -354,11 +354,11 @@ cursos:
   nombre: La voz del cliente y del usuario
   categoria: empresas
   grupo: Clientes
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: 'Escuchar al cliente y al usuario y convertirlo en decisiones: encuestas, entrevistas y reclamos, NPS, CSAT y CES, mapa de viaje, Kano, QFD, jobs to be done y análisis de texto con IA.'
   url: /voz-del-cliente/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: adopcion-de-ia
   nombre: IA en la empresa
   categoria: ia
