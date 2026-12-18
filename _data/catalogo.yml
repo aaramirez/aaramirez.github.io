@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 7
+  disponibles: 8
   total: 42
 - id: competencias
   nombre: Competencias
@@ -556,11 +556,11 @@ cursos:
   nombre: Álgebra lineal
   categoria: matematica
   grupo: Álgebra
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
   descripcion: Vectores, matrices, transformaciones y valores propios, vistos como movimientos del plano y del espacio.
   url: /mate-algebra-lineal/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: calculo
   nombre: Cálculo en una variable
   categoria: matematica
