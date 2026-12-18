@@ -18,7 +18,7 @@ categorias:
 - id: empresas
   nombre: Empresas
   descripcion: 'Cómo se gestiona una empresa con datos: los indicadores de cada área, su conexión con los resultados financieros y las plataformas que lo hacen posible.'
-  disponibles: 3
+  disponibles: 4
   total: 6
 - id: ia
   nombre: Datos e inteligencia artificial
@@ -327,11 +327,11 @@ cursos:
   nombre: Definir objetivos
   categoria: empresas
   grupo: Gestión del desempeño
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: 'Las metodologías para fijar objetivos que se cumplen y se pueden medir: SMART, OKR, MBO, Hoshin Kanri, Balanced Scorecard y North Star, la teoría de las metas y los errores que convierten una meta en un juego.'
   url: /definicion-de-objetivos/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: definicion-de-indicadores
   nombre: Definir indicadores
   categoria: empresas
