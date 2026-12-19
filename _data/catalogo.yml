@@ -18,7 +18,7 @@ categorias:
 - id: empresas
   nombre: Empresas
   descripcion: 'Cómo se gestiona una empresa con datos: los indicadores de cada área, su conexión con los resultados financieros y las plataformas que lo hacen posible.'
-  disponibles: 6
+  disponibles: 7
   total: 7
 - id: ia
   nombre: Datos e inteligencia artificial
@@ -361,11 +361,11 @@ cursos:
   nombre: Gestión por resultados con IA
   categoria: empresas
   grupo: Gestión del desempeño
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 16 capítulos
   descripcion: 'Dirigir resultados y no actividades cuando la IA multiplica lo que se produce: contratos de resultados, gestión por excepción, decisiones estructuradas, información en capas para la gerencia, adopción que se mide, beneficios comprobados y el piloto de noventa días que lo pone en marcha.'
   url: /gestion-por-resultados/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: voz-del-cliente
   nombre: La voz del cliente y del usuario
   categoria: empresas
