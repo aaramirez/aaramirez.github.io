@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 13
+  disponibles: 14
   total: 42
 - id: competencias
   nombre: Competencias
@@ -644,11 +644,11 @@ cursos:
   nombre: Análisis real
   categoria: matematica
   grupo: Análisis
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 10 capítulos
   descripcion: Los números reales, el supremo, la topología de la recta, continuidad, derivada e integral de Riemann con todo el rigor.
   url: /mate-analisis-real/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: ecuaciones-diferenciales
   nombre: Ecuaciones diferenciales ordinarias
   categoria: matematica
