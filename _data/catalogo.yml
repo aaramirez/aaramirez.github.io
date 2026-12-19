@@ -4,7 +4,7 @@ categorias:
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
   disponibles: 15
-  total: 15
+  total: 16
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
@@ -19,7 +19,7 @@ categorias:
   nombre: Empresas
   descripcion: 'Cómo se gestiona una empresa con datos: los indicadores de cada área, su conexión con los resultados financieros y las plataformas que lo hacen posible.'
   disponibles: 6
-  total: 6
+  total: 7
 - id: ia
   nombre: Datos e inteligencia artificial
   descripcion: Ingeniería y ciencia de datos, aprendizaje automático, IA generativa, aplicaciones con IA y agentes.
@@ -186,6 +186,15 @@ cursos:
   descripcion: 'Un centro de contacto por dentro, para operadores y para bancos: la llamada de punta a punta, la central y las troncales SIP, el IVR, la distribución de llamadas, la ficha del cliente, la grabación y la calidad, la gestión de la fuerza de trabajo, los marcadores, la omnicanalidad, las métricas y el contact center en la nube.'
   url: /call-center/
   etiqueta: Disponible
+- slug: agentes-de-ia-para-operadores
+  nombre: Agentes de IA para crecer un operador
+  categoria: telco
+  grupo: Atención al cliente
+  estado: en-preparacion
+  tipo: Curso · 17 capítulos
+  descripcion: 'Cómo un operador de fibra usa agentes de IA para crecer con rentabilidad: retención, venta, siguiente mejor oferta, recuperación de activaciones y aseguramiento de ingresos sobre una plataforma compartida, con el motor de decisión comercial, modelos de churn y de uplift, experimentos con grupo de control, autonomía gobernada y la economía del programa.'
+  url: /agentes-de-ia-para-operadores/
+  etiqueta: En preparación
 - slug: banca
   nombre: Cómo funciona un banco
   categoria: banca
@@ -348,6 +357,15 @@ cursos:
   descripcion: 'Tableros que se entienden de un vistazo: avance contra meta, ritmo necesario, tendencias, estacionalidad y proyecciones con su incertidumbre, con ejemplos interactivos y las herramientas del mercado.'
   url: /tableros-de-indicadores/
   etiqueta: Disponible
+- slug: gestion-por-resultados
+  nombre: Gestión por resultados con IA
+  categoria: empresas
+  grupo: Gestión del desempeño
+  estado: en-preparacion
+  tipo: Curso · 16 capítulos
+  descripcion: 'Dirigir resultados y no actividades cuando la IA multiplica lo que se produce: contratos de resultados, gestión por excepción, decisiones estructuradas, información en capas para la gerencia, adopción que se mide, beneficios comprobados y el piloto de noventa días que lo pone en marcha.'
+  url: /gestion-por-resultados/
+  etiqueta: En preparación
 - slug: voz-del-cliente
   nombre: La voz del cliente y del usuario
   categoria: empresas
