@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 11
+  disponibles: 12
   total: 42
 - id: competencias
   nombre: Competencias
@@ -563,11 +563,11 @@ cursos:
   nombre: Cálculo en una variable
   categoria: matematica
   grupo: Análisis
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
   descripcion: Límites, continuidad, derivadas e integrales en una variable, con sus aplicaciones y el teorema de Taylor.
   url: /mate-calculo/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: algebra
   nombre: Álgebra abstracta
   categoria: matematica
