@@ -24,7 +24,7 @@ categorias:
   nombre: Datos e inteligencia artificial
   descripcion: Ingeniería y ciencia de datos, aprendizaje automático, IA generativa, aplicaciones con IA y agentes.
   disponibles: 25
-  total: 25
+  total: 26
 - id: software
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
@@ -1395,6 +1395,14 @@ cursos:
   descripcion: 'Cómo elegir el framework de los agentes de una empresa sin quedar atado a él: capas, filosofías, patrones multiagente, ocho frameworks del mercado (Strands, LangGraph, Pydantic AI, Mastra, Microsoft, Google ADK, OpenAI Agents SDK y CrewAI), la matriz ponderada, la prueba de concepto y el contrato común.'
   url: /frameworks-de-agentes/
   etiqueta: Disponible
+- slug: rag-en-produccion
+  nombre: RAG en producción
+  categoria: ia
+  estado: en-preparacion
+  tipo: Curso · 16 capítulos
+  descripcion: 'Cómo construir, asegurar y operar un RAG con los documentos de la empresa: opciones de implementación (servicio administrado, plataforma abierta, framework o a la medida), evaluación primero, documentos, partición, embeddings, bases vectoriales, índice vivo, búsqueda híbrida, reordenamiento, citas, RAG agéntico y GraphRAG, y la seguridad y la privacidad de punta a punta.'
+  url: /rag-en-produccion/
+  etiqueta: En preparación
 - slug: modelos-mentales
   nombre: Modelos mentales
   categoria: pensamiento
