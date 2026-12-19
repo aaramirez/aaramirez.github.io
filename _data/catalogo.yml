@@ -59,7 +59,6 @@ cursos:
   tipo: Curso · 49 capítulos
   descripcion: De las redes a la cadena de valor de un operador de telecomunicaciones, con laboratorios interactivos, prácticas en la terminal y preguntas para investigar.
   url: /telco/
-  destacado: 1
   etiqueta: Disponible
 - slug: gpon
   nombre: 'GPON: la red óptica pasiva'
@@ -150,7 +149,6 @@ cursos:
   tipo: Curso · 16 capítulos
   descripcion: Cómo un operador configura y diagnostica a distancia los equipos de sus clientes con TR-069 y TR-369.
   url: /gestion-remota-de-equipos/
-  destacado: 5
   etiqueta: Disponible
 - slug: gestores-de-olt
   nombre: 'Gestores de OLT: el software que administra la red de fibra'
@@ -1327,6 +1325,7 @@ cursos:
   tipo: Curso · 14 capítulos
   descripcion: 'Cómo pedir, iterar y compartir artefactos interactivos en Claude, con muchos ejemplos: tableros, árboles de valor navegables, simuladores, laboratorios, formularios y diagramas.'
   url: /artefactos-en-claude/
+  destacado: 5
   etiqueta: Disponible
 - slug: funcionalidades-de-claude
   nombre: 'Claude de punta a punta: todas sus funcionalidades'
@@ -1336,6 +1335,7 @@ cursos:
   tipo: Curso · 32 capítulos
   descripcion: 'Todas las funcionalidades de Claude, explicadas para cualquier área, comparadas entre sí y con enlaces a la documentación oficial: planes y modelos, conversación, memoria, proyectos, artefactos, Docs, Sheets, Slides, Design y Data, conectores, skills y plugins, Office, Chrome y Slack, Cowork y Duet, Claude Code, la API y los agentes, y la administración y la seguridad.'
   url: /funcionalidades-de-claude/
+  destacado: 1
   etiqueta: Disponible
 - slug: ciclo-de-vida-del-dato
   nombre: Ciclo de vida y gobierno del dato
