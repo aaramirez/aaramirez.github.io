@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 12
+  disponibles: 13
   total: 42
 - id: competencias
   nombre: Competencias
@@ -617,11 +617,11 @@ cursos:
   nombre: Sucesiones y series
   categoria: matematica
   grupo: Análisis
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 10 capítulos
   descripcion: Sucesiones y series numéricas, series de funciones, convergencia uniforme y series de potencias.
   url: /mate-sucesiones-y-series/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: analisis-numerico
   nombre: Análisis numérico
   categoria: matematica
