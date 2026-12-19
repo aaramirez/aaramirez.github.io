@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 14
+  disponibles: 15
   total: 42
 - id: competencias
   nombre: Competencias
@@ -608,11 +608,11 @@ cursos:
   nombre: Cálculo en varias variables
   categoria: matematica
   grupo: Análisis
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
   descripcion: Funciones de varias variables, gradiente, integrales múltiples, de línea y de superficie, y los teoremas de Green, Gauss y Stokes.
   url: /mate-calculo-varias-variables/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: sucesiones-y-series
   nombre: Sucesiones y series
   categoria: matematica
