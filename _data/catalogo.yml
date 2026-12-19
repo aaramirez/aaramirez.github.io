@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 10
+  disponibles: 11
   total: 42
 - id: competencias
   nombre: Competencias
@@ -619,11 +619,11 @@ cursos:
   nombre: Combinatoria algebraica
   categoria: matematica
   grupo: Álgebra
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
   descripcion: 'Contar con álgebra: el anillo de series formales, el método simbólico, particiones y q-análogos, la enumeración de Pólya, funciones simétricas y de Schur, tablas de Young, RSK y la fórmula del gancho, la función de Möbius de un orden parcial, matroides y polinomios de grafos, con las demostraciones completas.'
   url: /mate-combinatoria-algebraica/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: analisis-real
   nombre: Análisis real
   categoria: matematica
