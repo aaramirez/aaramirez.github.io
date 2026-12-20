@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 17
+  disponibles: 18
   total: 42
 - id: competencias
   nombre: Competencias
@@ -824,11 +824,11 @@ cursos:
   nombre: Probabilidades avanzadas
   categoria: matematica
   grupo: Probabilidad
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 9 capítulos
   descripcion: 'Probabilidad con teoría de la medida: convergencia de variables aleatorias, leyes de los grandes números y teorema central del límite.'
   url: /mate-probabilidades-avanzadas/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: multivariante
   nombre: Análisis multivariante
   categoria: matematica
