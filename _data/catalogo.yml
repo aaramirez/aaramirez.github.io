@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 16
+  disponibles: 17
   total: 42
 - id: competencias
   nombre: Competencias
@@ -662,11 +662,11 @@ cursos:
   nombre: Probabilidad
   categoria: matematica
   grupo: Probabilidad
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 16 capítulos
   descripcion: Espacios de probabilidad, probabilidad condicional, variables y vectores aleatorios, modelos discretos y continuos y la normal multivariante.
   url: /mate-probabilidad/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: matematica-financiera
   nombre: Matemática financiera
   categoria: matematica
