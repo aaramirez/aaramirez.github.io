@@ -19,7 +19,7 @@ categorias:
   nombre: Empresas
   descripcion: 'Cómo se gestiona una empresa con datos: los indicadores de cada área, su conexión con los resultados financieros y las plataformas que lo hacen posible.'
   disponibles: 7
-  total: 7
+  total: 9
 - id: ia
   nombre: Datos e inteligencia artificial
   descripcion: Ingeniería y ciencia de datos, aprendizaje automático, IA generativa, aplicaciones con IA y agentes.
@@ -330,6 +330,15 @@ cursos:
   descripcion: 'Cómo una empresa de un país latinoamericano decide adónde ir y lo convierte en plan, presupuesto y seguimiento: entorno, escenarios y prospectiva, Balanced Scorecard, Hoshin Kanri y OKR, con la inflación, el tipo de cambio y la regulación de la región.'
   url: /planificacion-estrategica/
   etiqueta: Disponible
+- slug: teoria-de-sistemas
+  nombre: 'Teoría de sistemas: pensar la empresa como un sistema'
+  categoria: empresas
+  grupo: Estrategia
+  estado: en-preparacion
+  tipo: Curso · 16 capítulos
+  descripcion: 'La teoría de sistemas para la empresa: Bertalanffy, existencias y flujos, realimentación, demoras y efecto látigo, diagramas causales, simulación con dinámica de sistemas, arquetipos de Senge, cibernética y variedad requerida, el sistema viable de Beer, sistemas blandos, complejidad, teoría de restricciones, puntos de palanca de Meadows y la IA.'
+  url: /teoria-de-sistemas/
+  etiqueta: En preparación
 - slug: definicion-de-objetivos
   nombre: Definir objetivos
   categoria: empresas
@@ -366,6 +375,15 @@ cursos:
   descripcion: 'Dirigir resultados y no actividades cuando la IA multiplica lo que se produce: contratos de resultados, gestión por excepción, decisiones estructuradas, información en capas para la gerencia, adopción que se mide, beneficios comprobados y el piloto de noventa días que lo pone en marcha.'
   url: /gestion-por-resultados/
   etiqueta: Disponible
+- slug: equipos-de-alto-desempeno
+  nombre: 'Equipos de alto desempeño: el sistema de personas en la era de la IA agéntica'
+  categoria: empresas
+  grupo: Gestión del desempeño
+  estado: en-preparacion
+  tipo: Curso · 21 capítulos
+  descripcion: 'Organizar personas como un sistema que da resultados: qué es un sistema, el sistema de personas, diseño de equipos y estructuras, Team Topologies, Scrum, Kanban, sociocracia, EOS, 4DX y gestión Lean y cómo elegir entre ellos, seguridad psicológica, ritmos, métricas, seguimiento continuo del desempeño y equipos de personas y agentes de IA.'
+  url: /equipos-de-alto-desempeno/
+  etiqueta: En preparación
 - slug: voz-del-cliente
   nombre: La voz del cliente y del usuario
   categoria: empresas
