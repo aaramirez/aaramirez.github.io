@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 19
+  disponibles: 20
   total: 42
 - id: competencias
   nombre: Competencias
@@ -779,11 +779,11 @@ cursos:
   nombre: Modelos lineales
   categoria: matematica
   grupo: Estadística
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: Regresión lineal, logística y de Poisson bajo un mismo marco.
   url: /mate-modelos-lineales/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: muestreo
   nombre: Muestreo y control de calidad
   categoria: matematica
