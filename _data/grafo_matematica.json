@@ -23,7 +23,7 @@
    ],
    "agregado": false,
    "url": "/mate-logica-y-conjuntos/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "numeros",
@@ -49,7 +49,7 @@
    ],
    "agregado": false,
    "url": "/mate-numeros/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "funciones",
@@ -73,7 +73,7 @@
    ],
    "agregado": false,
    "url": "/mate-funciones/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "matematicas-discretas",
@@ -97,7 +97,7 @@
    ],
    "agregado": false,
    "url": "/matematicas-discretas/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "geometria",
@@ -129,7 +129,7 @@
    ],
    "agregado": false,
    "url": "/mate-geometria/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "algebra-lineal",
@@ -149,7 +149,8 @@
     "analisis-numerico",
     "procesos-estocasticos",
     "investigacion-de-operaciones",
-    "combinatoria-algebraica"
+    "combinatoria-algebraica",
+    "sistemas-dinamicos"
    ],
    "temas": [
     "Matrices",
@@ -163,7 +164,7 @@
    ],
    "agregado": false,
    "url": "/mate-algebra-lineal/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "algebra-lineal-avanzada",
@@ -197,7 +198,7 @@
    ],
    "agregado": false,
    "url": "/mate-algebra-lineal-avanzada/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "algebra",
@@ -223,7 +224,7 @@
    ],
    "agregado": false,
    "url": "/mate-algebra/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "calculo",
@@ -260,7 +261,7 @@
    ],
    "agregado": false,
    "url": "/mate-calculo/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "sucesiones-y-series",
@@ -288,7 +289,7 @@
    ],
    "agregado": false,
    "url": "/mate-sucesiones-y-series/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "analisis-real",
@@ -314,7 +315,7 @@
    ],
    "agregado": false,
    "url": "/mate-analisis-real/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "calculo-varias-variables",
@@ -332,7 +333,8 @@
     "variable-compleja",
     "ecuaciones-en-derivadas-parciales",
     "geometria-diferencial",
-    "probabilidad"
+    "probabilidad",
+    "sistemas-dinamicos"
    ],
    "temas": [
     "Curvas en el plano y en el espacio",
@@ -354,7 +356,7 @@
    ],
    "agregado": false,
    "url": "/mate-calculo-varias-variables/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "topologia",
@@ -382,7 +384,7 @@
    ],
    "agregado": false,
    "url": "/mate-topologia/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "medida",
@@ -484,7 +486,8 @@
    ],
    "habilita": [
     "ecuaciones-en-derivadas-parciales",
-    "geometria-diferencial"
+    "geometria-diferencial",
+    "sistemas-dinamicos"
    ],
    "temas": [
     "Ecuaciones diferenciales de primer orden",
@@ -626,7 +629,7 @@
    ],
    "agregado": false,
    "url": "/mate-probabilidad/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "probabilidades-avanzadas",
@@ -650,7 +653,7 @@
    ],
    "agregado": false,
    "url": "/mate-probabilidades-avanzadas/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "procesos-estocasticos",
@@ -756,7 +759,7 @@
    ],
    "agregado": false,
    "url": "/mate-inferencia/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "modelos-lineales",
@@ -791,7 +794,7 @@
    ],
    "agregado": false,
    "url": "/mate-modelos-lineales/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "diseno-de-experimentos",
@@ -821,7 +824,7 @@
    ],
    "agregado": false,
    "url": "/mate-diseno-de-experimentos/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "muestreo",
@@ -1018,7 +1021,7 @@
    ],
    "agregado": false,
    "url": "/mate-matematica-financiera/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "matematica-actuarial",
@@ -1119,7 +1122,7 @@
    ],
    "agregado": false,
    "url": "/investigacion-de-operaciones/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "finanzas-cuantitativas",
@@ -1222,7 +1225,7 @@
    ],
    "agregado": true,
    "url": "/mate-combinatoria-algebraica/",
-   "estado": "en-preparacion"
+   "estado": "disponible"
   },
   {
    "slug": "logica-matematica-avanzada",
@@ -1287,6 +1290,38 @@
    ],
    "agregado": true,
    "url": "/mate-riesgo-financiero/",
+   "estado": "en-preparacion"
+  },
+  {
+   "slug": "sistemas-dinamicos",
+   "nombre": "Sistemas dinámicos y caos",
+   "area": "análisis",
+   "categoria": "matematica",
+   "nivel": 6,
+   "depende_de": [
+    "ecuaciones-diferenciales",
+    "calculo-varias-variables",
+    "algebra-lineal"
+   ],
+   "habilita": [],
+   "temas": [
+    "Sistemas dinámicos: estado, flujos, mapas y órbitas",
+    "Flujos en la recta y estabilidad",
+    "Bifurcaciones en una dimensión",
+    "Linealización, Hartman-Grobman y variedades invariantes",
+    "Sistemas conservativos y reversibles",
+    "Ciclos límite y el teorema de Poincaré-Bendixson",
+    "Bifurcación de Hopf y bifurcaciones globales",
+    "Funciones de Lyapunov, conjuntos límite y atractores",
+    "Mapas unidimensionales y duplicación de período",
+    "Caos y exponentes de Lyapunov",
+    "El sistema de Lorenz",
+    "Fractales, atractores extraños y la herradura de Smale",
+    "Osciladores acoplados y sincronización",
+    "Aplicaciones de los sistemas dinámicos"
+   ],
+   "agregado": true,
+   "url": "/mate-sistemas-dinamicos/",
    "estado": "en-preparacion"
   }
  ],
