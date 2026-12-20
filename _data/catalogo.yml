@@ -38,11 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-<<<<<<< Updated upstream
-  disponibles: 20
-=======
   disponibles: 21
->>>>>>> Stashed changes
   total: 42
 - id: competencias
   nombre: Competencias
