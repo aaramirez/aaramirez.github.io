@@ -38,7 +38,11 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
+<<<<<<< Updated upstream
   disponibles: 20
+=======
+  disponibles: 21
+>>>>>>> Stashed changes
   total: 42
 - id: competencias
   nombre: Competencias
@@ -671,11 +675,11 @@ cursos:
   nombre: Matemática financiera
   categoria: matematica
   grupo: Actuarial y finanzas
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: Interés simple, compuesto y continuo, descuento, rentas ciertas, amortización, empréstitos y depreciación.
   url: /mate-matematica-financiera/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: geometria-diferencial
   nombre: Geometría diferencial
   categoria: matematica
