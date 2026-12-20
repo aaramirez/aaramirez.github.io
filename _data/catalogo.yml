@@ -23,7 +23,7 @@ categorias:
 - id: ia
   nombre: Datos e inteligencia artificial
   descripcion: Ingeniería y ciencia de datos, aprendizaje automático, IA generativa, aplicaciones con IA y agentes.
-  disponibles: 25
+  disponibles: 26
   total: 26
 - id: software
   nombre: Desarrollo de software
@@ -1398,11 +1398,11 @@ cursos:
 - slug: rag-en-produccion
   nombre: RAG en producción
   categoria: ia
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 16 capítulos
   descripcion: 'Cómo construir, asegurar y operar un RAG con los documentos de la empresa: opciones de implementación (servicio administrado, plataforma abierta, framework o a la medida), evaluación primero, documentos, partición, embeddings, bases vectoriales, índice vivo, búsqueda híbrida, reordenamiento, citas, RAG agéntico y GraphRAG, y la seguridad y la privacidad de punta a punta.'
   url: /rag-en-produccion/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: modelos-mentales
   nombre: Modelos mentales
   categoria: pensamiento
