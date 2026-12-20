@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 15
+  disponibles: 16
   total: 42
 - id: competencias
   nombre: Competencias
@@ -689,11 +689,11 @@ cursos:
   nombre: Topología
   categoria: matematica
   grupo: Geometría y topología
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 10 capítulos
   descripcion: Espacios, abiertos, compacidad y conexidad, la geometría de lo que no cambia al deformar.
   url: /mate-topologia/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: ecuaciones-en-derivadas-parciales
   nombre: Ecuaciones en derivadas parciales
   categoria: matematica
