@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 18
+  disponibles: 19
   total: 42
 - id: competencias
   nombre: Competencias
@@ -725,11 +725,11 @@ cursos:
   nombre: Inferencia estadística
   categoria: matematica
   grupo: Estadística
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
   descripcion: Estimadores, intervalos de confianza y pruebas de hipótesis, con remuestreo interactivo.
   url: /mate-inferencia/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: matematica-actuarial
   nombre: Matemática actuarial
   categoria: matematica
