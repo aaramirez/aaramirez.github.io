@@ -333,11 +333,20 @@ cursos:
 - slug: teoria-de-sistemas
   nombre: 'Teoría de sistemas: pensar la empresa como un sistema'
   categoria: empresas
-  grupo: Estrategia
+  grupo: Sistemas
   estado: en-preparacion
   tipo: Curso · 16 capítulos
   descripcion: 'La teoría de sistemas para la empresa: Bertalanffy, existencias y flujos, realimentación, demoras y efecto látigo, diagramas causales, simulación con dinámica de sistemas, arquetipos de Senge, cibernética y variedad requerida, el sistema viable de Beer, sistemas blandos, complejidad, teoría de restricciones, puntos de palanca de Meadows y la IA.'
   url: /teoria-de-sistemas/
+  etiqueta: En preparación
+- slug: sistemas-de-informacion
+  nombre: 'Sistemas de información: la información que mueve a la empresa'
+  categoria: empresas
+  grupo: Sistemas
+  estado: en-preparacion
+  tipo: Curso · 17 capítulos
+  descripcion: 'Personas, procesos, datos y tecnología: tipos de sistemas, el mapa de aplicaciones, procesos con BPMN, datos maestros, integración con APIs y eventos, arquitectura empresarial (TOGAF, Zachman), gobierno de TI (COBIT, ITIL, ISO/IEC 38500), seguridad, comprar o construir, implantar y adoptar, la nube, la IA y el plan de sistemas.'
+  url: /sistemas-de-informacion/
   etiqueta: En preparación
 - slug: definicion-de-objetivos
   nombre: Definir objetivos
@@ -383,15 +392,6 @@ cursos:
   tipo: Curso · 21 capítulos
   descripcion: 'Organizar personas como un sistema que da resultados: qué es un sistema, el sistema de personas, diseño de equipos y estructuras, Team Topologies, Scrum, Kanban, sociocracia, EOS, 4DX y gestión Lean y cómo elegir entre ellos, seguridad psicológica, ritmos, métricas, seguimiento continuo del desempeño y equipos de personas y agentes de IA.'
   url: /equipos-de-alto-desempeno/
-  etiqueta: En preparación
-- slug: sistemas-de-informacion
-  nombre: 'Sistemas de información: la información que mueve a la empresa'
-  categoria: empresas
-  grupo: Sistemas e información
-  estado: en-preparacion
-  tipo: Curso · 17 capítulos
-  descripcion: 'Personas, procesos, datos y tecnología: tipos de sistemas, el mapa de aplicaciones, procesos con BPMN, datos maestros, integración con APIs y eventos, arquitectura empresarial (TOGAF, Zachman), gobierno de TI (COBIT, ITIL, ISO/IEC 38500), seguridad, comprar o construir, implantar y adoptar, la nube, la IA y el plan de sistemas.'
-  url: /sistemas-de-informacion/
   etiqueta: En preparación
 - slug: voz-del-cliente
   nombre: La voz del cliente y del usuario
