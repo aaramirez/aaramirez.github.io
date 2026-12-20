@@ -3,7 +3,7 @@ categorias:
 - id: telco
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
-  disponibles: 15
+  disponibles: 16
   total: 16
 - id: banca
   nombre: Banca y Finanzas
@@ -190,11 +190,11 @@ cursos:
   nombre: Agentes de IA para crecer un operador
   categoria: telco
   grupo: Atención al cliente
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 17 capítulos
   descripcion: 'Cómo un operador de fibra usa agentes de IA para crecer con rentabilidad: retención, venta, siguiente mejor oferta, recuperación de activaciones y aseguramiento de ingresos sobre una plataforma compartida, con el motor de decisión comercial, modelos de churn y de uplift, experimentos con grupo de control, autonomía gobernada y la economía del programa.'
   url: /agentes-de-ia-para-operadores/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: banca
   nombre: Cómo funciona un banco
   categoria: banca
