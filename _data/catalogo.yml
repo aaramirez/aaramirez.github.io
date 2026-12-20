@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 21
+  disponibles: 22
   total: 42
 - id: competencias
   nombre: Competencias
@@ -860,11 +860,11 @@ cursos:
   nombre: Diseño de experimentos
   categoria: matematica
   grupo: Estadística
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
-  descripcion: Diseños completamente aleatorizados, en bloques, cuadrados latinos, factoriales, confundidos y fraccionales.
+  descripcion: 'Cómo planear un experimento para que los datos respondan la pregunta: replicación, bloqueo y aleatorización, funciones estimables, diseños completamente aleatorizados, en bloques, cuadrados latinos y bloques incompletos, factoriales 2ⁿ y 3ⁿ, confusión, fracciones, parcelas divididas y superficies de respuesta, con una panadería de ejemplo.'
   url: /mate-diseno-de-experimentos/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: econometria
   nombre: Econometría
   categoria: matematica
