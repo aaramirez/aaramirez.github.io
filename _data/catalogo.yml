@@ -19,7 +19,7 @@ categorias:
   nombre: Empresas
   descripcion: 'Cómo se gestiona una empresa con datos: los indicadores de cada área, su conexión con los resultados financieros y las plataformas que lo hacen posible.'
   disponibles: 7
-  total: 10
+  total: 11
 - id: ia
   nombre: Datos e inteligencia artificial
   descripcion: Ingeniería y ciencia de datos, aprendizaje automático, IA generativa, aplicaciones con IA y agentes.
@@ -384,6 +384,15 @@ cursos:
   descripcion: 'Dirigir resultados y no actividades cuando la IA multiplica lo que se produce: contratos de resultados, gestión por excepción, decisiones estructuradas, información en capas para la gerencia, adopción que se mide, beneficios comprobados y el piloto de noventa días que lo pone en marcha.'
   url: /gestion-por-resultados/
   etiqueta: Disponible
+- slug: telco-red-de-sistemas
+  nombre: 'Un telco como red de sistemas: caso de estudio'
+  categoria: empresas
+  grupo: Gestión del desempeño
+  estado: en-preparacion
+  tipo: Caso de estudio · 57 páginas
+  descripcion: 'Un operador de fibra organizado por resultados, de punta a punta: antecedentes y base teórica, el árbol de valor hasta el EBITDA, el mapa de 35 sistemas y 77 relaciones, y el expediente de cada sistema con su implantación paso a paso.'
+  url: /telco-red-de-sistemas/
+  etiqueta: En preparación
 - slug: equipos-de-alto-desempeno
   nombre: 'Equipos de alto desempeño: el sistema de personas en la era de la IA agéntica'
   categoria: empresas
