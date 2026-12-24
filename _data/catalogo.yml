@@ -49,7 +49,7 @@ categorias:
   nombre: Pensamiento
   descripcion: Herramientas para razonar, decidir y resolver problemas.
   disponibles: 1
-  total: 2
+  total: 3
 cursos:
 - slug: telco
   nombre: Cómo funciona un telco
@@ -1480,6 +1480,14 @@ cursos:
   tipo: Curso · 19 capítulos
   descripcion: 'Las grandes ideas de muchas disciplinas que ayudan a pensar y decidir mejor, según Charlie Munger, el socio de Warren Buffett, y otros autores: inversión, círculo de competencia, probabilidades, sistemas, incentivos, ventajas competitivas y cómo combinarlas en un problema real.'
   url: /modelos-mentales/
+  etiqueta: En preparación
+- slug: falacias
+  nombre: 'Falacias: cómo detectarlas, evitarlas y responderlas en un debate'
+  categoria: pensamiento
+  estado: en-preparacion
+  tipo: Curso · 21 capítulos
+  descripcion: '156 falacias en ocho familias fáciles de recordar y 11 trucos sucios de debate, del ad hominem a la pendiente resbaladiza: cómo detectar cada una, cómo no cometerla, cuándo no es falacia y qué responder en un debate, con laboratorios, mnemotecnias y un torneo final.'
+  url: /falacias/
   etiqueta: En preparación
 - slug: olimpiadas-de-matematicas
   nombre: Olimpiadas de matemáticas
