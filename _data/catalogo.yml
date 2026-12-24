@@ -18,7 +18,7 @@ categorias:
 - id: empresas
   nombre: Empresas
   descripcion: 'Cómo se gestiona una empresa con datos: los indicadores de cada área, su conexión con los resultados financieros y las plataformas que lo hacen posible.'
-  disponibles: 9
+  disponibles: 10
   total: 11
 - id: ia
   nombre: Datos e inteligencia artificial
@@ -334,11 +334,11 @@ cursos:
   nombre: 'Teoría de sistemas: pensar la empresa como un sistema'
   categoria: empresas
   grupo: Sistemas
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 16 capítulos
   descripcion: 'La teoría de sistemas para la empresa: Bertalanffy, existencias y flujos, realimentación, demoras y efecto látigo, diagramas causales, simulación con dinámica de sistemas, arquetipos de Senge, cibernética y variedad requerida, el sistema viable de Beer, sistemas blandos, complejidad, teoría de restricciones, puntos de palanca de Meadows y la IA.'
   url: /teoria-de-sistemas/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: sistemas-de-informacion
   nombre: 'Sistemas de información: la información que mueve a la empresa'
   categoria: empresas
