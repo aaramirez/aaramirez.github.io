@@ -1474,12 +1474,13 @@ cursos:
   url: /ciencias-del-comportamiento/
   etiqueta: Disponible
 - slug: modelos-mentales
-  nombre: Modelos mentales
+  nombre: 'Modelos mentales: las grandes ideas para pensar y decidir mejor'
   categoria: pensamiento
-  estado: proximamente
-  descripcion: Las ideas de muchas disciplinas que ayudan a pensar mejor, con sesgos, estrategia y casos.
-  tipo: Próximamente
-  etiqueta: Próximamente
+  estado: en-preparacion
+  tipo: Curso · 19 capítulos
+  descripcion: 'Las grandes ideas de muchas disciplinas que ayudan a pensar y decidir mejor, según Charlie Munger, el socio de Warren Buffett, y otros autores: inversión, círculo de competencia, probabilidades, sistemas, incentivos, ventajas competitivas y cómo combinarlas en un problema real.'
+  url: /modelos-mentales/
+  etiqueta: En preparación
 - slug: olimpiadas-de-matematicas
   nombre: Olimpiadas de matemáticas
   categoria: competencias
