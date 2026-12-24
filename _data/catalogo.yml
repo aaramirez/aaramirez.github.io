@@ -3,8 +3,8 @@ categorias:
 - id: telco
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
-  disponibles: 23
-  total: 23
+  disponibles: 24
+  total: 24
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
@@ -257,6 +257,15 @@ cursos:
   tipo: Taller · 9 pasos
   descripcion: Calcula cuántas bajas aguanta un aumento, qué precio gana más, a qué clientes subirles, cuándo vender más velocidad y por qué una rebaja casi nunca se paga. Nueve pasos, con tus números y un Excel con las fórmulas para descargar.
   url: /talleres/precios-ftth/
+  etiqueta: Disponible
+- slug: cuadrillas-ftth
+  nombre: ¿Cuántas cuadrillas necesito?
+  categoria: telco
+  grupo: Talleres
+  estado: disponible
+  tipo: Taller · 10 pasos
+  descripcion: Calcula cuántas horas de trabajo te llegan, cuántas cuadrillas piden, por qué la espera se dispara cuando todas van llenas y cuánto rinde evitar visitas repetidas antes de contratar. Diez pasos, con tus números y un Excel con las fórmulas para descargar.
+  url: /talleres/cuadrillas-ftth/
   etiqueta: Disponible
 - slug: banca
   nombre: Cómo funciona un banco
