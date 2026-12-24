@@ -3,8 +3,8 @@ categorias:
 - id: telco
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
-  disponibles: 16
-  total: 16
+  disponibles: 17
+  total: 17
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
@@ -59,6 +59,15 @@ cursos:
   tipo: Curso · 50 capítulos
   descripcion: De las redes a la cadena de valor de un operador de telecomunicaciones, con laboratorios interactivos, prácticas en la terminal y preguntas para investigar.
   url: /telco/
+  etiqueta: Disponible
+- slug: telcocc
+  nombre: El Centro de Control de Fibra Ejemplo
+  categoria: telco
+  grupo: Visión general
+  estado: disponible
+  tipo: Prototipo interactivo · 23 simulaciones
+  descripcion: 'El mapa de un operador de fibra ficticio, de la región a la casa, recorrido por la cadena de valor: planear, vender y conectar, operar, cobrar y crecer. Veintitrés simulaciones muestran dónde se rompe la cadena y qué cambia cada decisión. Acompaña el capítulo 50 de «Cómo funciona un telco».'
+  url: /telcocc/
   etiqueta: Disponible
 - slug: gpon
   nombre: 'GPON: la red óptica pasiva'
