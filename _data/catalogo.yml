@@ -3,8 +3,8 @@ categorias:
 - id: telco
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
-  disponibles: 27
-  total: 27
+  disponibles: 28
+  total: 28
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
@@ -293,6 +293,15 @@ cursos:
   tipo: Taller · 9 pasos
   descripcion: Mide qué tan lleno está un puerto en su peor hora, calcula en qué mes llega a su límite y en qué mes hay que pedir el equipo, y compara agregar un puerto, mover clientes o esperar. Nueve pasos, con tus números y un Excel con las fórmulas para descargar.
   url: /talleres/capacidad-red/
+  etiqueta: Disponible
+- slug: respaldo-red
+  nombre: ¿Vale la pena una ruta de respaldo?
+  categoria: telco
+  grupo: Talleres
+  estado: disponible
+  tipo: Taller · 9 pasos
+  descripcion: 'Convierte la disponibilidad en horas sin servicio, calcula cuánto cuesta un corte de fibra con los clientes que se van, y compara dos rutas de respaldo: una por los mismos postes y otra por otra calle. Nueve pasos, con tus números y un Excel con las fórmulas para descargar.'
+  url: /talleres/respaldo-red/
   etiqueta: Disponible
 - slug: banca
   nombre: Cómo funciona un banco
