@@ -3,8 +3,8 @@ categorias:
 - id: telco
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
-  disponibles: 22
-  total: 22
+  disponibles: 23
+  total: 23
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
@@ -248,6 +248,15 @@ cursos:
   tipo: Taller · 8 pasos
   descripcion: Calcula cuánto te deben, a quién avisar y cuándo, qué día conviene cortar, si cobrar la reconexión y cuándo ofrecer un acuerdo de pago. Ocho pasos, con tus números y un Excel con las fórmulas para descargar.
   url: /talleres/cobranza-ftth/
+  etiqueta: Disponible
+- slug: precios-ftth
+  nombre: ¿Subo el precio, y cuánto?
+  categoria: telco
+  grupo: Talleres
+  estado: disponible
+  tipo: Taller · 9 pasos
+  descripcion: Calcula cuántas bajas aguanta un aumento, qué precio gana más, a qué clientes subirles, cuándo vender más velocidad y por qué una rebaja casi nunca se paga. Nueve pasos, con tus números y un Excel con las fórmulas para descargar.
+  url: /talleres/precios-ftth/
   etiqueta: Disponible
 - slug: banca
   nombre: Cómo funciona un banco
