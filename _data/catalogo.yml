@@ -48,7 +48,7 @@ categorias:
 - id: pensamiento
   nombre: Pensamiento
   descripcion: Herramientas para razonar, decidir y resolver problemas.
-  disponibles: 0
+  disponibles: 1
   total: 2
 cursos:
 - slug: telco
@@ -1459,11 +1459,11 @@ cursos:
 - slug: ciencias-del-comportamiento
   nombre: 'Ciencias del comportamiento: por qué hacemos lo que hacemos'
   categoria: pensamiento
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: 'Lo esencial y práctico de las ciencias del comportamiento: cómo se observa una conducta, qué la mantiene, cómo decidimos, cómo influyen los demás y cómo se diseña y se mide un cambio, con experimentos que se juegan en la página y una parte final aplicada a un operador de telecomunicaciones.'
   url: /ciencias-del-comportamiento/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: modelos-mentales
   nombre: Modelos mentales
   categoria: pensamiento
