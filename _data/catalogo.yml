@@ -3,8 +3,8 @@ categorias:
 - id: telco
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
-  disponibles: 21
-  total: 21
+  disponibles: 22
+  total: 22
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
@@ -239,6 +239,15 @@ cursos:
   tipo: Taller · 8 pasos
   descripcion: Calcula si el resultado de tu campaña es real o casualidad, si alcanza para ganar dinero, cuántos clientes necesitas para probarla bien y cuándo lanzarla. Ocho pasos, con tus números y un Excel con las fórmulas para descargar.
   url: /talleres/probar-campana/
+  etiqueta: Disponible
+- slug: cobranza-ftth
+  nombre: Los números para cobrar sin perder clientes
+  categoria: telco
+  grupo: Talleres
+  estado: disponible
+  tipo: Taller · 8 pasos
+  descripcion: Calcula cuánto te deben, a quién avisar y cuándo, qué día conviene cortar, si cobrar la reconexión y cuándo ofrecer un acuerdo de pago. Ocho pasos, con tus números y un Excel con las fórmulas para descargar.
+  url: /talleres/cobranza-ftth/
   etiqueta: Disponible
 - slug: banca
   nombre: Cómo funciona un banco
