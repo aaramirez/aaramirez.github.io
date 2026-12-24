@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 27
+  disponibles: 28
   total: 43
 - id: competencias
   nombre: Competencias
@@ -923,11 +923,11 @@ cursos:
   nombre: Series de tiempo
   categoria: matematica
   grupo: Estadística
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 11 capítulos
   descripcion: Tendencia, estacionalidad, modelos ARIMA y pronósticos con datos reales.
   url: /mate-series-de-tiempo/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: teoria-del-riesgo
   nombre: Teoría del riesgo
   categoria: matematica
