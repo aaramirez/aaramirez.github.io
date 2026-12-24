@@ -3,8 +3,8 @@ categorias:
 - id: telco
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
-  disponibles: 25
-  total: 25
+  disponibles: 26
+  total: 26
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
@@ -275,6 +275,15 @@ cursos:
   tipo: Taller · 9 pasos
   descripcion: Calcula cuántos agentes necesitas a cada hora, cuánto espera quien llama, cuántos cuelgan, qué llamadas puedes evitar y cómo repartir los turnos del día. Nueve pasos, con tus números y un Excel con las fórmulas para descargar.
   url: /talleres/turnos-atencion/
+  etiqueta: Disponible
+- slug: presupuesto-optico
+  nombre: ¿Llega bien la señal a esta casa?
+  categoria: telco
+  grupo: Talleres
+  estado: disponible
+  tipo: Taller · 9 pasos
+  descripcion: Calcula cuánta luz se pierde en la fibra, en las uniones y en el divisor, con qué señal llega a una casa, qué pasa si un conector se ensucia y qué divisor conviene usar. Nueve pasos, con tus números y un Excel con las fórmulas para descargar.
+  url: /talleres/presupuesto-optico/
   etiqueta: Disponible
 - slug: banca
   nombre: Cómo funciona un banco
