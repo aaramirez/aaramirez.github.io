@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 25
+  disponibles: 26
   total: 43
 - id: competencias
   nombre: Competencias
@@ -842,11 +842,11 @@ cursos:
   nombre: Muestreo y control de calidad
   categoria: matematica
   grupo: Estadística
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: Muestreo aleatorio simple, estratificado, por conglomerados y en etapas, estimadores indirectos y control estadístico de calidad.
   url: /mate-muestreo/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: series-de-tiempo
   nombre: Series de tiempo
   categoria: matematica
