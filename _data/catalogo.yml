@@ -18,7 +18,7 @@ categorias:
 - id: empresas
   nombre: Empresas
   descripcion: 'Cómo se gestiona una empresa con datos: los indicadores de cada área, su conexión con los resultados financieros y las plataformas que lo hacen posible.'
-  disponibles: 8
+  disponibles: 9
   total: 11
 - id: ia
   nombre: Datos e inteligencia artificial
@@ -397,11 +397,11 @@ cursos:
   nombre: 'Equipos de alto desempeño: el sistema de personas en la era de la IA agéntica'
   categoria: empresas
   grupo: Gestión del desempeño
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 21 capítulos
   descripcion: 'Organizar personas como un sistema que da resultados: qué es un sistema, el sistema de personas, diseño de equipos y estructuras, Team Topologies, Scrum, Kanban, sociocracia, EOS, 4DX y gestión Lean y cómo elegir entre ellos, seguridad psicológica, ritmos, métricas, seguimiento continuo del desempeño y equipos de personas y agentes de IA.'
   url: /equipos-de-alto-desempeno/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: voz-del-cliente
   nombre: La voz del cliente y del usuario
   categoria: empresas
