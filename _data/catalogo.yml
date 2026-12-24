@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 23
+  disponibles: 24
   total: 43
 - id: competencias
   nombre: Competencias
@@ -770,11 +770,11 @@ cursos:
   nombre: Procesos estocásticos
   categoria: matematica
   grupo: Procesos
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 11 capítulos
   descripcion: Cadenas de Markov, procesos de Poisson y movimiento browniano, simulados paso a paso.
   url: /mate-procesos-estocasticos/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: inferencia
   nombre: Inferencia estadística
   categoria: matematica
