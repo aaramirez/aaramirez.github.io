@@ -24,7 +24,7 @@ categorias:
   nombre: Datos e inteligencia artificial
   descripcion: Ingeniería y ciencia de datos, aprendizaje automático, IA generativa, aplicaciones con IA y agentes.
   disponibles: 26
-  total: 26
+  total: 27
 - id: software
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
@@ -1416,6 +1416,14 @@ cursos:
   descripcion: 'De la pregunta de negocio a la decisión, para cualquier área: los cuatro tipos de analítica, estadística práctica, segmentación, cohortes, embudos, Pareto, RFM, pruebas A/B, historia con datos y la IA como analista.'
   url: /analitica-de-negocio/
   etiqueta: Disponible
+- slug: historias-con-datos
+  nombre: Contar historias con datos
+  categoria: ia
+  estado: en-preparacion
+  tipo: Curso · 20 capítulos
+  descripcion: Del dato a la decisión, con audiencia, gran idea, el gráfico correcto, foco, diseño y arco narrativo, sin engañar a nadie.
+  url: /historias-con-datos/
+  etiqueta: En preparación
 - slug: plataforma-agentica-empresarial
   nombre: Plataforma agéntica empresarial
   categoria: ia
