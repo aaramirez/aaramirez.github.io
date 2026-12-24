@@ -49,7 +49,7 @@ categorias:
   nombre: Pensamiento
   descripcion: Herramientas para razonar, decidir y resolver problemas.
   disponibles: 0
-  total: 1
+  total: 2
 cursos:
 - slug: telco
   nombre: Cómo funciona un telco
@@ -1456,6 +1456,14 @@ cursos:
   descripcion: 'Cómo construir, asegurar y operar un RAG con los documentos de la empresa: opciones de implementación (servicio administrado, plataforma abierta, framework o a la medida), evaluación primero, documentos, partición, embeddings, bases vectoriales, índice vivo, búsqueda híbrida, reordenamiento, citas, RAG agéntico y GraphRAG, y la seguridad y la privacidad de punta a punta.'
   url: /rag-en-produccion/
   etiqueta: Disponible
+- slug: ciencias-del-comportamiento
+  nombre: 'Ciencias del comportamiento: por qué hacemos lo que hacemos'
+  categoria: pensamiento
+  estado: en-preparacion
+  tipo: Curso · 14 capítulos
+  descripcion: 'Lo esencial y práctico de las ciencias del comportamiento: cómo se observa una conducta, qué la mantiene, cómo decidimos, cómo influyen los demás y cómo se diseña y se mide un cambio, con experimentos que se juegan en la página y una parte final aplicada a un operador de telecomunicaciones.'
+  url: /ciencias-del-comportamiento/
+  etiqueta: En preparación
 - slug: modelos-mentales
   nombre: Modelos mentales
   categoria: pensamiento
