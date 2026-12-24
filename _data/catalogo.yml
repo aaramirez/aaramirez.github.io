@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 26
+  disponibles: 27
   total: 43
 - id: competencias
   nombre: Competencias
@@ -905,11 +905,11 @@ cursos:
   nombre: Análisis multivariante
   categoria: matematica
   grupo: Estadística
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 11 capítulos
-  descripcion: Componentes principales, análisis de conglomerados y discriminante, con datos que se pueden rotar.
+  descripcion: Componentes principales, análisis factorial, correspondencias, conglomerados, discriminante, correlación canónica y escalamiento, con sesenta ciudades ficticias cuyas nubes se pueden rotar.
   url: /mate-multivariante/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: diseno-de-experimentos
   nombre: Diseño de experimentos
   categoria: matematica
