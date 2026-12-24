@@ -23,7 +23,7 @@ categorias:
 - id: ia
   nombre: Datos e inteligencia artificial
   descripcion: Ingeniería y ciencia de datos, aprendizaje automático, IA generativa, aplicaciones con IA y agentes.
-  disponibles: 26
+  disponibles: 27
   total: 27
 - id: software
   nombre: Desarrollo de software
@@ -1419,11 +1419,11 @@ cursos:
 - slug: historias-con-datos
   nombre: Contar historias con datos
   categoria: ia
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 20 capítulos
   descripcion: Del dato a la decisión, con audiencia, gran idea, el gráfico correcto, foco, diseño y arco narrativo, sin engañar a nadie.
   url: /historias-con-datos/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: plataforma-agentica-empresarial
   nombre: Plataforma agéntica empresarial
   categoria: ia
