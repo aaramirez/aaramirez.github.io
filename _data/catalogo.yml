@@ -18,7 +18,7 @@ categorias:
 - id: empresas
   nombre: Empresas
   descripcion: 'Cómo se gestiona una empresa con datos: los indicadores de cada área, su conexión con los resultados financieros y las plataformas que lo hacen posible.'
-  disponibles: 10
+  disponibles: 11
   total: 11
 - id: ia
   nombre: Datos e inteligencia artificial
@@ -343,11 +343,11 @@ cursos:
   nombre: 'Sistemas de información: la información que mueve a la empresa'
   categoria: empresas
   grupo: Sistemas
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 17 capítulos
   descripcion: 'Personas, procesos, datos y tecnología: tipos de sistemas, el mapa de aplicaciones, procesos con BPMN, datos maestros, integración con APIs y eventos, arquitectura empresarial (TOGAF, Zachman), gobierno de TI (COBIT, ITIL, ISO/IEC 38500), seguridad, comprar o construir, implantar y adoptar, la nube, la IA y el plan de sistemas.'
   url: /sistemas-de-informacion/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: definicion-de-objetivos
   nombre: Definir objetivos
   categoria: empresas
