@@ -3,8 +3,8 @@ categorias:
 - id: telco
   nombre: Telco
   descripcion: 'Cómo funciona un operador de telecomunicaciones por dentro: la red de fibra y sus equipos, los sistemas que la operan y la cobran, y la atención al cliente.'
-  disponibles: 20
-  total: 20
+  disponibles: 21
+  total: 21
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
@@ -230,6 +230,15 @@ cursos:
   tipo: Taller · 8 pasos
   descripcion: Calcula cuánto te cuesta cada cliente que se va, qué causa atacar primero, si tu campaña de retención funciona de verdad y a quién conviene llamar. Ocho pasos, con tus números y un Excel con las fórmulas para descargar.
   url: /talleres/retencion-ftth/
+  etiqueta: Disponible
+- slug: probar-campana
+  nombre: ¿Funcionó tu campaña o fue suerte?
+  categoria: telco
+  grupo: Talleres
+  estado: disponible
+  tipo: Taller · 8 pasos
+  descripcion: Calcula si el resultado de tu campaña es real o casualidad, si alcanza para ganar dinero, cuántos clientes necesitas para probarla bien y cuándo lanzarla. Ocho pasos, con tus números y un Excel con las fórmulas para descargar.
+  url: /talleres/probar-campana/
   etiqueta: Disponible
 - slug: banca
   nombre: Cómo funciona un banco
