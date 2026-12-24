@@ -23,8 +23,8 @@ categorias:
 - id: ia
   nombre: Datos e inteligencia artificial
   descripcion: Ingeniería y ciencia de datos, aprendizaje automático, IA generativa, aplicaciones con IA y agentes.
-  disponibles: 27
-  total: 27
+  disponibles: 28
+  total: 28
 - id: software
   nombre: Desarrollo de software
   descripcion: De la página web a la aplicación móvil, con el servidor y la entrega continua en medio.
@@ -1563,6 +1563,15 @@ cursos:
   tipo: Curso · 16 capítulos
   descripcion: 'Cómo construir, asegurar y operar un RAG con los documentos de la empresa: opciones de implementación (servicio administrado, plataforma abierta, framework o a la medida), evaluación primero, documentos, partición, embeddings, bases vectoriales, índice vivo, búsqueda híbrida, reordenamiento, citas, RAG agéntico y GraphRAG, y la seguridad y la privacidad de punta a punta.'
   url: /rag-en-produccion/
+  etiqueta: Disponible
+- slug: nivel-ia
+  nombre: ¿Qué tanto sabes y usas la IA?
+  categoria: ia
+  grupo: Talleres
+  estado: disponible
+  tipo: Taller · 9 pasos
+  descripcion: Mide por separado cuánto sabes de IA, cuánto la usas y qué tan bien detectas sus errores. Registra tus herramientas y para qué las usas, calcula el tiempo que ahorras de verdad, elige modelos para casos reales y encuentra los errores de una respuesta. Nueve pasos, con tu perfil, un plan de 30 días y un Excel para descargar.
+  url: /talleres/nivel-ia/
   etiqueta: Disponible
 - slug: ciencias-del-comportamiento
   nombre: 'Ciencias del comportamiento: por qué hacemos lo que hacemos'
