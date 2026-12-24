@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 28
+  disponibles: 29
   total: 43
 - id: competencias
   nombre: Competencias
@@ -1004,11 +1004,11 @@ cursos:
   nombre: Econometría
   categoria: matematica
   grupo: Estadística
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
   descripcion: El modelo lineal en economía, mínimos cuadrados generalizados, modelos dinámicos, ecuaciones simultáneas y cointegración.
   url: /mate-econometria/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: estadistica-bayesiana
   nombre: Estadística bayesiana
   categoria: matematica
