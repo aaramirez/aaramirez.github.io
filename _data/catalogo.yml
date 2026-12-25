@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 31
+  disponibles: 32
   total: 43
 - id: competencias
   nombre: Competencias
@@ -968,11 +968,11 @@ cursos:
   nombre: Análisis funcional
   categoria: matematica
   grupo: Análisis
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 11 capítulos
   descripcion: Espacios de Banach y de Hilbert, operadores, dualidad, Hahn-Banach, Baire y topologías débiles.
   url: /mate-analisis-funcional/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: probabilidades-avanzadas
   nombre: Probabilidades avanzadas
   categoria: matematica
