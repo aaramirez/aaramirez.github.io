@@ -39,7 +39,7 @@ categorias:
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
   disponibles: 35
-  total: 46
+  total: 45
 - id: competencias
   nombre: Competencias
   descripcion: 'Preparación para los tipos de problemas de los concursos entre equipos: olimpiadas de matemáticas, programación competitiva, CTF, concursos de datos, modelado y hackatones.'
@@ -1027,14 +1027,6 @@ cursos:
   descripcion: Riesgo de mercado (VaR, expected shortfall y backtesting), dependencia y cópulas, riesgo de crédito del deudor y de la cartera (Merton, Vasicek e IRB, CreditMetrics), contraparte, operacional, liquidez, agregación de capital y pruebas de estrés, volatilidad realizada e implícita, sobreajuste en el backtesting y optimización de precios.
   url: /mate-riesgo-financiero/
   etiqueta: Disponible
-- slug: ejercicios
-  nombre: Tres seis cinco
-  categoria: matematica
-  grupo: Licenciatura
-  estado: proximamente
-  descripcion: Un ejercicio resuelto para cada día del año, para matemáticos en formación.
-  tipo: Próximamente
-  etiqueta: Próximamente
 - slug: mate
   nombre: Mate para ML
   categoria: matematica
