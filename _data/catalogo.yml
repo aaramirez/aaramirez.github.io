@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 36
+  disponibles: 37
   total: 45
 - id: competencias
   nombre: Competencias
@@ -797,11 +797,11 @@ cursos:
   nombre: Ecuaciones diferenciales ordinarias
   categoria: matematica
   grupo: Análisis
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
-  descripcion: Ecuaciones de primer orden y lineales, transformada de Laplace, soluciones por series, sistemas lineales y estabilidad.
+  descripcion: Ecuaciones de primer orden y sus modelos, lineales de orden n, coeficientes constantes y oscilaciones, transformada de Laplace, series, Frobenius y Bessel, existencia y unicidad (Picard), sistemas lineales y la exponencial de una matriz, plano de fase y estabilidad.
   url: /mate-ecuaciones-diferenciales/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: probabilidad
   nombre: Probabilidad
   categoria: matematica
