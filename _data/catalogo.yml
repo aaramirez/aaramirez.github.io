@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 37
+  disponibles: 38
   total: 45
 - id: competencias
   nombre: Competencias
@@ -842,11 +842,11 @@ cursos:
   nombre: Ecuaciones en derivadas parciales
   categoria: matematica
   grupo: Análisis
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 13 capítulos
-  descripcion: Calor, ondas y Laplace, separación de variables, series de Fourier, funciones armónicas y método de características.
+  descripcion: 'Calor, ondas y Laplace: características, separación de variables, series de Fourier con su convergencia, D''Alembert, funciones armónicas, membranas y esferas, Sturm-Liouville, funciones de Green y transformadas integrales.'
   url: /mate-ecuaciones-en-derivadas-parciales/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: sistemas-dinamicos
   nombre: Sistemas dinámicos y caos
   categoria: matematica
