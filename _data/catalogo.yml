@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 30
+  disponibles: 31
   total: 43
 - id: competencias
   nombre: Competencias
@@ -959,11 +959,11 @@ cursos:
   nombre: Teoría del riesgo
   categoria: matematica
   grupo: Actuarial y finanzas
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 20 capítulos
   descripcion: Teoría individual y colectiva del riesgo, tarificación con GLM, credibilidad, reservas estocásticas, reaseguro, ruina, valores extremos y catástrofes, VaR, medidas coherentes y agregación del capital de solvencia.
   url: /mate-teoria-del-riesgo/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: analisis-funcional
   nombre: Análisis funcional
   categoria: matematica
