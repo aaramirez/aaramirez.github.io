@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 33
+  disponibles: 34
   total: 43
 - id: competencias
   nombre: Competencias
@@ -896,11 +896,11 @@ cursos:
   nombre: Teoría de categorías
   categoria: matematica
   grupo: Álgebra
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 13 capítulos
   descripcion: Categorías, funtores y transformaciones naturales, límites y colímites, el lema de Yoneda, adjunciones, categorías cartesianas cerradas, mónadas, álgebras iniciales y la topología algebraica vista con flechas, con las demostraciones completas de los teoremas centrales.
   url: /mate-teoria-de-categorias/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: medida
   nombre: Teoría de la medida
   categoria: matematica
