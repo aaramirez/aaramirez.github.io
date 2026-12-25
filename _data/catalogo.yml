@@ -39,7 +39,7 @@ categorias:
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
   disponibles: 35
-  total: 44
+  total: 46
 - id: competencias
   nombre: Competencias
   descripcion: 'Preparación para los tipos de problemas de los concursos entre equipos: olimpiadas de matemáticas, programación competitiva, CTF, concursos de datos, modelado y hackatones.'
@@ -1054,6 +1054,24 @@ cursos:
   descripcion: Trabajo de grado de la Maestría en Modelos Aleatorios de la Universidad Central de Venezuela, con el documento completo y sus fuentes.
   url: /trabajo-de-grado-modelos-aleatorios/
   etiqueta: Disponible
+- slug: 365-demostraciones-tomo-1
+  nombre: '365 demostraciones · Tomo 1: de la lógica a la probabilidad avanzada'
+  categoria: matematica
+  grupo: 365 demostraciones
+  estado: en-preparacion
+  tipo: Libro · 365 demostraciones
+  descripcion: 'Una demostración por día durante un año, en orden: cada una usa solo las anteriores. Empieza con la lógica y pasa por conjuntos, números, análisis, medida e integral hasta las leyes de los grandes números, el teorema central del límite, las martingalas y el movimiento browniano.'
+  url: /365-demostraciones-tomo-1/
+  etiqueta: En preparación
+- slug: 365-demostraciones-tomo-2
+  nombre: '365 demostraciones · Tomo 2: de las categorías a la programación probabilística'
+  categoria: matematica
+  grupo: 365 demostraciones
+  estado: en-preparacion
+  tipo: Libro · 365 demostraciones
+  descripcion: 'Otras 365 demostraciones en orden: categorías, funtores, adjunciones, cálculo λ y mónadas, aplicadas a la probabilidad avanzada hasta fundar un lenguaje de programación probabilística, con su significado, su ejecución y su inferencia.'
+  url: /365-demostraciones-tomo-2/
+  etiqueta: En preparación
 - slug: lean
   nombre: 'Lean: demostraciones que se compilan'
   categoria: matematica
