@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 38
+  disponibles: 39
   total: 45
 - id: competencias
   nombre: Competencias
@@ -1068,11 +1068,11 @@ cursos:
   nombre: 'Lean: demostraciones que se compilan'
   categoria: matematica
   grupo: Fundamentos
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 13 capítulos
   descripcion: 'Aprender a escribir demostraciones que una computadora verifica: proposiciones como tipos, tácticas, cuantificadores, reescritura, inducción, conjuntos y funciones, la biblioteca Mathlib, límites, medida y probabilidad, categorías y un proyecto propio.'
   url: /lean/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: matematicas-discretas
   nombre: Matemáticas discretas
   categoria: computacion
