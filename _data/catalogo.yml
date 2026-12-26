@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 39
+  disponibles: 40
   total: 45
 - id: competencias
   nombre: Competencias
@@ -824,11 +824,11 @@ cursos:
   nombre: Geometría diferencial
   categoria: matematica
   grupo: Geometría y topología
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 10 capítulos
   descripcion: Curvas y superficies, curvatura, triedro de Frenet, formas fundamentales e introducción a la geometría riemanniana.
   url: /mate-geometria-diferencial/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: topologia
   nombre: Topología
   categoria: matematica
