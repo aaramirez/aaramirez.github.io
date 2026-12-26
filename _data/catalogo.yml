@@ -48,7 +48,7 @@ categorias:
 - id: pensamiento
   nombre: Pensamiento
   descripcion: Herramientas para razonar, decidir y resolver problemas.
-  disponibles: 2
+  disponibles: 3
   total: 3
 cursos:
 - slug: telco
@@ -1603,11 +1603,11 @@ cursos:
 - slug: modelos-mentales
   nombre: 'Modelos mentales: las grandes ideas para pensar y decidir mejor'
   categoria: pensamiento
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 19 capítulos
   descripcion: 'Las grandes ideas de muchas disciplinas que ayudan a pensar y decidir mejor, según Charlie Munger, el socio de Warren Buffett, y otros autores: inversión, círculo de competencia, probabilidades, sistemas, incentivos, ventajas competitivas y cómo combinarlas en un problema real.'
   url: /modelos-mentales/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: falacias
   nombre: 'Falacias: cómo detectarlas, evitarlas y responderlas en un debate'
   categoria: pensamiento
