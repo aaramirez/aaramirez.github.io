@@ -48,7 +48,7 @@ categorias:
 - id: pensamiento
   nombre: Pensamiento
   descripcion: Herramientas para razonar, decidir y resolver problemas.
-  disponibles: 1
+  disponibles: 2
   total: 3
 cursos:
 - slug: telco
@@ -1611,11 +1611,11 @@ cursos:
 - slug: falacias
   nombre: 'Falacias: cómo detectarlas, evitarlas y responderlas en un debate'
   categoria: pensamiento
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 21 capítulos
   descripcion: '156 falacias en ocho familias fáciles de recordar y 11 trucos sucios de debate, del ad hominem a la pendiente resbaladiza: cómo detectar cada una, cómo no cometerla, cuándo no es falacia y qué responder en un debate, con laboratorios, mnemotecnias y un torneo final.'
   url: /falacias/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: olimpiadas-de-matematicas
   nombre: Olimpiadas de matemáticas
   categoria: competencias
