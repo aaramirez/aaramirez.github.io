@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 42
+  disponibles: 43
   total: 45
 - id: competencias
   nombre: Competencias
@@ -698,11 +698,11 @@ cursos:
   nombre: Lógica matemática avanzada
   categoria: matematica
   grupo: Fundamentos
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: Ordinales y cardinales, ZFC a fondo, el universo construible, forcing e independencia de la hipótesis del continuo, teoría de modelos (ultraproductos, tipos, eliminación de cuantificadores), aritmética de Peano y teoría de la demostración, con las demostraciones completas de los teoremas centrales.
   url: /mate-logica-matematica-avanzada/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: geometria
   nombre: Geometría
   categoria: matematica
