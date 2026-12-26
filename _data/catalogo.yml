@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 40
+  disponibles: 41
   total: 45
 - id: competencias
   nombre: Competencias
@@ -770,11 +770,11 @@ cursos:
   nombre: Análisis numérico
   categoria: matematica
   grupo: Numérico
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: Cómo calcula de verdad una computadora, errores de redondeo, raíces, interpolación e integración numérica.
   url: /mate-analisis-numerico/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: combinatoria-algebraica
   nombre: Combinatoria algebraica
   categoria: matematica
