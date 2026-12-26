@@ -38,7 +38,7 @@ categorias:
 - id: matematica
   nombre: Matemática
   descripcion: 'Un curso por tema, organizados como un grafo: cada tema se explica una sola vez y cada materia de la licenciatura, de estadística y del posgrado es un recorrido por los cursos. El material está en proceso de curado: puede tener errores.'
-  disponibles: 41
+  disponibles: 42
   total: 45
 - id: competencias
   nombre: Competencias
@@ -914,11 +914,11 @@ cursos:
   nombre: Teoría de números analítica
   categoria: matematica
   grupo: Análisis
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 13 capítulos
   descripcion: 'Los primos estudiados con análisis: funciones aritméticas y convolución de Dirichlet, órdenes medios, Chebyshev y Mertens, series de Dirichlet, la función zeta de Riemann, el teorema de los números primos, caracteres, el teorema de Dirichlet, sumas de Gauss, cribas y el método del círculo, con las demostraciones completas.'
   url: /mate-teoria-de-numeros-analitica/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: simulacion
   nombre: Simulación
   categoria: matematica
