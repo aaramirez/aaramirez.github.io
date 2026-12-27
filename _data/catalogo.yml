@@ -8,7 +8,7 @@ categorias:
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
-  disponibles: 0
+  disponibles: 1
   total: 18
 - id: seguros
   nombre: Seguros
@@ -307,11 +307,11 @@ cursos:
   nombre: Cómo funciona un banco
   categoria: banca
   grupo: Banca
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 24 capítulos
-  descripcion: Captación, crédito, pagos, canales digitales y regulación, la cadena de valor de un banco.
+  descripcion: 'Un banco por dentro, con foco en la tecnología: core e integración, canales, tarjetas e ISO 8583, cajeros, puntos de venta, pasarelas, pagos locales e internacionales, remesas, criptografía, seguridad, fraude y prevención de lavado.'
   url: /banca/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: core-bancario
   nombre: Core bancario
   categoria: banca
