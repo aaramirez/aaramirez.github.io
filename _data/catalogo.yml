@@ -13,7 +13,7 @@ categorias:
 - id: seguros
   nombre: Seguros
   descripcion: 'Cómo funciona una aseguradora: la póliza, la tarifa, los siniestros, los canales de venta y la matemática actuarial.'
-  disponibles: 0
+  disponibles: 1
   total: 6
 - id: empresas
   nombre: Empresas
@@ -617,11 +617,11 @@ cursos:
   nombre: Cómo funciona una aseguradora
   categoria: seguros
   grupo: La aseguradora
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 16 capítulos
   descripcion: 'Una aseguradora por dentro, contada para cualquier área: cómo gana dinero quien cobra hoy y paga mañana, los ramos de vida, salud, autos y patrimoniales, las áreas y el mapa de sistemas, el ciclo de la póliza y del siniestro, los canales, el reaseguro, las reservas, la solvencia e IFRS 17, la regulación, los datos, el fraude y las insurtech.'
   url: /seguros/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: core-de-seguros
   nombre: 'Core de seguros: la póliza de punta a punta'
   categoria: seguros
