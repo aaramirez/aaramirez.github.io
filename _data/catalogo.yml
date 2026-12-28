@@ -8,7 +8,7 @@ categorias:
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
-  disponibles: 3
+  disponibles: 4
   total: 18
 - id: seguros
   nombre: Seguros
@@ -316,11 +316,11 @@ cursos:
   nombre: Core bancario
   categoria: banca
   grupo: Banca
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 13 capítulos
   descripcion: 'El sistema que lleva el saldo de cada cuenta y de cada crédito, contado para cualquier área: el libro mayor, las cuentas y los depósitos, los préstamos, la fábrica de productos, el cierre de cada noche, el tiempo real frente a los lotes, y cómo se moderniza o se migra un core sin perder un centavo.'
   url: /core-bancario/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: banca-digital
   nombre: Banca digital y omnicanal
   categoria: banca
