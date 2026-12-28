@@ -8,7 +8,7 @@ categorias:
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
-  disponibles: 1
+  disponibles: 2
   total: 18
 - id: seguros
   nombre: Seguros
@@ -415,11 +415,11 @@ cursos:
   nombre: Finanzas
   categoria: banca
   grupo: Mercados e inversiones
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 20 capítulos
   descripcion: Valor del dinero en el tiempo, finanzas corporativas y valoración de empresas.
   url: /finanzas/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: arboles-de-valor
   nombre: 'Árboles de valor: del indicador al EBITDA'
   categoria: empresas
