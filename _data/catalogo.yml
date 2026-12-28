@@ -8,7 +8,7 @@ categorias:
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
-  disponibles: 2
+  disponibles: 3
   total: 18
 - id: seguros
   nombre: Seguros
@@ -572,11 +572,11 @@ cursos:
   nombre: Inversiones
   categoria: banca
   grupo: Mercados e inversiones
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 18 capítulos
   descripcion: Renta fija, renta variable, derivados y divisas, con calculadoras para cada instrumento.
   url: /inversiones/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: corretaje
   nombre: Sociedades de corretaje
   categoria: banca
