@@ -8,7 +8,7 @@ categorias:
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
-  disponibles: 4
+  disponibles: 5
   total: 18
 - id: seguros
   nombre: Seguros
@@ -325,11 +325,11 @@ cursos:
   nombre: Banca digital y omnicanal
   categoria: banca
   grupo: Banca
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 13 capítulos
   descripcion: 'Cómo está hecha la banca que se usa desde el celular y la web, contada para cualquier área: la app y la banca en línea, la apertura digital, la autenticación fuerte, el bus de integración y las APIs que conectan todo, el open banking, la banca para empresas y la omnicanalidad que da la misma historia del cliente en cada canal.'
   url: /banca-digital/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: switch-transaccional
   nombre: Switch transaccional y pagos inmediatos
   categoria: banca
