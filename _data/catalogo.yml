@@ -8,7 +8,7 @@ categorias:
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
-  disponibles: 9
+  disponibles: 10
   total: 18
 - id: seguros
   nombre: Seguros
@@ -370,11 +370,11 @@ cursos:
   nombre: Pasarelas de pago
   categoria: banca
   grupo: Pagos y tarjetas
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 11 capítulos
   descripcion: 'El pago en línea de punta a punta, contado para cualquier área: pasarelas, PSP y agregadores, el *checkout* y la API de pagos, los pagos recurrentes, los otros medios de pago, la tokenización, 3-D Secure, la conciliación del comercio, los *marketplaces* y la orquestación entre varios adquirentes.'
   url: /pasarelas-de-pago/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: antifraude
   nombre: Motores antifraude
   categoria: banca
