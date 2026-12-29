@@ -8,7 +8,7 @@ categorias:
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
-  disponibles: 5
+  disponibles: 6
   total: 18
 - id: seguros
   nombre: Seguros
@@ -334,11 +334,11 @@ cursos:
   nombre: Switch transaccional y pagos inmediatos
   categoria: banca
   grupo: Banca
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
   descripcion: 'Por dónde viaja el dinero entre bancos, contado para cualquier área: el switch que enruta cada transacción, la conexión a las redes nacionales, las cámaras de compensación, la liquidación bruta en tiempo real del banco central, los pagos inmediatos y los pagos móviles entre personas, el estándar ISO 20022 y la alta disponibilidad de una plataforma que no puede caerse.'
   url: /switch-transaccional/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: procesadores-de-tarjetas
   nombre: Procesadores de tarjetas
   categoria: banca
