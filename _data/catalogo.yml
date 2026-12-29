@@ -8,7 +8,7 @@ categorias:
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
-  disponibles: 6
+  disponibles: 7
   total: 18
 - id: seguros
   nombre: Seguros
@@ -343,11 +343,11 @@ cursos:
   nombre: Procesadores de tarjetas
   categoria: banca
   grupo: Pagos y tarjetas
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 14 capítulos
   descripcion: 'La plataforma que hay detrás de cada tarjeta, contada para cualquier área: los programas y productos, la emisión y el ciclo de vida de la tarjeta, la cuenta de crédito, la autorización y el mensaje ISO 8583 a fondo, el *stand-in*, la compensación y la liquidación, los contracargos, y la decisión de tener un procesador propio o contratarlo.'
   url: /procesadores-de-tarjetas/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: puntos-de-venta
   nombre: Puntos de venta
   categoria: banca
