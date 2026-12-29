@@ -8,7 +8,7 @@ categorias:
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
-  disponibles: 7
+  disponibles: 8
   total: 18
 - id: seguros
   nombre: Seguros
@@ -352,11 +352,11 @@ cursos:
   nombre: Puntos de venta
   categoria: banca
   grupo: Pagos y tarjetas
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
   descripcion: 'El punto de venta de punta a punta, contado para cualquier área: la adquirencia y la afiliación del comercio, el terminal y su aplicación, PCI PTS, la banda y el chip, el diálogo EMV, el pago sin contacto, las billeteras móviles y SoftPOS, la gestión de terminales a distancia y la conectividad hasta el adquirente.'
   url: /puntos-de-venta/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: cajeros-automaticos
   nombre: Cajeros automáticos
   categoria: banca
