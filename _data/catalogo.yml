@@ -8,7 +8,7 @@ categorias:
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
-  disponibles: 8
+  disponibles: 9
   total: 18
 - id: seguros
   nombre: Seguros
@@ -361,11 +361,11 @@ cursos:
   nombre: Cajeros automáticos
   categoria: banca
   grupo: Pagos y tarjetas
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
   descripcion: 'El cajero automático de punta a punta, contado para cualquier área: el *hardware*, los depósitos y el reciclaje de billetes, CEN/XFS y el *software* del cajero, el retiro paso a paso, la red de cajeros, el monitoreo del parque, el abastecimiento de efectivo y los ataques físicos y lógicos, del *skimming* al *jackpotting*.'
   url: /cajeros-automaticos/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: pasarelas-de-pago
   nombre: Pasarelas de pago
   categoria: banca
