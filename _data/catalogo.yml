@@ -8,7 +8,7 @@ categorias:
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
-  disponibles: 11
+  disponibles: 12
   total: 18
 - id: seguros
   nombre: Seguros
@@ -388,11 +388,11 @@ cursos:
   nombre: Prevención de lavado y sanciones
   categoria: banca
   grupo: Riesgo y cumplimiento
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
   descripcion: 'Cómo intenta el dinero sucio pasar por un banco y con qué sistemas y personas se lo detiene: las etapas del lavado, el GAFI y la regulación, conocer al cliente y la debida diligencia, el perfil de riesgo, el monitoreo transaccional, las listas de sanciones y de personas expuestas políticamente, el filtrado de pagos, los reportes de operaciones sospechosas y el oficial de cumplimiento.'
   url: /prevencion-de-lavado/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: gestion-de-riesgos
   nombre: Gestión de riesgos
   categoria: banca
