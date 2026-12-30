@@ -8,7 +8,7 @@ categorias:
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
-  disponibles: 12
+  disponibles: 13
   total: 18
 - id: seguros
   nombre: Seguros
@@ -581,11 +581,11 @@ cursos:
   nombre: Sociedades de corretaje
   categoria: banca
   grupo: Mercados e inversiones
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 20 capítulos
   descripcion: Cómo funciona una casa de bolsa, órdenes, custodia, liquidación y la plataforma que lo une.
   url: /corretaje/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: trading
   nombre: Análisis técnico y trading algorítmico
   categoria: banca
