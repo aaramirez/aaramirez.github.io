@@ -8,7 +8,7 @@ categorias:
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
-  disponibles: 10
+  disponibles: 11
   total: 18
 - id: seguros
   nombre: Seguros
@@ -379,11 +379,11 @@ cursos:
   nombre: Motores antifraude
   categoria: banca
   grupo: Riesgo y cumplimiento
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
   descripcion: 'Cómo decide un banco en milisegundos si una operación es de su cliente o de un ladrón: los tipos de fraude, las reglas y los modelos, los perfiles de comportamiento, la puntuación en tiempo real, la decisión de aprobar, retar o rechazar, el costo de los falsos positivos, el trabajo de los analistas y el fraude en los canales digitales.'
   url: /antifraude/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: prevencion-de-lavado
   nombre: Prevención de lavado y sanciones
   categoria: banca
