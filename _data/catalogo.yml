@@ -8,7 +8,7 @@ categorias:
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
-  disponibles: 13
+  disponibles: 14
   total: 18
 - id: seguros
   nombre: Seguros
@@ -590,11 +590,11 @@ cursos:
   nombre: Análisis técnico y trading algorítmico
   categoria: banca
   grupo: Mercados e inversiones
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 19 capítulos
   descripcion: Gráficos, indicadores y robots de trading, con pruebas sobre datos históricos.
   url: /trading/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: oms-y-fix
   nombre: OMS, FIX y conexión a bolsa
   categoria: banca
