@@ -8,7 +8,7 @@ categorias:
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
-  disponibles: 17
+  disponibles: 18
   total: 18
 - id: seguros
   nombre: Seguros
@@ -608,11 +608,11 @@ cursos:
   nombre: Finanzas cuantitativas
   categoria: banca
   grupo: Mercados e inversiones
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 18 capítulos
   descripcion: Modelos matemáticos y datos financieros, del portafolio óptimo a la valoración de opciones.
   url: /finanzas-cuantitativas/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: seguros
   nombre: Cómo funciona una aseguradora
   categoria: seguros
