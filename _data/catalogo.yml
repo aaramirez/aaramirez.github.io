@@ -8,7 +8,7 @@ categorias:
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
-  disponibles: 15
+  disponibles: 16
   total: 18
 - id: seguros
   nombre: Seguros
@@ -406,11 +406,11 @@ cursos:
   nombre: 'Riesgos en banca y seguros: el mapa completo'
   categoria: banca
   grupo: Riesgo y cumplimiento
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 16 capítulos
   descripcion: 'Todos los riesgos que maneja un banco y una aseguradora en un solo mapa, contado para cualquier área y sin fórmulas: qué es un riesgo, el apetito y los límites, las tres líneas de defensa, los riesgos financieros, los propios del seguro, los no financieros (operacional, ciber, terceros, modelo, cumplimiento, conducta, reputación, clima) y cómo se gestionan todos juntos.'
   url: /riesgos-en-banca-y-seguros/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: finanzas
   nombre: Finanzas
   categoria: banca
