@@ -8,7 +8,7 @@ categorias:
 - id: banca
   nombre: Banca y Finanzas
   descripcion: 'Cómo funcionan por dentro un banco, una casa de bolsa y los mercados: el core, los pagos, las tarjetas, los cajeros, el fraude, el cumplimiento, las inversiones y los riesgos.'
-  disponibles: 16
+  disponibles: 17
   total: 18
 - id: seguros
   nombre: Seguros
@@ -599,11 +599,11 @@ cursos:
   nombre: OMS, FIX y conexión a bolsa
   categoria: banca
   grupo: Mercados e inversiones
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 13 capítulos
   descripcion: 'La tecnología que lleva una orden desde la pantalla del cliente hasta el motor de la bolsa: el sistema de gestión de órdenes (OMS) y el de ejecución (EMS), los controles previos, el protocolo FIX en su capa de sesión y de aplicación, los *gateways* de la bolsa, el acceso directo al mercado, la latencia y las pruebas de certificación.'
   url: /oms-y-fix/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: finanzas-cuantitativas
   nombre: Finanzas cuantitativas
   categoria: banca
