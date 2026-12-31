@@ -13,7 +13,7 @@ categorias:
 - id: seguros
   nombre: Seguros
   descripcion: 'Cómo funciona una aseguradora: la póliza, la tarifa, los siniestros, los canales de venta y la matemática actuarial.'
-  disponibles: 1
+  disponibles: 2
   total: 6
 - id: empresas
   nombre: Empresas
@@ -626,11 +626,11 @@ cursos:
   nombre: 'Core de seguros: la póliza de punta a punta'
   categoria: seguros
   grupo: La aseguradora
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 13 capítulos
   descripcion: 'El sistema donde vive cada póliza, contado para cualquier área: el modelo de datos de la póliza, el configurador de productos, los colectivos y masivos, la cotización y la emisión, los endosos, las renovaciones y cancelaciones, la facturación y la cobranza de primas, la integración con canales, contabilidad y reaseguro, y la modernización del core.'
   url: /core-de-seguros/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: tarificacion-y-suscripcion
   nombre: Tarificación y suscripción
   categoria: seguros
