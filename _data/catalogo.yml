@@ -13,7 +13,7 @@ categorias:
 - id: seguros
   nombre: Seguros
   descripcion: 'Cómo funciona una aseguradora: la póliza, la tarifa, los siniestros, los canales de venta y la matemática actuarial.'
-  disponibles: 3
+  disponibles: 4
   total: 6
 - id: empresas
   nombre: Empresas
@@ -644,11 +644,11 @@ cursos:
   nombre: Siniestros
   categoria: seguros
   grupo: La aseguradora
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 12 capítulos
   descripcion: 'El momento de la verdad de una aseguradora, de punta a punta: el aviso, la apertura y la cobertura, el ajuste y el peritaje, las reservas, los pagos, los talleres y las clínicas, el recobro, el fraude, la automatización con imágenes y reglas, y los indicadores que dicen si el área funciona.'
   url: /siniestros/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: distribucion-de-seguros
   nombre: Canales y distribución de seguros
   categoria: seguros
