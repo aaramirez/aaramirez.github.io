@@ -13,7 +13,7 @@ categorias:
 - id: seguros
   nombre: Seguros
   descripcion: 'Cómo funciona una aseguradora: la póliza, la tarifa, los siniestros, los canales de venta y la matemática actuarial.'
-  disponibles: 4
+  disponibles: 5
   total: 6
 - id: empresas
   nombre: Empresas
@@ -653,11 +653,11 @@ cursos:
   nombre: Canales y distribución de seguros
   categoria: seguros
   grupo: La aseguradora
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 11 capítulos
   descripcion: 'Cómo llega un seguro a quien lo compra: agentes y corredores, bancaseguros, venta directa y portales, seguros embebidos y afinidades, las comisiones y su cálculo, el portal del intermediario, las APIs para socios, el cumplimiento de la venta y las insurtech.'
   url: /distribucion-de-seguros/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: actuaria
   nombre: Ciencia de datos actuariales
   categoria: seguros
