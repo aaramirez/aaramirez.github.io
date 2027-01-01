@@ -13,7 +13,7 @@ categorias:
 - id: seguros
   nombre: Seguros
   descripcion: 'Cómo funciona una aseguradora: la póliza, la tarifa, los siniestros, los canales de venta y la matemática actuarial.'
-  disponibles: 2
+  disponibles: 3
   total: 6
 - id: empresas
   nombre: Empresas
@@ -635,11 +635,11 @@ cursos:
   nombre: Tarificación y suscripción
   categoria: seguros
   grupo: La aseguradora
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 13 capítulos
   descripcion: 'Cómo una aseguradora le pone precio a cada riesgo y decide a quién aceptar, contado para cualquier área: factores de riesgo y tarifa, el precio final, el motor de tarifas y sus versiones, las reglas de suscripción, la suscripción automática y la manual, los datos externos (buró, registros, geografía, telemática y clima), precios y pruebas A/B en seguros, y el gobierno de los modelos.'
   url: /tarificacion-y-suscripcion/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: siniestros
   nombre: Siniestros
   categoria: seguros
