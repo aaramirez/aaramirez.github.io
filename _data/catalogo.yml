@@ -13,7 +13,7 @@ categorias:
 - id: seguros
   nombre: Seguros
   descripcion: 'Cómo funciona una aseguradora: la póliza, la tarifa, los siniestros, los canales de venta y la matemática actuarial.'
-  disponibles: 5
+  disponibles: 6
   total: 6
 - id: empresas
   nombre: Empresas
@@ -662,11 +662,11 @@ cursos:
   nombre: Ciencia de datos actuariales
   categoria: seguros
   grupo: Matemática actuarial
-  estado: en-preparacion
+  estado: disponible
   tipo: Curso · 18 capítulos
-  descripcion: Seguros, mortalidad y reservas, con los datos y modelos de un actuario.
+  descripcion: 'La matemática, los datos y los sistemas de un seguro: mortalidad, primas y reservas de vida, rentas y longevidad, frecuencia y severidad, tarificación con GLM, credibilidad, triángulos y chain ladder, reaseguro y catástrofes, ruina y solvencia, el motor de tarifas, las plataformas de proyección, la telemática y los modelos en producción.'
   url: /actuaria/
-  etiqueta: En preparación
+  etiqueta: Disponible
 - slug: logica-y-conjuntos
   nombre: Lógica y conjuntos
   categoria: matematica
